@@ -42,7 +42,7 @@ safe-outputs:
   hide-comment:
     max: 5
     allowed-reasons: [spam]
-  threat-detection: false
+  threat-detection: true
 ---
 
 # AI Moderator

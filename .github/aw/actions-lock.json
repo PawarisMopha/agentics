@@ -30,20 +30,20 @@
       "version": "v7.0.1",
       "sha": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a"
     },
-    "github/gh-aw-actions/setup-cli@v0.88.3": {
+    "github/gh-aw-actions/setup-cli@v1.4.8": {
       "repo": "github/gh-aw-actions/setup-cli",
-      "version": "v0.88.3",
-      "sha": "49459c75b37a0b82b4ecb15e1079972cc3353bc9"
+      "version": "v1.4.8",
+      "sha": "77d9990c6365a3aec005be071518ac236abafce5"
     },
-    "github/gh-aw-actions/setup@v0.88.3": {
+    "github/gh-aw-actions/setup@v1.4.8": {
       "repo": "github/gh-aw-actions/setup",
-      "version": "v0.88.3",
-      "sha": "49459c75b37a0b82b4ecb15e1079972cc3353bc9"
+      "version": "v1.4.8",
+      "sha": "77d9990c6365a3aec005be071518ac236abafce5"
     },
-    "super-linter/super-linter@v8.5.0": {
+    "super-linter/super-linter@v8.7.0": {
       "repo": "super-linter/super-linter",
-      "version": "v8.5.0",
-      "sha": "61abc07d755095a68f4987d1c2c3d1d64408f1f9"
+      "version": "v8.7.0",
+      "sha": "4ce20838b8ab83717e78138c5b3a1407148e0918"
     }
   }
 }
