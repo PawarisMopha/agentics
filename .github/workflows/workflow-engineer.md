@@ -3,7 +3,10 @@ description: ผู้ช่วย AI สำหรับเขียนโค้
 engine:
   id: gemini
   model: gemini-4-hydrogen
+  version: latest
+max-turns: 6
 timeout-minutes: 5
+
 on:
   slash_command:
     name: dev
