@@ -24,6 +24,7 @@ safe-outputs:
   threat-detection: false
   create-pull-request:
   add-comment:
+  noop:
 ---
 
 # Workflow Engineer
@@ -33,7 +34,4 @@ safe-outputs:
 1. อ่านคำสั่งต่อท้าย `/dev` และดูโครงสร้างตัวอย่างจาก `.github/workflows/workflow-engineer.md`
 2. สร้างหรือแก้ไขไฟล์ใน `.github/workflows/` โดยต้องตั้งค่า `engine: { id: gemini, model: gemini-4-hydrogen }` และ `threat-detection: false` เสมอ
 3. รันคำสั่ง `gh aw compile --workflows-dir .github/workflows --approve --verbose` เพื่อตรวจสอบความถูกต้อง (ลองแก้ไขได้ไม่เกิน 2 ครั้ง)
-4. สร้าง Pull Request พร้อมสรุปผลการเปลี่ยนแปลงเป็นภาษาไทย และตอบกลับในคอมเมนต์ของ Issue นี้
-5. **ส่งมอบงาน**:
-   - หากมีการสร้างหรือแก้ไขไฟล์ ให้สร้าง Pull Request พร้อมสรุปรายละเอียดการเปลี่ยนแปลงและผลการทดสอบเป็นภาษาไทยที่เข้าใจง่าย
-   - ตอบกลับในคอมเมนต์เพื่อแจ้งผลการรันคำสั่งและลิงก์ไปยัง Pull Request (ถ้ามี)
+4. **สำคัญมาก**: เมื่อทำงานเสร็จแล้ว ต้องเรียกใช้เครื่องมือ `create-pull-request` (หากมีการสร้างหรือแก้ไขไฟล์ใหม่) และเรียกใช้ `add-comment` เพื่อสรุปผลการเปลี่ยนแปลงเป็นภาษาไทยใน Issue นี้เสมอ ห้ามจบการทำงานโดยไม่เรียกใช้เครื่องมือทั้งสองนี้
