@@ -1,11 +1,13 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
 engine:
-  id: gemini
-  model: gemini-4-hydrogen
-  version: latest
+  id: copilot
 max-turns: 6
 timeout-minutes: 5
+network:
+  allowed:
+    - github.com
+    - "*.github.io"
 
 on:
   slash_command:
@@ -16,12 +18,12 @@ permissions:
   contents: read
   issues: read
   pull-requests: read
+  copilot-requests: write
 
 tools:
-  bash: ["gh", "git", "ls", "cat", "head", "tail", "grep", "find", "python3"]
   github:
-    mode: local
     toolsets: [repos, issues, pull_requests]
+  bash: ["gh", "git", "ls", "cat", "head", "tail", "grep", "find", "python3"]
 
 safe-outputs:
   threat-detection: false
@@ -35,6 +37,6 @@ safe-outputs:
 
 ## ขั้นตอนการทำงานเมื่อได้รับคำสั่ง `/dev`
 1. อ่านคำสั่งต่อท้าย `/dev` และดูโครงสร้างตัวอย่างจาก `.github/workflows/workflow-engineer.md`
-2. สร้างหรือแก้ไขไฟล์ใน `.github/workflows/` โดยต้องตั้งค่า `engine: { id: gemini, model: gemini-4-hydrogen }` และ `threat-detection: false` เสมอ
+2. สร้างหรือแก้ไขไฟล์ใน `.github/workflows/` โดยต้องตั้งค่า `engine: { id: copilot, model: default }` และ `threat-detection: false` เสมอ
 3. รันคำสั่ง `gh aw compile --workflows-dir .github/workflows --approve --verbose` เพื่อตรวจสอบความถูกต้อง (ลองแก้ไขได้ไม่เกิน 2 ครั้ง)
 4. **สำคัญมาก**: เมื่อทำงานเสร็จแล้ว ต้องเรียกใช้เครื่องมือ `create-pull-request` (หากมีการสร้างหรือแก้ไขไฟล์ใหม่) และเรียกใช้ `add-comment` เพื่อสรุปผลการเปลี่ยนแปลงเป็นภาษาไทยใน Issue นี้เสมอ ห้ามจบการทำงานโดยไม่เรียกใช้เครื่องมือทั้งสองนี้
