@@ -10,6 +10,7 @@ network:
     - "*.github.io"
 
 on:
+  workflow_dispatch:
   slash_command:
     name: dev
   roles: [admin, maintainer, write]
