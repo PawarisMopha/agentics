@@ -1,5 +1,6 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
+engine: gemini
 on:
   slash_command:
     name: dev
@@ -17,7 +18,7 @@ tools:
     toolsets: [default]
 
 safe-outputs:
-  threat-detection: true
+  threat-detection: false
   create-pull-request:
   add-comment:
 ---
