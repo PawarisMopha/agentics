@@ -7,11 +7,10 @@ engine:
 
 mcp-servers:
   tavily:
-    command: npx
-    args: ["-y", "@tavily/mcp"]
-    env:
-      TAVILY_API_KEY: "${{ secrets.TAVILY_API_KEY }}"
-    allowed: ["search", "search_news"]
+    url: "https://mcp.tavily.com/mcp/"
+    headers:
+      Authorization: "Bearer ${{ secrets.TAVILY_API_KEY }}"
+    allowed: ["tavily_search", "tavily_extract"]
 
 on:
   workflow_dispatch:
