@@ -5,6 +5,14 @@ engine:
   model: gemini-3.8-flash
   version: "1.3.6"
 
+network:
+  allowed:
+    - defaults
+    - api.github.com
+    - "*.googleapis.com"
+    - "*.goog"
+    - "*.run.app"
+
 mcp-servers:
   tavily:
     url: "https://mcp.tavily.com/mcp/"
@@ -27,8 +35,6 @@ permissions:
 tools:
   github:
     toolsets: [default]
-
-network: defaults
 
 safe-outputs:
   threat-detection: false
