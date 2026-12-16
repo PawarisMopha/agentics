@@ -2,8 +2,8 @@
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
 engine:
   id: agy
-  model: gemini-3.8-flash
   version: "1.3.6"
+  model: gemini-2.5-flash
 
 network:
   allowed:
