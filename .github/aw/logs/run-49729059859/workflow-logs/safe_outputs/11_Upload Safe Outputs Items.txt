@@ -1,0 +1,61 @@
+﻿2026-12-16T05:48:36.0083098Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-16T05:48:36.0083665Z with:
+2026-12-16T05:48:36.0084023Z   name: safe-outputs-items
+2026-12-16T05:48:36.0084822Z   path: /tmp/gh-aw/safe-output-items.jsonl
+/tmp/gh-aw/safe-output-executions.jsonl
+/tmp/gh-aw/temporary-id-map.json
+/tmp/gh-aw/safe-output-errors.json
+
+2026-12-16T05:48:36.0085602Z   if-no-files-found: ignore
+2026-12-16T05:48:36.0086043Z   retention-days: 0
+2026-12-16T05:48:36.0086396Z   compression-level: 6
+2026-12-16T05:48:36.0086809Z   overwrite: false
+2026-12-16T05:48:36.0087140Z   include-hidden-files: false
+2026-12-16T05:48:36.0087555Z   archive: true
+2026-12-16T05:48:36.0087869Z env:
+2026-12-16T05:48:36.0088253Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:48:36.0088643Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:48:36.0089314Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:48:36.0089734Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:48:36.0090908Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:48:36.0091842Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:48:36.0092235Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:48:36.0092669Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:48:36.0093096Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:48:36.0093571Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:48:36.0094064Z   GH_AW_AGENT_AIC: 
+2026-12-16T05:48:36.0094446Z   GH_AW_AIC: 
+2026-12-16T05:48:36.0094810Z   GH_AW_AMBIENT_CONTEXT: 4408
+2026-12-16T05:48:36.0095281Z   GH_AW_CALLER_WORKFLOW_ID: PawarisMopha/agentics/workflow-engineer
+2026-12-16T05:48:36.0095742Z   GH_AW_COMMANDS: ["dev"]
+2026-12-16T05:48:36.0096101Z   GH_AW_ENGINE_ID: agy
+2026-12-16T05:48:36.0096480Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T05:48:36.0096913Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T05:48:36.0097289Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T05:48:36.0097691Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T05:48:36.0098105Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T05:48:36.0098490Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T05:48:36.0099052Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:48:36.0099426Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-16T05:48:36.0099826Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T05:48:36.0100507Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T05:48:36.0101204Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-16T05:48:36.0101690Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:48:36.0102171Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 0037e2e3b60f3ec4
+2026-12-16T05:48:36.0102629Z   GITHUB_AW_OTEL_JOB_START_MS: 1797400113232
+2026-12-16T05:48:36.0103028Z   GH_HOST: github.com
+2026-12-16T05:48:36.0103394Z ##[endgroup]
+2026-12-16T05:48:36.1512946Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-16T05:48:36.1516364Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-16T05:48:36.1517443Z With the provided path, there will be 3 files uploaded
+2026-12-16T05:48:36.1519035Z Artifact name is valid!
+2026-12-16T05:48:36.1519771Z Root directory input is valid!
+2026-12-16T05:48:36.4439715Z Uploading artifact: safe-outputs-items.zip
+2026-12-16T05:48:36.4468296Z Beginning upload of artifact content to blob storage
+2026-12-16T05:48:36.6173260Z Uploaded bytes 557
+2026-12-16T05:48:36.6592519Z Finished uploading artifact content to blob storage!
+2026-12-16T05:48:36.6594419Z SHA256 digest of uploaded artifact is df028dd4ff093615ecb9b0d30247a365d45eb26c77d45a3547e52e08734f8e4d
+2026-12-16T05:48:36.6595478Z Finalizing artifact upload
+2026-12-16T05:48:37.0830820Z Artifact safe-outputs-items successfully finalized. Artifact ID 16967377593
+2026-12-16T05:48:37.0831728Z Artifact safe-outputs-items has been successfully uploaded! Final size is 557 bytes. Artifact ID is 16967377593
+2026-12-16T05:48:37.0834357Z Artifact download URL: https://github.com/PawarisMopha/agentics/actions/runs/49729059859/artifacts/16967377593

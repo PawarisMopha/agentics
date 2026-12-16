@@ -1,0 +1,146 @@
+﻿2026-12-16T05:46:05.8265641Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-16T05:46:05.8266423Z with:
+2026-12-16T05:46:05.8266843Z   persist-credentials: false
+2026-12-16T05:46:05.8267391Z   ref: c37974482cfd1c6a995bf75d88bb535a4b744a52
+2026-12-16T05:46:05.8267956Z   fetch-depth: 1
+2026-12-16T05:46:05.8268400Z   repository: PawarisMopha/agentics
+2026-12-16T05:46:05.8272341Z   token: ***
+2026-12-16T05:46:05.8272772Z   ssh-strict: true
+2026-12-16T05:46:05.8273189Z   ssh-user: git
+2026-12-16T05:46:05.8273587Z   clean: true
+2026-12-16T05:46:05.8274016Z   sparse-checkout-cone-mode: true
+2026-12-16T05:46:05.8274530Z   fetch-tags: false
+2026-12-16T05:46:05.8274957Z   show-progress: true
+2026-12-16T05:46:05.8275381Z   lfs: false
+2026-12-16T05:46:05.8275861Z   submodules: false
+2026-12-16T05:46:05.8276291Z   set-safe-directory: true
+2026-12-16T05:46:05.8276775Z   allow-unsafe-pr-checkout: false
+2026-12-16T05:46:05.8277258Z env:
+2026-12-16T05:46:05.8277657Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:46:05.8278408Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:46:05.8278893Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:46:05.8279390Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:46:05.8280959Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:46:05.8282277Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:46:05.8282764Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:46:05.8283242Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:46:05.8283778Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:46:05.8284357Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:46:05.8284943Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-16T05:46:05.8285449Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:46:05.8286128Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T05:46:05.8286953Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:46:05.8287645Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: fedcd019145cd94a
+2026-12-16T05:46:05.8288258Z   GITHUB_AW_OTEL_JOB_START_MS: 1797399964631
+2026-12-16T05:46:05.8288800Z ##[endgroup]
+2026-12-16T05:46:06.0307115Z Syncing repository: PawarisMopha/agentics
+2026-12-16T05:46:06.0308367Z ##[group]Getting Git version info
+2026-12-16T05:46:06.0309025Z Working directory is '/home/runner/work/agentics/agentics'
+2026-12-16T05:46:06.0309959Z [command]/usr/bin/git version
+2026-12-16T05:46:06.0578153Z git version 2.56.1
+2026-12-16T05:46:06.0745354Z ##[endgroup]
+2026-12-16T05:46:06.0775288Z Temporarily overriding HOME='/home/runner/work/_temp/4bbff748-68bc-45b8-8036-98c751829948' before making global git config changes
+2026-12-16T05:46:06.0778147Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-16T05:46:06.0794184Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/agentics/agentics
+2026-12-16T05:46:06.0870183Z Deleting the contents of '/home/runner/work/agentics/agentics'
+2026-12-16T05:46:06.0895614Z ##[group]Determining repository object format
+2026-12-16T05:46:06.0903779Z ##[endgroup]
+2026-12-16T05:46:06.0909525Z ##[group]Initializing the repository
+2026-12-16T05:46:06.0918440Z [command]/usr/bin/git init /home/runner/work/agentics/agentics
+2026-12-16T05:46:06.1126242Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-16T05:46:06.1132046Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-16T05:46:06.1136131Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-16T05:46:06.1140485Z hint: call:
+2026-12-16T05:46:06.1144370Z hint:
+2026-12-16T05:46:06.1147767Z hint: 	git config --global init.defaultBranch <name>
+2026-12-16T05:46:06.1150384Z hint:
+2026-12-16T05:46:06.1154028Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-16T05:46:06.1157014Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-16T05:46:06.1159846Z hint:
+2026-12-16T05:46:06.1162215Z hint: 	git branch -m <name>
+2026-12-16T05:46:06.1164258Z hint:
+2026-12-16T05:46:06.1166305Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-16T05:46:06.1192207Z Initialized empty Git repository in /home/runner/work/agentics/agentics/.git/
+2026-12-16T05:46:06.1216039Z [command]/usr/bin/git remote add origin https://github.com/PawarisMopha/agentics
+2026-12-16T05:46:06.6634562Z ##[endgroup]
+2026-12-16T05:46:06.6635355Z ##[group]Disabling automatic garbage collection
+2026-12-16T05:46:06.6636052Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-16T05:46:06.6637407Z ##[endgroup]
+2026-12-16T05:46:06.6638056Z ##[group]Setting up auth
+2026-12-16T05:46:06.6638559Z Removing SSH command configuration
+2026-12-16T05:46:06.6639486Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T05:46:06.6641827Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T05:46:06.6643941Z Removing HTTP extra header
+2026-12-16T05:46:06.6644785Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T05:46:06.6647146Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T05:46:06.6649639Z Removing includeIf entries pointing to credentials config files
+2026-12-16T05:46:06.6650542Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T05:46:06.6652845Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T05:46:06.6655492Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-16T05:46:06.6658157Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/agentics/agentics/.git.path /home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.6661044Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/agentics/agentics/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.6663633Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.6666086Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.6668087Z ##[endgroup]
+2026-12-16T05:46:06.6668768Z ##[group]Fetching the repository
+2026-12-16T05:46:06.6669891Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin c37974482cfd1c6a995bf75d88bb535a4b744a52
+2026-12-16T05:46:06.6671387Z From https://github.com/PawarisMopha/agentics
+2026-12-16T05:46:06.6672131Z  * branch            c37974482cfd1c6a995bf75d88bb535a4b744a52 -> FETCH_HEAD
+2026-12-16T05:46:06.6673675Z [command]/usr/bin/git rev-parse --verify --quiet c37974482cfd1c6a995bf75d88bb535a4b744a52^{object}
+2026-12-16T05:46:06.6674550Z c37974482cfd1c6a995bf75d88bb535a4b744a52
+2026-12-16T05:46:06.6675862Z ##[endgroup]
+2026-12-16T05:46:06.6676554Z ##[group]Determining the checkout info
+2026-12-16T05:46:06.6677321Z ##[endgroup]
+2026-12-16T05:46:06.6677778Z [command]/usr/bin/git sparse-checkout disable
+2026-12-16T05:46:06.6679047Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-16T05:46:06.6680519Z ##[group]Checking out the ref
+2026-12-16T05:46:06.6681502Z [command]/usr/bin/git checkout --progress --force c37974482cfd1c6a995bf75d88bb535a4b744a52
+2026-12-16T05:46:06.6682672Z Note: switching to 'c37974482cfd1c6a995bf75d88bb535a4b744a52'.
+2026-12-16T05:46:06.6683147Z 
+2026-12-16T05:46:06.6683515Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-16T05:46:06.6684397Z changes and commit them, and you can discard any commits you make in this
+2026-12-16T05:46:06.6685264Z state without impacting any branches by switching back to a branch.
+2026-12-16T05:46:06.6685765Z 
+2026-12-16T05:46:06.6686173Z If you want to create a new branch to retain commits you create, you may
+2026-12-16T05:46:06.6686989Z do so (now or later) by using -c with the switch command. Example:
+2026-12-16T05:46:06.6687446Z 
+2026-12-16T05:46:06.6687664Z   git switch -c <new-branch-name>
+2026-12-16T05:46:06.6687994Z 
+2026-12-16T05:46:06.6689554Z Or undo this operation with:
+2026-12-16T05:46:06.6689941Z 
+2026-12-16T05:46:06.6690137Z   git switch -
+2026-12-16T05:46:06.6690388Z 
+2026-12-16T05:46:06.6719386Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-16T05:46:06.6720084Z 
+2026-12-16T05:46:06.6720434Z HEAD is now at c379744 Pin tavily-mcp version to 0.2.22
+2026-12-16T05:46:06.6727163Z ##[endgroup]
+2026-12-16T05:46:06.6728237Z [command]/usr/bin/git log -1 --format=%H
+2026-12-16T05:46:06.6728829Z c37974482cfd1c6a995bf75d88bb535a4b744a52
+2026-12-16T05:46:06.6730162Z ##[group]Removing auth
+2026-12-16T05:46:06.6738031Z Removing SSH command configuration
+2026-12-16T05:46:06.6739150Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T05:46:06.6741601Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T05:46:06.6743466Z Removing HTTP extra header
+2026-12-16T05:46:06.6744312Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T05:46:06.6747661Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T05:46:06.6993183Z Removing includeIf entries pointing to credentials config files
+2026-12-16T05:46:06.6998929Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T05:46:06.7043096Z includeif.gitdir:/home/runner/work/agentics/agentics/.git.path
+2026-12-16T05:46:06.7044234Z includeif.gitdir:/home/runner/work/agentics/agentics/.git/worktrees/*.path
+2026-12-16T05:46:06.7045109Z includeif.gitdir:/github/workspace/.git.path
+2026-12-16T05:46:06.7045861Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-16T05:46:06.7059770Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/agentics/agentics/.git.path
+2026-12-16T05:46:06.7080284Z /home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.7096263Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/agentics/agentics/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-6aee8cab\-2554\-453c\-8020\-d72a1725416f\.config
+2026-12-16T05:46:06.7124809Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/agentics/agentics/.git/worktrees/*.path
+2026-12-16T05:46:06.7164976Z /home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.7176380Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/agentics/agentics/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-6aee8cab\-2554\-453c\-8020\-d72a1725416f\.config
+2026-12-16T05:46:06.7205648Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-16T05:46:06.7224295Z /github/runner_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.7236597Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-6aee8cab\-2554\-453c\-8020\-d72a1725416f\.config
+2026-12-16T05:46:06.7268562Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-16T05:46:06.7285942Z /github/runner_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config
+2026-12-16T05:46:06.7298138Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-6aee8cab\-2554\-453c\-8020\-d72a1725416f\.config
+2026-12-16T05:46:06.7328022Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T05:46:06.7542139Z Removing credentials config '/home/runner/work/_temp/git-credentials-6aee8cab-2554-453c-8020-d72a1725416f.config'
+2026-12-16T05:46:06.7555351Z ##[endgroup]

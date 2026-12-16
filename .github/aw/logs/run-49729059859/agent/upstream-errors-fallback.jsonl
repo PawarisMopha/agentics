@@ -1,0 +1,6 @@
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"d78d4b2d-ac7d-442e-824d-34acb5652f8d","status":429}
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"aceab09b-8d44-4b82-adf5-45d72fefd68e","status":429}
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"c927d927-5d75-4008-b75e-ae3701c63e2f","status":503}
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"c23f35d2-96da-455e-a003-33aed50bb51b","status":503}
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"0d6632b8-f6fa-46b4-accb-2e8154c675e6","status":429}
+{"event":"UPSTREAM_ERROR_RESPONSE","request_id":"ced4ce42-782d-4ece-ae8b-a7919a7ab4f7","status":429}

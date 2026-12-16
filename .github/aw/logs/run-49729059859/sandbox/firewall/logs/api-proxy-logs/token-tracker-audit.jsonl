@@ -1,0 +1,14 @@
+{"ts":1797400041182,"event":"TRACK_START","rid":"d78d4b2d-ac7d-442e-824d-34acb5652f8d","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":429}
+{"ts":1797400041188,"event":"TRACK_END","rid":"d78d4b2d-ac7d-442e-824d-34acb5652f8d","result":"skip_status","status":429}
+{"ts":1797400046726,"event":"TRACK_START","rid":"aceab09b-8d44-4b82-adf5-45d72fefd68e","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":429}
+{"ts":1797400046728,"event":"TRACK_END","rid":"aceab09b-8d44-4b82-adf5-45d72fefd68e","result":"skip_status","status":429}
+{"ts":1797400057658,"event":"TRACK_START","rid":"c927d927-5d75-4008-b75e-ae3701c63e2f","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":503}
+{"ts":1797400057659,"event":"TRACK_END","rid":"c927d927-5d75-4008-b75e-ae3701c63e2f","result":"skip_status","status":503}
+{"ts":1797400063249,"event":"TRACK_START","rid":"c23f35d2-96da-455e-a003-33aed50bb51b","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":503}
+{"ts":1797400063250,"event":"TRACK_END","rid":"c23f35d2-96da-455e-a003-33aed50bb51b","result":"skip_status","status":503}
+{"ts":1797400064775,"event":"TRACK_START","rid":"e6539088-f01f-471a-82f4-25e5d086c51a","provider":"gemini","path":"/v1beta/models/gemini-3.1-flash-lite-preview:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":200}
+{"ts":1797400064838,"event":"TRACK_END","rid":"e6539088-f01f-471a-82f4-25e5d086c51a","result":"ok","streaming":true,"model":"gemini-3.1-flash-lite","input":4408,"output":4,"cache_read":0}
+{"ts":1797400071164,"event":"TRACK_START","rid":"0d6632b8-f6fa-46b4-accb-2e8154c675e6","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":429}
+{"ts":1797400071165,"event":"TRACK_END","rid":"0d6632b8-f6fa-46b4-accb-2e8154c675e6","result":"skip_status","status":429}
+{"ts":1797400091795,"event":"TRACK_START","rid":"ced4ce42-782d-4ece-ae8b-a7919a7ab4f7","provider":"gemini","path":"/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse","streaming":true,"ct":"text/event-stream","ce":"(none)","status":429}
+{"ts":1797400091797,"event":"TRACK_END","rid":"ced4ce42-782d-4ece-ae8b-a7919a7ab4f7","result":"skip_status","status":429}

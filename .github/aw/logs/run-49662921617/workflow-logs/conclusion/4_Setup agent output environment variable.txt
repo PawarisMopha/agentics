@@ -1,0 +1,69 @@
+﻿2026-12-15T22:28:12.5294150Z ##[group]Run mkdir -p /tmp/gh-aw/
+2026-12-15T22:28:12.5296029Z [36;1mmkdir -p /tmp/gh-aw/[0m
+2026-12-15T22:28:12.5296679Z [36;1mfind "/tmp/gh-aw/" -type f -print[0m
+2026-12-15T22:28:12.5297940Z [36;1mif [ -f "/tmp/gh-aw/agent_output.json" ]; then[0m
+2026-12-15T22:28:12.5298959Z [36;1m  echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"[0m
+2026-12-15T22:28:12.5299768Z [36;1mfi[0m
+2026-12-15T22:28:12.5311161Z shell: /usr/bin/bash -e {0}
+2026-12-15T22:28:12.5311765Z env:
+2026-12-15T22:28:12.5312223Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:28:12.5312785Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:28:12.5314785Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:28:12.5315425Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:28:12.5316891Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:28:12.5328626Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:28:12.5329450Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:28:12.5329990Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:28:12.5330581Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:28:12.5331214Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:28:12.5332410Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-15T22:28:12.5335063Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-15T22:28:12.5336577Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-15T22:28:12.5339650Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:28:12.5342819Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:28:12.5343802Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:28:12.5344874Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 9bfffb891e1e9d44
+2026-12-15T22:28:12.5345565Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373691729
+2026-12-15T22:28:12.5346156Z ##[endgroup]
+2026-12-15T22:28:12.5494073Z /tmp/gh-aw/otel-metrics.jsonl
+2026-12-15T22:28:12.5498034Z /tmp/gh-aw/agent-session.jsonl
+2026-12-15T22:28:12.5498663Z /tmp/gh-aw/agent-errors.jsonl
+2026-12-15T22:28:12.5499230Z /tmp/gh-aw/agent/aw_info.json
+2026-12-15T22:28:12.5502919Z /tmp/gh-aw/agent/harness_retry.json
+2026-12-15T22:28:12.5503614Z /tmp/gh-aw/agent_output.json
+2026-12-15T22:28:12.5504186Z /tmp/gh-aw/pre-agent-audit.txt
+2026-12-15T22:28:12.5506319Z /tmp/gh-aw/awf-config.json
+2026-12-15T22:28:12.5506897Z /tmp/gh-aw/agent-stdio.log
+2026-12-15T22:28:12.5507984Z /tmp/gh-aw/runtime/aw_info.json
+2026-12-15T22:28:12.5508572Z /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-15T22:28:12.5509374Z /tmp/gh-aw/sandbox/firewall/audit/awf-resolved-config.json
+2026-12-15T22:28:12.5510177Z /tmp/gh-aw/sandbox/firewall/audit/sensitive-paths.json
+2026-12-15T22:28:12.5510972Z /tmp/gh-aw/sandbox/firewall/audit/image-manifest.json
+2026-12-15T22:28:12.5512796Z /tmp/gh-aw/sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-15T22:28:12.5513675Z /tmp/gh-aw/sandbox/firewall/audit/policy-manifest.json
+2026-12-15T22:28:12.5514681Z /tmp/gh-aw/sandbox/firewall/audit/squid.conf
+2026-12-15T22:28:12.5515356Z /tmp/gh-aw/sandbox/firewall/logs/access.log
+2026-12-15T22:28:12.5517066Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-15T22:28:12.5517965Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-15T22:28:12.5519701Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/model-routing.jsonl
+2026-12-15T22:28:12.5520705Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-15T22:28:12.5522438Z /tmp/gh-aw/sandbox/firewall/logs/audit.jsonl
+2026-12-15T22:28:12.5523241Z /tmp/gh-aw/sandbox/firewall/logs/cache.log
+2026-12-15T22:28:12.5523985Z /tmp/gh-aw/sandbox/firewall/logs/awf-startup-error.json
+2026-12-15T22:28:12.5526306Z /tmp/gh-aw/sandbox/firewall/logs/router-logs/router.jsonl
+2026-12-15T22:28:12.5527949Z /tmp/gh-aw/otel.jsonl
+2026-12-15T22:28:12.5528580Z /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-15T22:28:12.5529167Z /tmp/gh-aw/aw-prompts/system.txt
+2026-12-15T22:28:12.5530556Z /tmp/gh-aw/aw-prompts/user.txt
+2026-12-15T22:28:12.5531237Z /tmp/gh-aw/skill_inventory.json
+2026-12-15T22:28:12.5531821Z /tmp/gh-aw/agent_execution.json
+2026-12-15T22:28:12.5532418Z /tmp/gh-aw/agent_execution_exit_code.txt
+2026-12-15T22:28:12.5533874Z /tmp/gh-aw/mcp-logs/gateway.md
+2026-12-15T22:28:12.5534996Z /tmp/gh-aw/mcp-logs/observed-url-domains.json
+2026-12-15T22:28:12.5535674Z /tmp/gh-aw/mcp-logs/mcp-gateway.log
+2026-12-15T22:28:12.5537129Z /tmp/gh-aw/mcp-logs/tools.json
+2026-12-15T22:28:12.5537742Z /tmp/gh-aw/mcp-logs/configuration.jsonl
+2026-12-15T22:28:12.5538370Z /tmp/gh-aw/mcp-logs/rpc-messages.jsonl
+2026-12-15T22:28:12.5538993Z /tmp/gh-aw/mcp-logs/runtime-container.json
+2026-12-15T22:28:12.5540346Z /tmp/gh-aw/mcp-logs/github.log
+2026-12-15T22:28:12.5541242Z /tmp/gh-aw/mcp-logs/safeoutputs.log

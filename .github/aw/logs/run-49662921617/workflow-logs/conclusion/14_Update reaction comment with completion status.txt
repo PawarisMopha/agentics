@@ -1,0 +1,66 @@
+﻿2026-12-15T22:28:18.0605819Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:28:18.0607634Z with:
+2026-12-15T22:28:18.0616897Z   github-token: ***
+2026-12-15T22:28:18.0621662Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'notify_comment_error.cjs'));
+await main();
+
+2026-12-15T22:28:18.0626973Z   debug: false
+2026-12-15T22:28:18.0627995Z   user-agent: actions/github-script
+2026-12-15T22:28:18.0629199Z   result-encoding: json
+2026-12-15T22:28:18.0630203Z   retries: 0
+2026-12-15T22:28:18.0631218Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:28:18.0632507Z env:
+2026-12-15T22:28:18.0633403Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:28:18.0634759Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:28:18.0646991Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:28:18.0648557Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:28:18.0651734Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:28:18.0655059Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:28:18.0656730Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:28:18.0657843Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:28:18.0659057Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:28:18.0661042Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:28:18.0672617Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-15T22:28:18.0677606Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-15T22:28:18.0680818Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-15T22:28:18.0683062Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:28:18.0684803Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:28:18.0686749Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:28:18.0688282Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 9bfffb891e1e9d44
+2026-12-15T22:28:18.0689660Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373691729
+2026-12-15T22:28:18.0691024Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-15T22:28:18.0692370Z   GH_AW_COMMENT_ID: 
+2026-12-15T22:28:18.0693347Z   GH_AW_COMMENT_REPO: 
+2026-12-15T22:28:18.0697091Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49662921617
+2026-12-15T22:28:18.0699513Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-15T22:28:18.0701174Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-15T22:28:18.0702347Z   GH_AW_ENGINE_ID: copilot
+2026-12-15T22:28:18.0703391Z   GH_AW_ENGINE_MODEL: auto
+2026-12-15T22:28:18.0704682Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-15T22:28:18.0705822Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-15T22:28:18.0707002Z   GH_AW_AIC: 
+2026-12-15T22:28:18.0707926Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-15T22:28:18.0709017Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-15T22:28:18.0710232Z   GH_AW_NOOP_COMMENT_BODY: 
+2026-12-15T22:28:18.0711414Z   GH_AW_SAFE_OUTPUTS_STAGED: false
+2026-12-15T22:28:18.0712636Z   GH_AW_AUTHORIZATION_PROTECTED_REPORTS: 
+2026-12-15T22:28:18.0713904Z   GH_AW_SAFE_OUTPUTS_RESULT: success
+2026-12-15T22:28:18.0715256Z   GH_AW_ACTIVATION_COMMENT_LINKS: 
+2026-12-15T22:28:18.0716467Z   GH_AW_DETECTION_ACCEPTED: false
+2026-12-15T22:28:18.0717631Z   GH_AW_DETECTION_CONCLUSION: 
+2026-12-15T22:28:18.0718853Z   GH_AW_ALLOWED_DOMAINS: *.github.io,github.com
+2026-12-15T22:28:18.0720208Z   GITHUB_SERVER_URL: https://github.com
+2026-12-15T22:28:18.0721479Z   GITHUB_API_URL: https://api.github.com
+2026-12-15T22:28:18.0722673Z ##[endgroup]
+2026-12-15T22:28:18.2949384Z Comment ID: 
+2026-12-15T22:28:18.2951222Z Comment Repo: 
+2026-12-15T22:28:18.2952672Z Run URL: https://github.com/PawarisMopha/agentics/actions/runs/49662921617
+2026-12-15T22:28:18.2955072Z Workflow Name: Workflow Engineer
+2026-12-15T22:28:18.2956695Z Agent Conclusion: failure
+2026-12-15T22:28:18.2957807Z Safe Outputs Result: success
+2026-12-15T22:28:18.2959339Z Agent output content length: 1124
+2026-12-15T22:28:18.2961334Z No comment ID found and no noop messages to process, skipping comment update

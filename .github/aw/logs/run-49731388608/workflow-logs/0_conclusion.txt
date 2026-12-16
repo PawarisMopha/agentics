@@ -1,0 +1,2208 @@
+﻿2026-12-16T06:11:07.0981688Z Current runner version: '2.338.2'
+2026-12-16T06:11:07.1025111Z ##[group]Runner Image Provisioner
+2026-12-16T06:11:07.1025941Z Hosted Compute Agent
+2026-12-16T06:11:07.1026542Z Version: 20261207.648
+2026-12-16T06:11:07.1027145Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-16T06:11:07.1036406Z Build Date: 2026-12-07T12:11:09Z
+2026-12-16T06:11:07.1037223Z Worker ID: {ff59ac7e-306b-47a1-a671-496ff3feabd8}
+2026-12-16T06:11:07.1038327Z Region: westus3
+2026-12-16T06:11:07.1038922Z Cloud: Azure
+2026-12-16T06:11:07.1039458Z ##[endgroup]
+2026-12-16T06:11:07.1041051Z ##[group]VM Image
+2026-12-16T06:11:07.1041702Z - OS: Linux (x64)
+2026-12-16T06:11:07.1047092Z - Source: Docker
+2026-12-16T06:11:07.1048009Z - Name: ubuntu:24.04
+2026-12-16T06:11:07.1048688Z - Version: 20261213.83.1
+2026-12-16T06:11:07.1049262Z ##[endgroup]
+2026-12-16T06:11:07.1050738Z ##[group]GITHUB_TOKEN Permissions
+2026-12-16T06:11:07.1053143Z Actions: read
+2026-12-16T06:11:07.1053797Z Checks: read
+2026-12-16T06:11:07.1054516Z Contents: write
+2026-12-16T06:11:07.1055128Z Issues: write
+2026-12-16T06:11:07.1055631Z Metadata: read
+2026-12-16T06:11:07.1056196Z PullRequests: write
+2026-12-16T06:11:07.1056729Z ##[endgroup]
+2026-12-16T06:11:07.1072614Z Secret source: Actions
+2026-12-16T06:11:07.1073552Z Cache mode: write
+2026-12-16T06:11:07.1074352Z Prepare workflow directory
+2026-12-16T06:11:07.2614169Z Prepare all required actions
+2026-12-16T06:11:07.2944661Z Getting action download info
+2026-12-16T06:11:07.7916908Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-16T06:11:09.6774028Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-16T06:11:10.2675099Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-16T06:11:10.8461831Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-16T06:11:11.4232495Z Complete job name: conclusion
+2026-12-16T06:11:11.5578670Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-16T06:11:11.5579901Z with:
+2026-12-16T06:11:11.5580408Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-16T06:11:11.5581026Z   job-name: conclusion
+2026-12-16T06:11:11.5581506Z   trace-id: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:11.5582073Z   parent-span-id: 172ec63fcc3be77a
+2026-12-16T06:11:11.5582621Z   safe-output-artifact-client: false
+2026-12-16T06:11:11.5583333Z env:
+2026-12-16T06:11:11.5583758Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:11.5584275Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:11.5584772Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:11.5585279Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:11.5586626Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:11.5588337Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:11.5588839Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:11.5589337Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:11.5589863Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:11.5590454Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:11.5591560Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:11.5593091Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:11.5594415Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:11.5596706Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:11.5597274Z   GH_AW_SETUP_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:11.5598847Z   GH_AW_CURRENT_WORKFLOW_REF: PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main
+2026-12-16T06:11:11.5599822Z   GH_AW_INFO_VERSION: 1.3.6
+2026-12-16T06:11:11.5600363Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-16T06:11:11.5600880Z   GH_AW_INFO_ENGINE_ID: agy
+2026-12-16T06:11:11.5601365Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-16T06:11:11.5601928Z ##[endgroup]
+2026-12-16T06:11:14.8626784Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-16T06:11:14.8692075Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-16T06:11:15.0270250Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-16T06:11:15.4454987Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-16T06:11:15.4541064Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-16T06:11:15.4542947Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-16T06:11:15.4544381Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-16T06:11:15.4572872Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-16T06:11:15.4574610Z ##[endgroup]
+2026-12-16T06:11:15.9450238Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-16T06:11:16.2609362Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-16T06:11:16.6345684Z [info] [otlp] INPUT_TRACE_ID=07b072acb37c06bd65bdd58423d0c837 (will reuse activation trace)
+2026-12-16T06:11:16.6357243Z [info] [otlp] INPUT_PARENT_SPAN_ID=172ec63fcc3be77a (will parent setup span)
+2026-12-16T06:11:16.6366054Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-16T06:11:16.6437872Z [info] [otlp] resolved trace-id=07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:16.6444915Z [info] [otlp] trace-id=07b072acb37c06bd65bdd58423d0c837 written to GITHUB_OUTPUT
+2026-12-16T06:11:16.6453116Z [info] [otlp] span-id=4acfb4c96707422d written to GITHUB_OUTPUT
+2026-12-16T06:11:16.6458281Z [info] [otlp] parent-span-id=172ec63fcc3be77a written to GITHUB_OUTPUT
+2026-12-16T06:11:16.6461963Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-16T06:11:16.6466496Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-16T06:11:16.6482554Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV
+2026-12-16T06:11:16.7066986Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-16T06:11:16.7068221Z with:
+2026-12-16T06:11:16.7068656Z   pattern: {agent,agent-output-fallback}
+2026-12-16T06:11:16.7069209Z   merge-multiple: true
+2026-12-16T06:11:16.7069654Z   path: /tmp/gh-aw/
+2026-12-16T06:11:16.7070117Z   repository: PawarisMopha/agentics
+2026-12-16T06:11:16.7070643Z   run-id: 49731388608
+2026-12-16T06:11:16.7071080Z   skip-decompress: false
+2026-12-16T06:11:16.7071532Z   digest-mismatch: error
+2026-12-16T06:11:16.7071957Z env:
+2026-12-16T06:11:16.7072464Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:16.7073293Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:16.7073797Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:16.7074302Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:16.7077896Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:16.7079282Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:16.7079777Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:16.7080258Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:16.7080784Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:16.7081917Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:16.7085378Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:16.7087166Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:16.7088740Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:16.7100048Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:16.7100812Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:16.7102520Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:16.7103235Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:16.7103859Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:16.7104398Z ##[endgroup]
+2026-12-16T06:11:17.3251723Z Found 5 artifact(s)
+2026-12-16T06:11:17.3259880Z Filtering artifacts by pattern '{agent,agent-output-fallback}'
+2026-12-16T06:11:17.3316544Z Preparing to download the following artifacts:
+2026-12-16T06:11:17.3319834Z - agent-output-fallback (ID: 16969410934, Size: 2717, Expected Digest: sha256:b077aefa4668510c5461fbe0e6c94f441be420bea06fe4b2de32e297c13ad287)
+2026-12-16T06:11:17.3322937Z - agent (ID: 16968782062, Size: 139087, Expected Digest: sha256:8c53e9bc017c1409fea09f7049ddf55af1edec887027cb41a6cf2d6c1167e68a)
+2026-12-16T06:11:17.8048404Z Redirecting to blob download url: https://productionresultssa31.blob.core.windows.net/actions-results/f9245c28-2e84-4f9d-bc3d-21be1736cc24/workflow-job-run-cee0b9d9-6992-5225-978b-059e4a27964f/artifacts/daa0da78a4f899948f184de1c2267d4cff63de5d280692a88333f56508605a86.zip
+2026-12-16T06:11:17.8051745Z Starting download of artifact to: /tmp/gh-aw
+2026-12-16T06:11:17.8286994Z Redirecting to blob download url: https://productionresultssa31.blob.core.windows.net/actions-results/f9245c28-2e84-4f9d-bc3d-21be1736cc24/workflow-job-run-cee0b9d9-6992-5225-978b-059e4a27964f/artifacts/d4f0bc5a29de06b510f9aa428f1eedba926012b591fef7a518e776a7c9bd1824.zip
+2026-12-16T06:11:17.8292031Z Starting download of artifact to: /tmp/gh-aw
+2026-12-16T06:11:18.0101335Z (node:2519) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-16T06:11:18.0103218Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T06:11:18.0679276Z SHA256 digest of downloaded artifact is b077aefa4668510c5461fbe0e6c94f441be420bea06fe4b2de32e297c13ad287
+2026-12-16T06:11:18.0691861Z Artifact download completed successfully.
+2026-12-16T06:11:18.2405637Z SHA256 digest of downloaded artifact is 8c53e9bc017c1409fea09f7049ddf55af1edec887027cb41a6cf2d6c1167e68a
+2026-12-16T06:11:18.2410739Z Artifact download completed successfully.
+2026-12-16T06:11:18.2413822Z Total of 2 artifact(s) downloaded
+2026-12-16T06:11:18.2423303Z Download artifact has finished successfully
+2026-12-16T06:11:18.2653252Z ##[group]Run mkdir -p /tmp/gh-aw/
+2026-12-16T06:11:18.2654011Z [36;1mmkdir -p /tmp/gh-aw/[0m
+2026-12-16T06:11:18.2654617Z [36;1mfind "/tmp/gh-aw/" -type f -print[0m
+2026-12-16T06:11:18.2655330Z [36;1mif [ -f "/tmp/gh-aw/agent_output.json" ]; then[0m
+2026-12-16T06:11:18.2656178Z [36;1m  echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"[0m
+2026-12-16T06:11:18.2656964Z [36;1mfi[0m
+2026-12-16T06:11:18.2666624Z shell: /usr/bin/bash -e {0}
+2026-12-16T06:11:18.2667177Z env:
+2026-12-16T06:11:18.2668016Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:18.2668569Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:18.2669107Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:18.2669650Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:18.2671018Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:18.2672401Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:18.2673144Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:18.2673648Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:18.2674209Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:18.2674821Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:18.2675961Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:18.2677752Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:18.2679142Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:18.2680130Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:18.2680847Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:18.2681743Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:18.2694040Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:18.2694743Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:18.2695318Z ##[endgroup]
+2026-12-16T06:11:18.3143610Z /tmp/gh-aw/pre-agent-audit.txt
+2026-12-16T06:11:18.3144731Z /tmp/gh-aw/sandbox/firewall/audit/squid.conf
+2026-12-16T06:11:18.3145626Z /tmp/gh-aw/sandbox/firewall/audit/awf-resolved-config.json
+2026-12-16T06:11:18.3146546Z /tmp/gh-aw/sandbox/firewall/audit/policy-manifest.json
+2026-12-16T06:11:18.3191196Z /tmp/gh-aw/sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-16T06:11:18.3192011Z /tmp/gh-aw/sandbox/firewall/audit/image-manifest.json
+2026-12-16T06:11:18.3192740Z /tmp/gh-aw/sandbox/firewall/audit/sensitive-paths.json
+2026-12-16T06:11:18.3193426Z /tmp/gh-aw/sandbox/firewall/awf-reflect.json
+2026-12-16T06:11:18.3194165Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:18.3195111Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms
+2026-12-16T06:11:18.3196016Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-16T06:11:18.3196875Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:18.3200068Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:18.3200931Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:18.3201889Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-16T06:11:18.3202682Z /tmp/gh-aw/sandbox/firewall/logs/access.log
+2026-12-16T06:11:18.3203297Z /tmp/gh-aw/sandbox/firewall/logs/cache.log
+2026-12-16T06:11:18.3203911Z /tmp/gh-aw/sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:18.3204514Z /tmp/gh-aw/agent_execution_exit_code.txt
+2026-12-16T06:11:18.3205676Z /tmp/gh-aw/agent_usage.json
+2026-12-16T06:11:18.3209725Z /tmp/gh-aw/agent/harness_retry.json
+2026-12-16T06:11:18.3210415Z /tmp/gh-aw/agent/upstream-errors-fallback.jsonl
+2026-12-16T06:11:18.3211371Z /tmp/gh-aw/agent/model-resolution.json
+2026-12-16T06:11:18.3212007Z /tmp/gh-aw/aw-prompts/user.txt
+2026-12-16T06:11:18.3212549Z /tmp/gh-aw/aw-prompts/system.txt
+2026-12-16T06:11:18.3213094Z /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-16T06:11:18.3213637Z /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-16T06:11:18.3214191Z /tmp/gh-aw/agent-session.jsonl
+2026-12-16T06:11:18.3214717Z /tmp/gh-aw/awf-config.json
+2026-12-16T06:11:18.3215220Z /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:18.3216890Z /tmp/gh-aw/agent_execution.json
+2026-12-16T06:11:18.3217852Z /tmp/gh-aw/otel.jsonl
+2026-12-16T06:11:18.3218461Z /tmp/gh-aw/agent-stdio.log
+2026-12-16T06:11:18.3218970Z /tmp/gh-aw/skill_inventory.json
+2026-12-16T06:11:18.3219508Z /tmp/gh-aw/mcp-logs/tools.json
+2026-12-16T06:11:18.3220052Z /tmp/gh-aw/mcp-logs/mcp-gateway.log
+2026-12-16T06:11:18.3220624Z /tmp/gh-aw/mcp-logs/configuration.jsonl
+2026-12-16T06:11:18.3221204Z /tmp/gh-aw/mcp-logs/gateway.md
+2026-12-16T06:11:18.3221772Z /tmp/gh-aw/mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:18.3222358Z /tmp/gh-aw/mcp-logs/tavily.log
+2026-12-16T06:11:18.3223098Z /tmp/gh-aw/mcp-logs/github.log
+2026-12-16T06:11:18.3223649Z /tmp/gh-aw/mcp-logs/runtime-container.json
+2026-12-16T06:11:18.3224739Z /tmp/gh-aw/mcp-logs/safeoutputs.log
+2026-12-16T06:11:18.3225448Z /tmp/gh-aw/mcp-logs/observed-url-domains.json
+2026-12-16T06:11:18.3226076Z /tmp/gh-aw/otel-metrics.jsonl
+2026-12-16T06:11:18.3346868Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-16T06:11:18.3348155Z with:
+2026-12-16T06:11:18.3348597Z   name: info
+2026-12-16T06:11:18.3349028Z   path: /tmp/gh-aw/
+2026-12-16T06:11:18.3349504Z   merge-multiple: false
+2026-12-16T06:11:18.3350034Z   repository: PawarisMopha/agentics
+2026-12-16T06:11:18.3350583Z   run-id: 49731388608
+2026-12-16T06:11:18.3351049Z   skip-decompress: false
+2026-12-16T06:11:18.3351543Z   digest-mismatch: error
+2026-12-16T06:11:18.3352002Z env:
+2026-12-16T06:11:18.3352434Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:18.3352971Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:18.3353516Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:18.3354060Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:18.3355437Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:18.3356814Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:18.3357588Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:18.3358200Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:18.3358771Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:18.3359480Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:18.3360610Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:18.3362167Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:18.3363522Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:18.3364509Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:18.3365230Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:18.3366115Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:18.3366819Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:18.3367625Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:18.3368203Z ##[endgroup]
+2026-12-16T06:11:18.5324320Z Downloading single artifact
+2026-12-16T06:11:18.8071481Z Preparing to download the following artifacts:
+2026-12-16T06:11:18.8082805Z - info (ID: 16967573256, Size: 829, Expected Digest: sha256:765e3c4dcd66e2a97baa52bc096fc41bb3b1c0dc0bc7b0eae3a08088a640fece)
+2026-12-16T06:11:19.2678925Z Redirecting to blob download url: https://productionresultssa31.blob.core.windows.net/actions-results/f9245c28-2e84-4f9d-bc3d-21be1736cc24/workflow-job-run-170f8ca6-8768-5660-bb79-6cd1a55d3069/artifacts/06271baf49532c879aa3c58b48671884bcc858f09197412d682750496c33e1e1.zip
+2026-12-16T06:11:19.2682752Z Starting download of artifact to: /tmp/gh-aw
+2026-12-16T06:11:19.4791505Z (node:2535) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-16T06:11:19.4794579Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T06:11:19.4845606Z SHA256 digest of downloaded artifact is 765e3c4dcd66e2a97baa52bc096fc41bb3b1c0dc0bc7b0eae3a08088a640fece
+2026-12-16T06:11:19.4851014Z Artifact download completed successfully.
+2026-12-16T06:11:19.4854235Z Total of 1 artifact(s) downloaded
+2026-12-16T06:11:19.4862265Z Download artifact has finished successfully
+2026-12-16T06:11:19.5025018Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-16T06:11:19.5025874Z with:
+2026-12-16T06:11:19.5026516Z   pattern: safe-outputs-items
+2026-12-16T06:11:19.5027059Z   merge-multiple: true
+2026-12-16T06:11:19.5027863Z   path: /tmp/gh-aw/
+2026-12-16T06:11:19.5028364Z   repository: PawarisMopha/agentics
+2026-12-16T06:11:19.5028924Z   run-id: 49731388608
+2026-12-16T06:11:19.5029403Z   skip-decompress: false
+2026-12-16T06:11:19.5029915Z   digest-mismatch: error
+2026-12-16T06:11:19.5030486Z env:
+2026-12-16T06:11:19.5030921Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:19.5031468Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:19.5032001Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:19.5032548Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:19.5033935Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:19.5035326Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:19.5035860Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:19.5036379Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:19.5038150Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:19.5038862Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:19.5040033Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:19.5041628Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:19.5043024Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:19.5044004Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:19.5044739Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:19.5045633Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:19.5046357Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:19.5047000Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:19.5047808Z ##[endgroup]
+2026-12-16T06:11:19.9567034Z Found 5 artifact(s)
+2026-12-16T06:11:19.9574698Z Filtering artifacts by pattern 'safe-outputs-items'
+2026-12-16T06:11:19.9604566Z Preparing to download the following artifacts:
+2026-12-16T06:11:19.9608914Z - safe-outputs-items (ID: 16968332733, Size: 556, Expected Digest: sha256:1d64b953c9fc6ca320b9b77861d18d4d79a5bdf6243f267132757d08802a0453)
+2026-12-16T06:11:20.4588039Z Redirecting to blob download url: https://productionresultssa31.blob.core.windows.net/actions-results/f9245c28-2e84-4f9d-bc3d-21be1736cc24/workflow-job-run-b6b57a01-d9a4-5837-866e-3187a6da100a/artifacts/140086647422da92f7ddc36c3ae296f3ebb1dfa20d074a5f6305bad1022cc591.zip
+2026-12-16T06:11:20.4592054Z Starting download of artifact to: /tmp/gh-aw
+2026-12-16T06:11:20.6712907Z (node:2548) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-16T06:11:20.6716605Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T06:11:20.6866597Z SHA256 digest of downloaded artifact is 1d64b953c9fc6ca320b9b77861d18d4d79a5bdf6243f267132757d08802a0453
+2026-12-16T06:11:20.6872793Z Artifact download completed successfully.
+2026-12-16T06:11:20.6876412Z Total of 1 artifact(s) downloaded
+2026-12-16T06:11:20.6884910Z Download artifact has finished successfully
+2026-12-16T06:11:20.7083821Z ##[group]Run test ! -L /tmp/gh-aw
+2026-12-16T06:11:20.7084965Z [36;1mtest ! -L /tmp/gh-aw[0m
+2026-12-16T06:11:20.7085818Z [36;1mrm -rf -- /tmp/gh-aw/azure-broker[0m
+2026-12-16T06:11:20.7088238Z [36;1mtest ! -e /tmp/gh-aw/azure-broker && test ! -L /tmp/gh-aw/azure-broker[0m
+2026-12-16T06:11:20.7098735Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-16T06:11:20.7099840Z env:
+2026-12-16T06:11:20.7101058Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:20.7102633Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:20.7103979Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:20.7105015Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:20.7110363Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:20.7113464Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:20.7114230Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:20.7115021Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:20.7115865Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:20.7118146Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:20.7120476Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:20.7123733Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:20.7126488Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:20.7128653Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:20.7129861Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:20.7131482Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:20.7133357Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:20.7134635Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:20.7135469Z ##[endgroup]
+2026-12-16T06:11:20.7367036Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:20.7368634Z with:
+2026-12-16T06:11:20.7379285Z   github-token: ***
+2026-12-16T06:11:20.7383630Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_noop_message.cjs'));
+await main();
+
+2026-12-16T06:11:20.7388367Z   debug: false
+2026-12-16T06:11:20.7388944Z   user-agent: actions/github-script
+2026-12-16T06:11:20.7389724Z   result-encoding: json
+2026-12-16T06:11:20.7391062Z   retries: 0
+2026-12-16T06:11:20.7391706Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:20.7392579Z env:
+2026-12-16T06:11:20.7393057Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:20.7393790Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:20.7394550Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:20.7395298Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:20.7398226Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:20.7400874Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:20.7401582Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:20.7402259Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:20.7403037Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:20.7403917Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:20.7406001Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:20.7409240Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:20.7412512Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:20.7414293Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:20.7415402Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:20.7416884Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:20.7418169Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:20.7419337Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:20.7420302Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:20.7421210Z   GH_AW_NOOP_MAX: 2
+2026-12-16T06:11:20.7421840Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:20.7423794Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T06:11:20.7425588Z   GH_AW_ENGINE_ID: agy
+2026-12-16T06:11:20.7426221Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T06:11:20.7426968Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T06:11:20.7429635Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608
+2026-12-16T06:11:20.7431018Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-16T06:11:20.7431803Z   GH_AW_NOOP_REPORT_AS_ISSUE: true
+2026-12-16T06:11:20.7432544Z   GH_AW_AIC: 
+2026-12-16T06:11:20.7433097Z   GH_AW_AMBIENT_CONTEXT: 4408
+2026-12-16T06:11:20.7433860Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-16T06:11:20.7434644Z ##[endgroup]
+2026-12-16T06:11:20.9542164Z Agent output content length: 1184
+2026-12-16T06:11:20.9549632Z No noop items found in agent output
+2026-12-16T06:11:20.9748921Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:20.9750763Z with:
+2026-12-16T06:11:20.9759887Z   github-token: ***
+2026-12-16T06:11:20.9763803Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'missing_tool.cjs'));
+await main();
+
+2026-12-16T06:11:20.9929528Z   debug: false
+2026-12-16T06:11:20.9930241Z   user-agent: actions/github-script
+2026-12-16T06:11:20.9931055Z   result-encoding: json
+2026-12-16T06:11:20.9931679Z   retries: 0
+2026-12-16T06:11:20.9932327Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:20.9937300Z env:
+2026-12-16T06:11:20.9942375Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:20.9943461Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:20.9944426Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:20.9945210Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:20.9948052Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:20.9950568Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:20.9951309Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:20.9951977Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:20.9952756Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:20.9953643Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:20.9955637Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:20.9958703Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:20.9961173Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:20.9962829Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:20.9963910Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:20.9965318Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:20.9966409Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:20.9967334Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:20.9968419Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:20.9969336Z   GH_AW_MISSING_TOOL_CREATE_ISSUE: true
+2026-12-16T06:11:20.9970144Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:20.9971887Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T06:11:20.9974596Z   GH_AW_ENGINE_ID: agy
+2026-12-16T06:11:20.9975215Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T06:11:20.9975964Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T06:11:20.9976708Z ##[endgroup]
+2026-12-16T06:11:21.1379751Z Max count: unlimited
+2026-12-16T06:11:21.1588382Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:21.1589581Z with:
+2026-12-16T06:11:21.1599087Z   github-token: ***
+2026-12-16T06:11:21.1603054Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_incomplete_handler.cjs'));
+await main();
+
+2026-12-16T06:11:21.1607101Z   debug: false
+2026-12-16T06:11:21.1609222Z   user-agent: actions/github-script
+2026-12-16T06:11:21.1610016Z   result-encoding: json
+2026-12-16T06:11:21.1610607Z   retries: 0
+2026-12-16T06:11:21.1611247Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:21.1613217Z env:
+2026-12-16T06:11:21.1613743Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:21.1614563Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:21.1615304Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:21.1616010Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:21.1618640Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:21.1621039Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:21.1621735Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:21.1622395Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:21.1623170Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:21.1624025Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:21.1625945Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:21.1628864Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:21.1631213Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:21.1632795Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:21.1633838Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:21.1635188Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:21.1636214Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:21.1637105Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:21.1638153Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:21.1639066Z   GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: true
+2026-12-16T06:11:21.1639894Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:21.1641524Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T06:11:21.1643804Z   GH_AW_ENGINE_ID: agy
+2026-12-16T06:11:21.1644412Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T06:11:21.1645133Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T06:11:21.1647031Z ##[endgroup]
+2026-12-16T06:11:21.3353386Z Max count: unlimited
+2026-12-16T06:11:21.3591029Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:21.3592187Z with:
+2026-12-16T06:11:21.3602210Z   github-token: ***
+2026-12-16T06:11:21.3606074Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-12-16T06:11:21.3610167Z   debug: false
+2026-12-16T06:11:21.3610738Z   user-agent: actions/github-script
+2026-12-16T06:11:21.3611697Z   result-encoding: json
+2026-12-16T06:11:21.3612275Z   retries: 0
+2026-12-16T06:11:21.3613339Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:21.3614166Z env:
+2026-12-16T06:11:21.3614661Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:21.3615364Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:21.3616091Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:21.3616788Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:21.3619368Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:21.3621706Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:21.3622398Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:21.3623035Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:21.3623780Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:21.3624625Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:21.3626493Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:21.3629729Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:21.3632044Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:21.3633605Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:21.3634644Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:21.3635971Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:21.3636982Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:21.3638050Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:21.3639009Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:21.3639887Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:21.3641541Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T06:11:21.3643578Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608
+2026-12-16T06:11:21.3645165Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-16T06:11:21.3645901Z   GH_AW_ACTIVATION_RESULT: success
+2026-12-16T06:11:21.3646644Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-16T06:11:21.3647645Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 168
+2026-12-16T06:11:21.3648461Z   GH_AW_ENGINE_ID: agy
+2026-12-16T06:11:21.3649093Z   GH_AW_SECRET_VERIFICATION_RESULT: success
+2026-12-16T06:11:21.3649894Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-12-16T06:11:21.3650631Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-12-16T06:11:21.3651412Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-12-16T06:11:21.3652195Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-12-16T06:11:21.3652891Z   GH_AW_AIC: 
+2026-12-16T06:11:21.3653410Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-16T06:11:21.3654143Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-12-16T06:11:21.3655146Z   GH_AW_ENGINE_API_HOSTS: generativelanguage.googleapis.com
+2026-12-16T06:11:21.3656115Z   GH_AW_CODE_PUSH_FAILURE_ERRORS: 
+2026-12-16T06:11:21.3656841Z   GH_AW_CODE_PUSH_FAILURE_COUNT: 0
+2026-12-16T06:11:21.3659505Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-12-16T06:11:21.3660589Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-12-16T06:11:21.3661404Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-12-16T06:11:21.3662171Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-16T06:11:21.3663028Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-16T06:11:21.3663918Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-12-16T06:11:21.3664695Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-16T06:11:21.3665400Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-16T06:11:21.3666154Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-16T06:11:21.3666969Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-12-16T06:11:21.3668205Z   GH_AW_GROUP_REPORTS: false
+2026-12-16T06:11:21.3668906Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-12-16T06:11:21.3669702Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-12-16T06:11:21.3670551Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-12-16T06:11:21.3671336Z   GH_AW_TIMEOUT_MINUTES: 20
+2026-12-16T06:11:21.3671940Z ##[endgroup]
+2026-12-16T06:11:21.7223715Z [ai-credits] aiCredits source=none GH_AW_AIC=(unset)
+2026-12-16T06:11:21.7233187Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-12-16T06:11:21.7237916Z [ai-credits] rateLimitSignal source=none
+2026-12-16T06:11:21.7249854Z Agent conclusion: failure
+2026-12-16T06:11:21.7253171Z Workflow name: Workflow Engineer
+2026-12-16T06:11:21.7256618Z Workflow ID: workflow-engineer
+2026-12-16T06:11:21.7360796Z Secret verification result: success
+2026-12-16T06:11:21.7411015Z Engine secret failure message: (none)
+2026-12-16T06:11:21.7412903Z Assignment error count: 0
+2026-12-16T06:11:21.7413811Z Assign copilot failure count: 0
+2026-12-16T06:11:21.7414826Z Skill install failure count: 0
+2026-12-16T06:11:21.7415695Z Create discussion error count: 0
+2026-12-16T06:11:21.7492083Z Code push failure count: 0
+2026-12-16T06:11:21.7492850Z Checkout PR success: true
+2026-12-16T06:11:21.7493499Z AI credits: (none)
+2026-12-16T06:11:21.7494085Z Configured max AI credits: 1000
+2026-12-16T06:11:21.7494835Z AI credits rate-limit error: false
+2026-12-16T06:11:21.7495719Z Max AI credits exceeded (harness budget abort): false
+2026-12-16T06:11:21.7496674Z Daily workflow AIC guardrail exceeded: false
+2026-12-16T06:11:21.7498066Z Daily workflow AIC guardrail status: skipped; error detail: (none)
+2026-12-16T06:11:21.7499426Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-12-16T06:11:21.7500621Z Inference access error: false
+2026-12-16T06:11:21.7501309Z MCP policy error: false
+2026-12-16T06:11:21.7501925Z Agentic engine timeout: false
+2026-12-16T06:11:21.7502621Z Model not supported error: false
+2026-12-16T06:11:21.7503333Z HTTP 400 response error: false
+2026-12-16T06:11:21.7504068Z Unknown model AI credits error: false
+2026-12-16T06:11:21.7505010Z Unknown model AI credits sources (audit/output): false/false
+2026-12-16T06:11:21.7506116Z Missing model pricing error: false (model: (unknown))
+2026-12-16T06:11:21.7507032Z Shell expansion guard rejected: false
+2026-12-16T06:11:21.7508102Z Push repo-memory result: 
+2026-12-16T06:11:21.7509135Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-12-16T06:11:21.7510324Z Lockdown check failed: false
+2026-12-16T06:11:21.7510991Z OAuth token check failed: false
+2026-12-16T06:11:21.7511692Z Stale lock file check failed: false
+2026-12-16T06:11:21.7512417Z Cache memory enabled: false
+2026-12-16T06:11:21.7513171Z Cache memory restored (from restore outputs): false
+2026-12-16T06:11:21.7514061Z Missing tool report-as-failure: true
+2026-12-16T06:11:21.7514822Z Missing data report-as-failure: true
+2026-12-16T06:11:21.7515567Z Agent output content length: 1184
+2026-12-16T06:11:21.7516643Z Agent emitted 1 report_incomplete signal(s) - activating failure handling
+2026-12-16T06:11:22.3621946Z ##[error]The workflow recorded a report_incomplete signal; task completion was not confirmed. A successful agent job does not confirm task completion. Collector classification: engine_driver_failure. Check the conclusion job summary for runtime evidence, if available. Inspect agent_output.json in the agent artifact or run gh aw audit 49731388608 for runtime evidence.
+2026-12-16T06:11:22.7271585Z Searching for pull request from branch: main
+2026-12-16T06:11:22.9928875Z No pull request found for branch: main
+2026-12-16T06:11:22.9962813Z Parent issue creation is disabled (group-reports: false)
+2026-12-16T06:11:22.9967186Z Checking for existing issue with precise failure metadata for title: "[aw] Workflow Engineer: engine driver crashed"
+2026-12-16T06:11:23.7155756Z Found existing issue #8: https://github.com/PawarisMopha/agentics/issues/8
+2026-12-16T06:11:23.7271473Z Generating failure comment footer with aiCredits context: (none)
+2026-12-16T06:11:24.1561856Z GET /user - 403 with id 1740:2810BA:2F1004:84F77A:6B222B8B in 174ms
+2026-12-16T06:11:24.1567875Z Could not resolve the authenticated comment author; considering bot-authored comments only
+2026-12-16T06:11:25.4706474Z ✓ Updated recurring failure issue #8
+2026-12-16T06:11:25.7996564Z Cascade check: 1 failure issue(s) in the last 60 min (threshold: 10) — no cascade
+2026-12-16T06:11:25.8427836Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:25.8428416Z with:
+2026-12-16T06:11:25.8433215Z   github-token: ***
+2026-12-16T06:11:25.8443596Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_failed_jobs.cjs'));
+await main();
+
+2026-12-16T06:11:25.8445096Z   debug: false
+2026-12-16T06:11:25.8445458Z   user-agent: actions/github-script
+2026-12-16T06:11:25.8445814Z   result-encoding: json
+2026-12-16T06:11:25.8446112Z   retries: 0
+2026-12-16T06:11:25.8446430Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:25.8446822Z env:
+2026-12-16T06:11:25.8449188Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:25.8449608Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:25.8450067Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:25.8450526Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:25.8451415Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:25.8452268Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:25.8452620Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:25.8452932Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:25.8453288Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:25.8454216Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:25.8454994Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:25.8455982Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:25.8457268Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:25.8458174Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:25.8458641Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:25.8459194Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:25.8459651Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:25.8460051Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:25.8460459Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:25.8460866Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:25.8461534Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T06:11:25.8463125Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608
+2026-12-16T06:11:25.8463742Z   GH_AW_REPORT_FAILED_JOBS: true
+2026-12-16T06:11:25.8464069Z ##[endgroup]
+2026-12-16T06:11:26.1865090Z Checking GitHub API rate limit before querying jobs
+2026-12-16T06:11:26.6502915Z Skipping builtin job ID: agent (handled by dedicated failure reporting)
+2026-12-16T06:11:26.6508247Z Checking GitHub API rate limit after querying jobs
+2026-12-16T06:11:26.8990384Z No failed non-builtin jobs found, skipping issue creation
+2026-12-16T06:11:26.9180838Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:26.9181370Z with:
+2026-12-16T06:11:26.9184851Z   github-token: ***
+2026-12-16T06:11:26.9186220Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'notify_comment_error.cjs'));
+await main();
+
+2026-12-16T06:11:26.9188334Z   debug: false
+2026-12-16T06:11:26.9188633Z   user-agent: actions/github-script
+2026-12-16T06:11:26.9188975Z   result-encoding: json
+2026-12-16T06:11:26.9189269Z   retries: 0
+2026-12-16T06:11:26.9189580Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:26.9189939Z env:
+2026-12-16T06:11:26.9190211Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:26.9190547Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:26.9190910Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:26.9191242Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:26.9192113Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:26.9192959Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:26.9193288Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:26.9193598Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:26.9193951Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:26.9194328Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:26.9195029Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:26.9195996Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:26.9196843Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:26.9197645Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:26.9198121Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:26.9198675Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:26.9199123Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:26.9199515Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:26.9199918Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T06:11:26.9200292Z   GH_AW_COMMENT_ID: 
+2026-12-16T06:11:26.9200579Z   GH_AW_COMMENT_REPO: 
+2026-12-16T06:11:26.9201026Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608
+2026-12-16T06:11:26.9201537Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T06:11:26.9201894Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-16T06:11:26.9202223Z   GH_AW_ENGINE_ID: agy
+2026-12-16T06:11:26.9202528Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T06:11:26.9202852Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T06:11:26.9203187Z   GH_AW_AIC: 
+2026-12-16T06:11:26.9203464Z   GH_AW_AMBIENT_CONTEXT: 4408
+2026-12-16T06:11:26.9213224Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-16T06:11:26.9213718Z   GH_AW_NOOP_COMMENT_BODY: 
+2026-12-16T06:11:26.9214072Z   GH_AW_SAFE_OUTPUTS_STAGED: false
+2026-12-16T06:11:26.9214686Z   GH_AW_AUTHORIZATION_PROTECTED_REPORTS: 
+2026-12-16T06:11:26.9215064Z   GH_AW_SAFE_OUTPUTS_RESULT: success
+2026-12-16T06:11:26.9215419Z   GH_AW_ACTIVATION_COMMENT_LINKS: 
+2026-12-16T06:11:26.9215764Z   GH_AW_DETECTION_ACCEPTED: false
+2026-12-16T06:11:26.9216101Z   GH_AW_DETECTION_CONCLUSION: 
+2026-12-16T06:11:26.9224629Z   GH_AW_ALLOWED_DOMAINS: *.goog,*.googleapis.com,*.run.app,api.github.com,archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,generativelanguage.googleapis.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,mcp.tavily.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-16T06:11:26.9230119Z   GITHUB_SERVER_URL: https://github.com
+2026-12-16T06:11:26.9230520Z   GITHUB_API_URL: https://api.github.com
+2026-12-16T06:11:26.9230880Z ##[endgroup]
+2026-12-16T06:11:27.2512462Z Comment ID: 
+2026-12-16T06:11:27.2518587Z Comment Repo: 
+2026-12-16T06:11:27.2521767Z Run URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608
+2026-12-16T06:11:27.2524611Z Workflow Name: Workflow Engineer
+2026-12-16T06:11:27.2527706Z Agent Conclusion: failure
+2026-12-16T06:11:27.2530584Z Safe Outputs Result: success
+2026-12-16T06:11:27.2601409Z Agent output content length: 1184
+2026-12-16T06:11:27.2602098Z No comment ID found and no noop messages to process, skipping comment update
+2026-12-16T06:11:27.2984147Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/collect_usage_artifact_files.sh"
+2026-12-16T06:11:27.2984904Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/collect_usage_artifact_files.sh"[0m
+2026-12-16T06:11:27.2991232Z shell: /usr/bin/bash -e {0}
+2026-12-16T06:11:27.2991574Z env:
+2026-12-16T06:11:27.2991855Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:27.2992191Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:27.2992525Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:27.2992877Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:27.2993744Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:27.2994608Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:27.2994942Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:27.2995261Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:27.2995608Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:27.2996037Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:27.2996743Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:27.2998167Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:27.2999021Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:27.2999709Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:27.3000162Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:27.3000707Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:27.3001152Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:27.3001541Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:27.3001893Z ##[endgroup]
+2026-12-16T06:11:27.4168926Z Usage artifact source file status:
+2026-12-16T06:11:27.4229917Z FOUND: /tmp/gh-aw/aw_info.json
+2026-12-16T06:11:27.4230520Z MISSING: /tmp/gh-aw/runtime/aw_info.json
+2026-12-16T06:11:27.4230927Z MISSING: /tmp/gh-aw/agent/aw_info.json
+2026-12-16T06:11:27.4231364Z MISSING: /tmp/gh-aw/aw-info.jsonl
+2026-12-16T06:11:27.4295681Z FOUND: /tmp/gh-aw/agent_usage.json
+2026-12-16T06:11:27.4296527Z MISSING: /tmp/gh-aw/agent_usage.jsonl
+2026-12-16T06:11:27.4391544Z FOUND: /tmp/gh-aw/agent/harness_retry.json
+2026-12-16T06:11:27.4392592Z MISSING: /tmp/gh-aw/threat-detection/detection_harness_retry.json
+2026-12-16T06:11:27.4393287Z MISSING: /tmp/gh-aw/detection_usage.jsonl
+2026-12-16T06:11:27.4393931Z MISSING: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-16T06:11:27.4394496Z MISSING: /tmp/gh-aw/evals/evals.jsonl
+2026-12-16T06:11:27.4394942Z MISSING: /tmp/gh-aw/evals/evals_status.json
+2026-12-16T06:11:27.4395422Z MISSING: /tmp/gh-aw/evals/evals_token_usage.jsonl
+2026-12-16T06:11:27.4396000Z MISSING: /tmp/gh-aw/evals/execution.json
+2026-12-16T06:11:27.4396474Z MISSING: /tmp/gh-aw/evals/evals/execution.json
+2026-12-16T06:11:27.4396937Z MISSING: /tmp/gh-aw/experiments/state.jsonl
+2026-12-16T06:11:27.4399019Z MISSING: /tmp/gh-aw/experiments/state.json
+2026-12-16T06:11:27.4399887Z MISSING: /tmp/gh-aw/experiments/assignments.json
+2026-12-16T06:11:27.4468594Z FOUND: /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-16T06:11:27.4546166Z FOUND: /tmp/gh-aw/safe-output-items.jsonl
+2026-12-16T06:11:27.4547179Z MISSING: /tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.4550682Z MISSING: /tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/model-routing.jsonl
+2026-12-16T06:11:27.4659327Z FOUND: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.4660428Z MISSING: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/model-routing.jsonl
+2026-12-16T06:11:27.4661537Z MISSING: /tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.4662774Z MISSING: /tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/model-routing.jsonl
+2026-12-16T06:11:27.4663688Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall-audit-logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.4664650Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.4665850Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall/audit/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:27.6999924Z /tmp/gh-aw/usage/agent/execution.json
+2026-12-16T06:11:27.7000829Z /tmp/gh-aw/usage/agent/harness_retry.json
+2026-12-16T06:11:27.7001261Z /tmp/gh-aw/usage/agent/token_usage.jsonl
+2026-12-16T06:11:27.7001637Z /tmp/gh-aw/usage/agent_usage.json
+2026-12-16T06:11:27.7001982Z /tmp/gh-aw/usage/aw_info.json
+2026-12-16T06:11:27.7002346Z /tmp/gh-aw/usage/detection/token_usage.jsonl
+2026-12-16T06:11:27.7002786Z /tmp/gh-aw/usage/github_rate_limits.jsonl
+2026-12-16T06:11:27.7151509Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T06:11:27.7152035Z with:
+2026-12-16T06:11:27.7153345Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_usage_artifacts.cjs'));
+await main();
+
+2026-12-16T06:11:27.7157267Z   github-token: ***
+2026-12-16T06:11:27.7158111Z   debug: false
+2026-12-16T06:11:27.7158425Z   user-agent: actions/github-script
+2026-12-16T06:11:27.7158767Z   result-encoding: json
+2026-12-16T06:11:27.7159070Z   retries: 0
+2026-12-16T06:11:27.7159382Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T06:11:27.7159748Z env:
+2026-12-16T06:11:27.7160018Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:27.7160359Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:27.7160721Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:27.7162016Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:27.7162926Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:27.7163795Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:27.7164127Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:27.7164442Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:27.7164800Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:27.7165182Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:27.7165887Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:27.7168594Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:27.7169538Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:27.7170165Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:27.7170625Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:27.7171177Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:27.7171959Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:27.7172369Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:27.7172768Z   GH_AW_GRADER_MANIFEST_0: {"version":2,"graders":[]}
+2026-12-16T06:11:27.7173161Z   GH_AW_GRADER_MANIFEST_CHUNKS: 1
+2026-12-16T06:11:27.7173486Z   GH_AW_JOB_DURATIONS: 
+2026-12-16T06:11:27.7173826Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-16T06:11:27.7174224Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-16T06:11:27.7174571Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-16T06:11:27.7174902Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-16T06:11:27.7175369Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-16T06:11:27.7175694Z ##[endgroup]
+2026-12-16T06:11:28.0984416Z safe-output-items manifest: 0 item(s) logged (file present but contained no loggable items)
+2026-12-16T06:11:28.1448514Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-16T06:11:30.2515081Z === Unified session ===
+2026-12-16T06:11:30.2515913Z File format version: 1
+2026-12-16T06:11:30.2517231Z Records: 436 (collector=2, workflow=5, github_api=74, otel=3, mcp=11, firewall=283, harness=5, safe_output=1, runtime=1, skill=1, prompt=2, agent=42, model_resolution=1, execution=2, guardrail=1, grader=2)
+2026-12-16T06:11:30.2525062Z 
+2026-12-16T06:11:30.2525266Z Agent source: agent/agent-session.jsonl
+2026-12-16T06:11:30.2525658Z Model: gemini-3.8-flash
+2026-12-16T06:11:30.2525971Z Initialization:
+2026-12-16T06:11:30.2526253Z   Engine: agy
+2026-12-16T06:11:30.2526594Z   Session ID: 23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.2527065Z   Working Directory: /home/runner/work/agentics/agentics
+2026-12-16T06:11:30.2529972Z 
+2026-12-16T06:11:30.2530131Z Statistics:
+2026-12-16T06:11:30.2530413Z   Turns: 1
+2026-12-16T06:11:30.2530680Z   Duration: 12s
+2026-12-16T06:11:30.2530984Z   Tools: 0/3 succeeded
+2026-12-16T06:11:30.2531328Z   Unknown Outcomes: 3
+2026-12-16T06:11:30.2531655Z   Tokens: 14,567 total (14,138 in / 429 out)
+2026-12-16T06:11:30.2532031Z   Cache Read Tokens: 0
+2026-12-16T06:11:30.2532323Z   Errors:
+2026-12-16T06:11:30.2533881Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T06:11:30.2536110Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T06:11:30.2540178Z Please retry in 1h54m59.718377824s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6899s]]
+2026-12-16T06:11:30.2544067Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T06:11:30.2555116Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T06:11:30.2929159Z Please retry in 1h53m32.170827176s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6812s]]
+2026-12-16T06:11:30.2933557Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T06:11:30.2935796Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T06:11:30.2940406Z Please retry in 1h49m58.677957556s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6598s]]
+2026-12-16T06:11:30.2944602Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T06:11:30.2946919Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T06:11:30.2950971Z Please retry in 1h49m25.808355335s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6565s]]
+2026-12-16T06:11:30.2953654Z 
+2026-12-16T06:11:30.2974062Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-16T06:11:30.2974722Z 
+2026-12-16T06:11:30.2975031Z [1] collector/conclusion session.format version=1 [file metadata]
+2026-12-16T06:11:30.2975536Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.2975766Z 
+2026-12-16T06:11:30.2978857Z [2] workflow/activation workflow.info engineId=agy model=gemini-3.8-flash requestedModel=gemini-3.8-flash triggerType=workflow_dispatch cliVersion=v1.4.8 awfVersion=v0.29.23 mcpgVersion= agentVersion=1.3.6 workflow=Workflow Engineer workflowId=PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main workflowCallId=49731388608-1:PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main callerWorkflowRef=PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main repository=PawarisMopha/agentics runId=49731388608 runAttempt=1 ref=refs/heads/main sha=b4f40afe737f5e09875b37c25cbbdd7e8300125b actor=PawarisMopha targetRepo= +0s
+2026-12-16T06:11:30.2982014Z   path=aw_info.json
+2026-12-16T06:11:30.2982202Z 
+2026-12-16T06:11:30.2982497Z [3] workflow/activation model.config [extension payload omitted] [untimed]
+2026-12-16T06:11:30.2982969Z   path=aw_info.json
+2026-12-16T06:11:30.2983140Z 
+2026-12-16T06:11:30.2983682Z [4] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getContent resource=core remaining=4968 limit=5000 +3.267s
+2026-12-16T06:11:30.2984522Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.2984739Z 
+2026-12-16T06:11:30.2985272Z [5] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getContent resource=core remaining=4968 limit=5000 +0.281s
+2026-12-16T06:11:30.2985994Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.2986200Z 
+2026-12-16T06:11:30.2986870Z [6] github_api/workflow github_api.rate_limit source=response_headers operation=repos.getCollaboratorPermissionLevel resource=core remaining=4967 limit=5000 +1.171s
+2026-12-16T06:11:30.2987899Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.2988120Z 
+2026-12-16T06:11:30.2988879Z [7] otel/agent otel.span name=gh-aw.agent.setup traceId=07b072acb37c06bd65bdd58423d0c837 spanId=f8629fcdc8bcaa9c parentSpanId=172ec63fcc3be77a code=1 +14.134s
+2026-12-16T06:11:30.2989679Z   path=otel.jsonl
+2026-12-16T06:11:30.2989859Z 
+2026-12-16T06:11:30.2990631Z [8] otel/agent otel.span name=gh-aw.agent.conclusion traceId=07b072acb37c06bd65bdd58423d0c837 spanId=bae77a0317c4ff9e parentSpanId=f8629fcdc8bcaa9c code=2 message=copilot cli exited with code 3 +7.374s
+2026-12-16T06:11:30.2991563Z   path=otel.jsonl
+2026-12-16T06:11:30.2991739Z 
+2026-12-16T06:11:30.2992499Z [9] mcp/agent mcp.configuration servers=[serverName=github transport=stdio; serverName=safeoutputs transport=stdio; serverName=tavily transport=http tools=[   "tavily_search",   "tavily_extract" ]] +22.7s
+2026-12-16T06:11:30.2993447Z   path=mcp-logs/configuration.jsonl
+2026-12-16T06:11:30.2993682Z 
+2026-12-16T06:11:30.2994031Z [10] mcp/agent mcp.rpc.request serverName=safeoutputs direction=OUT method=tools/list +12.431s
+2026-12-16T06:11:30.2994606Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.2994835Z 
+2026-12-16T06:11:30.2995154Z [11] mcp/agent mcp.rpc.request serverName=tavily direction=OUT method=tools/list +0.001s
+2026-12-16T06:11:30.2995689Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.2995900Z 
+2026-12-16T06:11:30.2996280Z [12] mcp/agent mcp.rpc.response serverName=safeoutputs direction=IN rpcId=1 [response observed] +0.025s
+2026-12-16T06:11:30.2996874Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.2997091Z 
+2026-12-16T06:11:30.3036190Z [13] mcp/agent mcp.rpc.response serverName=tavily direction=IN rpcId=1 [response observed] +0.056s
+2026-12-16T06:11:30.3036976Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3037229Z 
+2026-12-16T06:11:30.3037986Z [14] mcp/agent mcp.rpc.request serverName=tavily direction=OUT method=prompts/list +0.002s
+2026-12-16T06:11:30.3038587Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3038818Z 
+2026-12-16T06:11:30.3039183Z [15] mcp/agent mcp.rpc.response serverName=tavily direction=IN rpcId=1 [response observed] +0.074s
+2026-12-16T06:11:30.3039793Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3040025Z 
+2026-12-16T06:11:30.3040348Z [16] mcp/agent mcp.rpc.request serverName=github direction=OUT method=tools/list +1.746s
+2026-12-16T06:11:30.3040899Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3041115Z 
+2026-12-16T06:11:30.3041717Z [17] mcp/agent mcp.rpc.response serverName=github direction=IN rpcId=1 [response observed] +0.039s
+2026-12-16T06:11:30.3042292Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3042513Z 
+2026-12-16T06:11:30.3042837Z [18] mcp/agent mcp.rpc.request serverName=github direction=OUT method=prompts/list +0.005s
+2026-12-16T06:11:30.3043377Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3043600Z 
+2026-12-16T06:11:30.3043958Z [19] mcp/agent mcp.rpc.response serverName=github direction=IN rpcId=1 [response observed] +0.004s
+2026-12-16T06:11:30.3044520Z   path=mcp-logs/rpc-messages.jsonl
+2026-12-16T06:11:30.3044741Z 
+2026-12-16T06:11:30.3045244Z [20] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=core remaining=4967 limit=5000 +1.733s
+2026-12-16T06:11:30.3045963Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3046187Z 
+2026-12-16T06:11:30.3046672Z [21] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=search remaining=30 limit=30 +0s
+2026-12-16T06:11:30.3123225Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3123788Z 
+2026-12-16T06:11:30.3124356Z [22] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=graphql remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.3125196Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3125430Z 
+2026-12-16T06:11:30.3129437Z [23] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.3130249Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3130474Z 
+2026-12-16T06:11:30.3131392Z [24] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=source_import remaining=100 limit=100 +0s
+2026-12-16T06:11:30.3132125Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3132348Z 
+2026-12-16T06:11:30.3132900Z [25] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-16T06:11:30.3133651Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3133863Z 
+2026-12-16T06:11:30.3134455Z [26] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-16T06:11:30.3135227Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3135448Z 
+2026-12-16T06:11:30.3135938Z [27] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=scim remaining=15000 limit=15000 +0s
+2026-12-16T06:11:30.3136622Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3136830Z 
+2026-12-16T06:11:30.3137606Z [28] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-16T06:11:30.3138367Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3138576Z 
+2026-12-16T06:11:30.3139098Z [29] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-16T06:11:30.3139815Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3140015Z 
+2026-12-16T06:11:30.3140510Z [30] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.3141208Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3141414Z 
+2026-12-16T06:11:30.3141934Z [31] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-16T06:11:30.3142639Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3142849Z 
+2026-12-16T06:11:30.3143341Z [32] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=code_search remaining=10 limit=10 +0s
+2026-12-16T06:11:30.3144024Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3144236Z 
+2026-12-16T06:11:30.3144784Z [33] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.3145695Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3145905Z 
+2026-12-16T06:11:30.3146474Z [34] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_start resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.3147236Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.3147613Z 
+2026-12-16T06:11:30.3148382Z [35] otel/agent otel.span name=gh-aw.agent.agent traceId=07b072acb37c06bd65bdd58423d0c837 spanId=0b7dd1191fb2c63b parentSpanId=bae77a0317c4ff9e code=2 message=copilot cli exited with code 3 +0.053s
+2026-12-16T06:11:30.3149284Z   path=otel.jsonl
+2026-12-16T06:11:30.3149463Z 
+2026-12-16T06:11:30.3149890Z [36] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +14.882s
+2026-12-16T06:11:30.3150457Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3150875Z 
+2026-12-16T06:11:30.3151301Z [37] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.396s
+2026-12-16T06:11:30.3151957Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3291399Z 
+2026-12-16T06:11:30.3292149Z [38] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.046s
+2026-12-16T06:11:30.3292961Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3293214Z 
+2026-12-16T06:11:30.3293734Z [39] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.019s
+2026-12-16T06:11:30.3294837Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3295099Z 
+2026-12-16T06:11:30.3295535Z [40] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.002s
+2026-12-16T06:11:30.3296180Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3296608Z 
+2026-12-16T06:11:30.3297269Z [41] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.114s
+2026-12-16T06:11:30.3298309Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3298554Z 
+2026-12-16T06:11:30.3298960Z [42] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.014s
+2026-12-16T06:11:30.3299602Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3299834Z 
+2026-12-16T06:11:30.3300242Z [43] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.143s
+2026-12-16T06:11:30.3300885Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3301109Z 
+2026-12-16T06:11:30.3301434Z [44] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.299s
+2026-12-16T06:11:30.3301992Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3302377Z 
+2026-12-16T06:11:30.3302920Z [45] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.116s
+2026-12-16T06:11:30.3303543Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3303774Z 
+2026-12-16T06:11:30.3304179Z [46] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.071s
+2026-12-16T06:11:30.3304804Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3305032Z 
+2026-12-16T06:11:30.3305442Z [47] firewall/agent firewall.http_access host=api.github.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.164s
+2026-12-16T06:11:30.3306054Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3306289Z 
+2026-12-16T06:11:30.3306606Z [48] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.682s
+2026-12-16T06:11:30.3307150Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3330357Z 
+2026-12-16T06:11:30.3330796Z [49] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.3331696Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3331945Z 
+2026-12-16T06:11:30.3333593Z [50] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.036s
+2026-12-16T06:11:30.3334235Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3334483Z 
+2026-12-16T06:11:30.3334816Z [51] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.036s
+2026-12-16T06:11:30.3335382Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3335624Z 
+2026-12-16T06:11:30.3335954Z [52] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3336519Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3336756Z 
+2026-12-16T06:11:30.3337156Z [53] firewall/agent firewall.http_access host=github.com:443 method=CONNECT status=200 decision=NONE_NONE +1.174s
+2026-12-16T06:11:30.3338006Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3338252Z 
+2026-12-16T06:11:30.3339647Z [54] firewall/agent firewall.http_access host=release-assets.githubusercontent.com:443 method=CONNECT status=200 decision=NONE_NONE +0.475s
+2026-12-16T06:11:30.3340418Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3340656Z 
+2026-12-16T06:11:30.3341021Z [55] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.385s
+2026-12-16T06:11:30.3341584Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3341821Z 
+2026-12-16T06:11:30.3342205Z [56] firewall/agent firewall.http_access host=github.com method=CONNECT status=200 decision=TCP_TUNNEL +1.52s
+2026-12-16T06:11:30.3343020Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3343271Z 
+2026-12-16T06:11:30.3343792Z [57] firewall/agent firewall.http_access host=release-assets.githubusercontent.com method=CONNECT status=200 decision=TCP_TUNNEL +0.001s
+2026-12-16T06:11:30.3345430Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3345694Z 
+2026-12-16T06:11:30.3346024Z [58] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.515s
+2026-12-16T06:11:30.3346591Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3346923Z 
+2026-12-16T06:11:30.3347168Z [59] harness/agent harness.retry [extension payload omitted] [untimed]
+2026-12-16T06:11:30.3347836Z   path=agent/harness_retry.json
+2026-12-16T06:11:30.3348054Z 
+2026-12-16T06:11:30.3348323Z [60] harness/agent harness.attempt [extension payload omitted] +0.42s
+2026-12-16T06:11:30.3355663Z   path=agent/harness_retry.json
+2026-12-16T06:11:30.3356827Z 
+2026-12-16T06:11:30.3368838Z [61] firewall/agent firewall.http_access host=antigravity-unleash.goog:443 method=CONNECT status=200 decision=NONE_NONE +0.095s
+2026-12-16T06:11:30.3369721Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3369980Z 
+2026-12-16T06:11:30.3370553Z [62] firewall/agent firewall.http_access host=antigravity-unleash.goog:443 method=CONNECT status=200 decision=NONE_NONE +0s
+2026-12-16T06:11:30.3371248Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3371488Z 
+2026-12-16T06:11:30.3371945Z [63] firewall/agent firewall.http_access host=antigravity-unleash.goog method=CONNECT status=200 decision=TCP_TUNNEL +0.077s
+2026-12-16T06:11:30.3372618Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3372856Z 
+2026-12-16T06:11:30.3373254Z [64] firewall/agent firewall.http_access host=github.com:443 method=CONNECT status=200 decision=NONE_NONE +0.108s
+2026-12-16T06:11:30.3374882Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3375143Z 
+2026-12-16T06:11:30.3375890Z [65] firewall/agent firewall.http_access host=antigravity-cli-auto-updater-974169037036.us-central1.run.app:443 method=CONNECT status=200 decision=NONE_NONE +0.219s
+2026-12-16T06:11:30.3376758Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3376997Z 
+2026-12-16T06:11:30.3430615Z [66] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.007s
+2026-12-16T06:11:30.3432082Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3432340Z 
+2026-12-16T06:11:30.3432809Z [67] firewall/agent firewall.http_access host=storage.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +0.097s
+2026-12-16T06:11:30.3434349Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3434613Z 
+2026-12-16T06:11:30.3435151Z [68] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.043s
+2026-12-16T06:11:30.3435892Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3436128Z 
+2026-12-16T06:11:30.3436468Z [69] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.97s
+2026-12-16T06:11:30.3437027Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3437272Z 
+2026-12-16T06:11:30.3437735Z [70] firewall/agent firewall.event event=TRACK_START status=200 +0.982s
+2026-12-16T06:11:30.3438356Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3438707Z 
+2026-12-16T06:11:30.3439224Z [71] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.001s
+2026-12-16T06:11:30.3439982Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3440218Z 
+2026-12-16T06:11:30.3440428Z [72] firewall/agent firewall.event event=TRACK_END +0.005s
+2026-12-16T06:11:30.3440999Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3441325Z 
+2026-12-16T06:11:30.3442224Z [73] firewall/agent firewall.token_usage provider=gemini model=gemini-3.1-flash-lite durationMs=2224 inputTokens=4408 outputTokens=4 cacheReadInputTokens=0 cacheCreationInputTokens=0 +0.003s
+2026-12-16T06:11:30.3443221Z   path=sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:30.3443528Z 
+2026-12-16T06:11:30.3443977Z [74] firewall/agent firewall.http_access host=storage.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.484s
+2026-12-16T06:11:30.3445619Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3445875Z 
+2026-12-16T06:11:30.3446501Z [75] firewall/agent firewall.http_access host=antigravity-cli-auto-updater-974169037036.us-central1.run.app method=CONNECT status=200 decision=TCP_TUNNEL +0.001s
+2026-12-16T06:11:30.3447336Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3465308Z 
+2026-12-16T06:11:30.3465682Z [76] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.557s
+2026-12-16T06:11:30.3466265Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3466512Z 
+2026-12-16T06:11:30.3467055Z [77] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.295s
+2026-12-16T06:11:30.3468384Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3468963Z 
+2026-12-16T06:11:30.3469233Z [78] firewall/agent firewall.event event=TRACK_START status=503 +0.001s
+2026-12-16T06:11:30.3469835Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3470184Z 
+2026-12-16T06:11:30.3470420Z [79] firewall/agent firewall.event event=TRACK_END status=503 +0.004s
+2026-12-16T06:11:30.3470983Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3471307Z 
+2026-12-16T06:11:30.3471578Z [80] firewall/agent firewall.upstream_error [extension payload omitted] +0s
+2026-12-16T06:11:30.3472184Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.3472504Z 
+2026-12-16T06:11:30.3472947Z [81] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +1.29s
+2026-12-16T06:11:30.3473599Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3473836Z 
+2026-12-16T06:11:30.3474253Z [82] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +0s
+2026-12-16T06:11:30.3474888Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3475602Z 
+2026-12-16T06:11:30.3476039Z [83] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.022s
+2026-12-16T06:11:30.3476916Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3477234Z 
+2026-12-16T06:11:30.3477738Z [84] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.423s
+2026-12-16T06:11:30.3478285Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3478541Z 
+2026-12-16T06:11:30.3478819Z [85] firewall/agent firewall.event event=otel_span status={   "code": 1 } +1.926s
+2026-12-16T06:11:30.3479368Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.3479646Z 
+2026-12-16T06:11:30.3479994Z [86] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 503" } +0s
+2026-12-16T06:11:30.3480603Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.3480874Z 
+2026-12-16T06:11:30.3481191Z [87] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.107s
+2026-12-16T06:11:30.3481731Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3481963Z 
+2026-12-16T06:11:30.3482278Z [88] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3482813Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3483046Z 
+2026-12-16T06:11:30.3483554Z [89] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.638s
+2026-12-16T06:11:30.3484271Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3484500Z 
+2026-12-16T06:11:30.3484903Z [90] firewall/agent firewall.event event=TRACK_START status=503 +0.002s
+2026-12-16T06:11:30.3485496Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3485838Z 
+2026-12-16T06:11:30.3486079Z [91] firewall/agent firewall.event event=TRACK_END status=503 +0.001s
+2026-12-16T06:11:30.3486649Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3487006Z 
+2026-12-16T06:11:30.3487276Z [92] firewall/agent firewall.upstream_error [extension payload omitted] +0s
+2026-12-16T06:11:30.3526143Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.3526515Z 
+2026-12-16T06:11:30.3526856Z [93] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.394s
+2026-12-16T06:11:30.3527677Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3528012Z 
+2026-12-16T06:11:30.3528354Z [94] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3528931Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3529167Z 
+2026-12-16T06:11:30.3529532Z [95] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 503" } +1.574s
+2026-12-16T06:11:30.3530181Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.3530488Z 
+2026-12-16T06:11:30.3530807Z [96] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.46s
+2026-12-16T06:11:30.3531376Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3531616Z 
+2026-12-16T06:11:30.3532130Z [97] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +1.769s
+2026-12-16T06:11:30.3532858Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3533089Z 
+2026-12-16T06:11:30.3533347Z [98] firewall/agent firewall.event event=TRACK_START status=429 +0.002s
+2026-12-16T06:11:30.3533937Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3534282Z 
+2026-12-16T06:11:30.3534563Z [99] firewall/agent firewall.upstream_error [extension payload omitted] +0.001s
+2026-12-16T06:11:30.3535152Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.3535473Z 
+2026-12-16T06:11:30.3535718Z [100] firewall/agent firewall.event event=TRACK_END status=429 +0.001s
+2026-12-16T06:11:30.3536496Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3536833Z 
+2026-12-16T06:11:30.3537265Z [101] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.127s
+2026-12-16T06:11:30.3550196Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3550477Z 
+2026-12-16T06:11:30.3550899Z [102] firewall/agent firewall.http_access host=github.com method=CONNECT status=200 decision=TCP_TUNNEL +0.001s
+2026-12-16T06:11:30.3551537Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3551772Z 
+2026-12-16T06:11:30.3552842Z [103] firewall/agent firewall.http_access host=antigravity-unleash.goog method=CONNECT status=200 decision=TCP_TUNNEL +0.005s
+2026-12-16T06:11:30.3553798Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3554048Z 
+2026-12-16T06:11:30.3554381Z [104] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.128s
+2026-12-16T06:11:30.3554941Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3555176Z 
+2026-12-16T06:11:30.3555497Z [105] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3556047Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3556285Z 
+2026-12-16T06:11:30.3556607Z [106] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3557154Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3557593Z 
+2026-12-16T06:11:30.3557991Z [107] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 429" } +0.675s
+2026-12-16T06:11:30.3558917Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.3559213Z 
+2026-12-16T06:11:30.3559478Z [108] harness/agent harness.attempt [extension payload omitted] +0.141s
+2026-12-16T06:11:30.3560230Z   path=agent/harness_retry.json
+2026-12-16T06:11:30.3560653Z 
+2026-12-16T06:11:30.3561079Z [109] firewall/agent firewall.http_access host=github.com:443 method=CONNECT status=200 decision=NONE_NONE +0.245s
+2026-12-16T06:11:30.3561702Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3561936Z 
+2026-12-16T06:11:30.3562266Z [110] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.972s
+2026-12-16T06:11:30.3562825Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3563058Z 
+2026-12-16T06:11:30.3563384Z [111] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3563920Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3564150Z 
+2026-12-16T06:11:30.3564601Z [112] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +1.907s
+2026-12-16T06:11:30.3565266Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3565498Z 
+2026-12-16T06:11:30.3565812Z [113] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.125s
+2026-12-16T06:11:30.3566358Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3566584Z 
+2026-12-16T06:11:30.3566906Z [114] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3617863Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3618190Z 
+2026-12-16T06:11:30.3618561Z [115] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3619149Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3619394Z 
+2026-12-16T06:11:30.3619727Z [116] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3620309Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3620548Z 
+2026-12-16T06:11:30.3620876Z [117] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3621431Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3621664Z 
+2026-12-16T06:11:30.3622175Z [118] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.3622729Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3622961Z 
+2026-12-16T06:11:30.3623278Z [119] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.3623807Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3624035Z 
+2026-12-16T06:11:30.3624352Z [120] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.3624888Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3625117Z 
+2026-12-16T06:11:30.3625434Z [121] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3625962Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3626188Z 
+2026-12-16T06:11:30.3626500Z [122] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3627036Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3627261Z 
+2026-12-16T06:11:30.3671655Z [123] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3672333Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3672584Z 
+2026-12-16T06:11:30.3672929Z [124] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3673481Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3673717Z 
+2026-12-16T06:11:30.3674042Z [125] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3674803Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3675047Z 
+2026-12-16T06:11:30.3675448Z [126] firewall/agent firewall.http_access host=github.com method=CONNECT status=200 decision=TCP_TUNNEL +0.63s
+2026-12-16T06:11:30.3676064Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3676302Z 
+2026-12-16T06:11:30.3676633Z [127] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.403s
+2026-12-16T06:11:30.3677199Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3677727Z 
+2026-12-16T06:11:30.3678059Z [128] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.3678628Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3678865Z 
+2026-12-16T06:11:30.3679186Z [129] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3679725Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3680918Z 
+2026-12-16T06:11:30.3681301Z [130] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3681883Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3682126Z 
+2026-12-16T06:11:30.3682452Z [131] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3682995Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3683234Z 
+2026-12-16T06:11:30.3683552Z [132] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3684091Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3684320Z 
+2026-12-16T06:11:30.3684630Z [133] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3685163Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3685388Z 
+2026-12-16T06:11:30.3685702Z [134] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.031s
+2026-12-16T06:11:30.3686231Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3686466Z 
+2026-12-16T06:11:30.3686781Z [135] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.038s
+2026-12-16T06:11:30.3687316Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3687751Z 
+2026-12-16T06:11:30.3688074Z [136] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3688778Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3689006Z 
+2026-12-16T06:11:30.3689321Z [137] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3689859Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3690086Z 
+2026-12-16T06:11:30.3690393Z [138] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3690932Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3691158Z 
+2026-12-16T06:11:30.3691477Z [139] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.3692009Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3692235Z 
+2026-12-16T06:11:30.3692558Z [140] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3693092Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3693325Z 
+2026-12-16T06:11:30.3693643Z [141] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3694174Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3694401Z 
+2026-12-16T06:11:30.3694713Z [142] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.031s
+2026-12-16T06:11:30.3695248Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3695474Z 
+2026-12-16T06:11:30.3695781Z [143] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3696314Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3696542Z 
+2026-12-16T06:11:30.3696977Z [144] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3717991Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3718294Z 
+2026-12-16T06:11:30.3718658Z [145] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3719277Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3719524Z 
+2026-12-16T06:11:30.3719859Z [146] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3720420Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3720660Z 
+2026-12-16T06:11:30.3721094Z [147] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3722974Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3723224Z 
+2026-12-16T06:11:30.3723550Z [148] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.3724362Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3724597Z 
+2026-12-16T06:11:30.3724922Z [149] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3725463Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3725700Z 
+2026-12-16T06:11:30.3726041Z [150] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3726591Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3726823Z 
+2026-12-16T06:11:30.3727145Z [151] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.3727882Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3728196Z 
+2026-12-16T06:11:30.3728442Z [152] firewall/agent firewall.event event=TRACK_START status=200 +1.441s
+2026-12-16T06:11:30.3729027Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3729359Z 
+2026-12-16T06:11:30.3729566Z [153] firewall/agent firewall.event event=TRACK_END +0.01s
+2026-12-16T06:11:30.3730096Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3730424Z 
+2026-12-16T06:11:30.3730927Z [154] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0s
+2026-12-16T06:11:30.3731845Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3732074Z 
+2026-12-16T06:11:30.3732779Z [155] firewall/agent firewall.token_usage provider=gemini model=gemini-3.8-flash durationMs=81666 inputTokens=14131 outputTokens=36 cacheReadInputTokens=0 cacheCreationInputTokens=0 +0.002s
+2026-12-16T06:11:30.3733748Z   path=sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:30.3734052Z 
+2026-12-16T06:11:30.3734557Z [156] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.148s
+2026-12-16T06:11:30.3735276Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3735511Z 
+2026-12-16T06:11:30.3736014Z [157] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.096s
+2026-12-16T06:11:30.3736755Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3737003Z 
+2026-12-16T06:11:30.3978133Z [158] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.201s
+2026-12-16T06:11:30.3979196Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.3979466Z 
+2026-12-16T06:11:30.3979729Z [159] firewall/agent firewall.event event=TRACK_START status=429 +0.002s
+2026-12-16T06:11:30.3980353Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.3980698Z 
+2026-12-16T06:11:30.3980939Z [160] firewall/agent firewall.event event=TRACK_END status=429 +0.001s
+2026-12-16T06:11:30.3981598Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4128576Z 
+2026-12-16T06:11:30.4129474Z [161] firewall/agent firewall.upstream_error [extension payload omitted] +0s
+2026-12-16T06:11:30.4130186Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.4130537Z 
+2026-12-16T06:11:30.4130881Z [162] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.132s
+2026-12-16T06:11:30.4131474Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4131718Z 
+2026-12-16T06:11:30.4132162Z [163] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.03s
+2026-12-16T06:11:30.4132825Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4133074Z 
+2026-12-16T06:11:30.4133408Z [164] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.004s
+2026-12-16T06:11:30.4133981Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4134223Z 
+2026-12-16T06:11:30.4134542Z [165] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4135426Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4135887Z 
+2026-12-16T06:11:30.4136184Z [166] firewall/agent firewall.event event=otel_span status={   "code": 1 } +0.356s
+2026-12-16T06:11:30.4136760Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4137051Z 
+2026-12-16T06:11:30.4138633Z [167] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 429" } +0s
+2026-12-16T06:11:30.4139530Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4139837Z 
+2026-12-16T06:11:30.4140171Z [168] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.678s
+2026-12-16T06:11:30.4140737Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4140976Z 
+2026-12-16T06:11:30.4141311Z [169] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4141868Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4142106Z 
+2026-12-16T06:11:30.4142367Z [170] harness/agent harness.attempt [extension payload omitted] +1.907s
+2026-12-16T06:11:30.4142841Z   path=agent/harness_retry.json
+2026-12-16T06:11:30.4143051Z 
+2026-12-16T06:11:30.4143371Z [171] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.134s
+2026-12-16T06:11:30.4144163Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4144408Z 
+2026-12-16T06:11:30.4144827Z [172] firewall/agent firewall.http_access host=github.com:443 method=CONNECT status=200 decision=NONE_NONE +0.092s
+2026-12-16T06:11:30.4145461Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4145704Z 
+2026-12-16T06:11:30.4146816Z [173] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.941s
+2026-12-16T06:11:30.4167824Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4168189Z 
+2026-12-16T06:11:30.4168565Z [174] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4169187Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4169436Z 
+2026-12-16T06:11:30.4169886Z [175] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +0.953s
+2026-12-16T06:11:30.4170598Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4170854Z 
+2026-12-16T06:11:30.4171189Z [176] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.08s
+2026-12-16T06:11:30.4171748Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4172007Z 
+2026-12-16T06:11:30.4172345Z [177] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4172914Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4173153Z 
+2026-12-16T06:11:30.4173475Z [178] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4174019Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4174252Z 
+2026-12-16T06:11:30.4174788Z [179] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4175366Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4175604Z 
+2026-12-16T06:11:30.4175922Z [180] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4176492Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4176730Z 
+2026-12-16T06:11:30.4177057Z [181] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4208479Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4208774Z 
+2026-12-16T06:11:30.4209129Z [182] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4209704Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4209950Z 
+2026-12-16T06:11:30.4210281Z [183] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4210851Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4211089Z 
+2026-12-16T06:11:30.4211412Z [184] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4211964Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4212199Z 
+2026-12-16T06:11:30.4212530Z [185] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4213093Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4213328Z 
+2026-12-16T06:11:30.4213647Z [186] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4214199Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4214476Z 
+2026-12-16T06:11:30.4214788Z [187] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4215338Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4215571Z 
+2026-12-16T06:11:30.4215974Z [188] firewall/agent firewall.http_access host=github.com method=CONNECT status=200 decision=TCP_TUNNEL +1.702s
+2026-12-16T06:11:30.4216589Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4216819Z 
+2026-12-16T06:11:30.4217138Z [189] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.33s
+2026-12-16T06:11:30.4218177Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4218414Z 
+2026-12-16T06:11:30.4218732Z [190] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4219271Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4219504Z 
+2026-12-16T06:11:30.4219819Z [191] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4220365Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4220590Z 
+2026-12-16T06:11:30.4220907Z [192] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4221456Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4221685Z 
+2026-12-16T06:11:30.4221994Z [193] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4222527Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4222753Z 
+2026-12-16T06:11:30.4223061Z [194] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4223620Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4223868Z 
+2026-12-16T06:11:30.4224189Z [195] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4224733Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4224964Z 
+2026-12-16T06:11:30.4225282Z [196] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4225834Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4226069Z 
+2026-12-16T06:11:30.4226515Z [197] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4227219Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4245520Z 
+2026-12-16T06:11:30.4245936Z [198] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4246545Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4246822Z 
+2026-12-16T06:11:30.4247164Z [199] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4248119Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4248365Z 
+2026-12-16T06:11:30.4248697Z [200] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4249249Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4249484Z 
+2026-12-16T06:11:30.4249805Z [201] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.031s
+2026-12-16T06:11:30.4250355Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4250585Z 
+2026-12-16T06:11:30.4250906Z [202] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4251450Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4251675Z 
+2026-12-16T06:11:30.4251990Z [203] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4252543Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4252775Z 
+2026-12-16T06:11:30.4253091Z [204] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4253629Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4253860Z 
+2026-12-16T06:11:30.4254174Z [205] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4254754Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4254987Z 
+2026-12-16T06:11:30.4255299Z [206] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4255849Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4256081Z 
+2026-12-16T06:11:30.4256390Z [207] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4256929Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4257560Z 
+2026-12-16T06:11:30.4257892Z [208] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4258434Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4258662Z 
+2026-12-16T06:11:30.4258974Z [209] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4259510Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4259741Z 
+2026-12-16T06:11:30.4260050Z [210] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4260585Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4260814Z 
+2026-12-16T06:11:30.4261128Z [211] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4261667Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4261894Z 
+2026-12-16T06:11:30.4262202Z [212] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4262748Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4262977Z 
+2026-12-16T06:11:30.4263289Z [213] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4263821Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4264051Z 
+2026-12-16T06:11:30.4264360Z [214] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.4264899Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4265127Z 
+2026-12-16T06:11:30.4265438Z [215] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.4266084Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4266321Z 
+2026-12-16T06:11:30.4266631Z [216] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.031s
+2026-12-16T06:11:30.4267167Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4322556Z 
+2026-12-16T06:11:30.4323019Z [217] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.04s
+2026-12-16T06:11:30.4323690Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4323950Z 
+2026-12-16T06:11:30.4324292Z [218] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.039s
+2026-12-16T06:11:30.4324868Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4325131Z 
+2026-12-16T06:11:30.4325460Z [219] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.039s
+2026-12-16T06:11:30.4326016Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4326258Z 
+2026-12-16T06:11:30.4326595Z [220] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4327151Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4327696Z 
+2026-12-16T06:11:30.4328144Z [221] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +1.601s
+2026-12-16T06:11:30.4328817Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4329052Z 
+2026-12-16T06:11:30.4329370Z [222] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.433s
+2026-12-16T06:11:30.4330010Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4330244Z 
+2026-12-16T06:11:30.4330561Z [223] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4341044Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4341341Z 
+2026-12-16T06:11:30.4341690Z [224] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.4342264Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4342533Z 
+2026-12-16T06:11:30.4342863Z [225] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.038s
+2026-12-16T06:11:30.4343421Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4343664Z 
+2026-12-16T06:11:30.4343988Z [226] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4344876Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4345115Z 
+2026-12-16T06:11:30.4345436Z [227] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4345986Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4346226Z 
+2026-12-16T06:11:30.4346544Z [228] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4347080Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4347312Z 
+2026-12-16T06:11:30.4441691Z [229] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4442423Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4442681Z 
+2026-12-16T06:11:30.4443028Z [230] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4443593Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4443848Z 
+2026-12-16T06:11:30.4444179Z [231] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4444756Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4444996Z 
+2026-12-16T06:11:30.4445317Z [232] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.036s
+2026-12-16T06:11:30.4445873Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4446108Z 
+2026-12-16T06:11:30.4446437Z [233] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4446982Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4447214Z 
+2026-12-16T06:11:30.4448150Z [234] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4448736Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4448970Z 
+2026-12-16T06:11:30.4449281Z [235] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4449821Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4450051Z 
+2026-12-16T06:11:30.4450362Z [236] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4450904Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4451142Z 
+2026-12-16T06:11:30.4451458Z [237] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4452015Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4452249Z 
+2026-12-16T06:11:30.4452566Z [238] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4453110Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4453333Z 
+2026-12-16T06:11:30.4453653Z [239] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4454220Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4454458Z 
+2026-12-16T06:11:30.4454788Z [240] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4455328Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4455560Z 
+2026-12-16T06:11:30.4455878Z [241] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4456416Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4456727Z 
+2026-12-16T06:11:30.4457032Z [242] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.4457737Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4457967Z 
+2026-12-16T06:11:30.4458287Z [243] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4458823Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4459044Z 
+2026-12-16T06:11:30.4459354Z [244] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.036s
+2026-12-16T06:11:30.4460044Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4460271Z 
+2026-12-16T06:11:30.4460578Z [245] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4461105Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4461522Z 
+2026-12-16T06:11:30.4461837Z [246] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4462371Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4462602Z 
+2026-12-16T06:11:30.4462906Z [247] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4463454Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4463681Z 
+2026-12-16T06:11:30.4463990Z [248] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4464549Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4464773Z 
+2026-12-16T06:11:30.4465090Z [249] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4466089Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4466513Z 
+2026-12-16T06:11:30.4466971Z [250] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4490312Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4490605Z 
+2026-12-16T06:11:30.4490961Z [251] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4491534Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4491782Z 
+2026-12-16T06:11:30.4492495Z [252] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4493098Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4493336Z 
+2026-12-16T06:11:30.4493661Z [253] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4494214Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4494454Z 
+2026-12-16T06:11:30.4494779Z [254] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4495334Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4495574Z 
+2026-12-16T06:11:30.4495897Z [255] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4496439Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4497173Z 
+2026-12-16T06:11:30.4498645Z [256] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4499239Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4499486Z 
+2026-12-16T06:11:30.4499817Z [257] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4500371Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4500606Z 
+2026-12-16T06:11:30.4500923Z [258] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4501473Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4501701Z 
+2026-12-16T06:11:30.4502018Z [259] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4502560Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4502790Z 
+2026-12-16T06:11:30.4503104Z [260] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4503636Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4503904Z 
+2026-12-16T06:11:30.4504231Z [261] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4504780Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4505012Z 
+2026-12-16T06:11:30.4505322Z [262] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4505865Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4506261Z 
+2026-12-16T06:11:30.4506575Z [263] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4507115Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4507339Z 
+2026-12-16T06:11:30.4507856Z [264] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4508405Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4508638Z 
+2026-12-16T06:11:30.4508950Z [265] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4509480Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4509712Z 
+2026-12-16T06:11:30.4510028Z [266] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4510563Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4510795Z 
+2026-12-16T06:11:30.4511099Z [267] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4511643Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4511867Z 
+2026-12-16T06:11:30.4512175Z [268] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4512704Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4512924Z 
+2026-12-16T06:11:30.4513233Z [269] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4513765Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4513989Z 
+2026-12-16T06:11:30.4514299Z [270] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4514938Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4515181Z 
+2026-12-16T06:11:30.4515490Z [271] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.034s
+2026-12-16T06:11:30.4516382Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4516832Z 
+2026-12-16T06:11:30.4517221Z [272] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4548263Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4548539Z 
+2026-12-16T06:11:30.4548879Z [273] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4549446Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4549678Z 
+2026-12-16T06:11:30.4550013Z [274] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4550577Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4550815Z 
+2026-12-16T06:11:30.4551086Z [275] firewall/agent firewall.event event=TRACK_START status=200 +1.296s
+2026-12-16T06:11:30.4551679Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4552128Z 
+2026-12-16T06:11:30.4552649Z [276] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.004s
+2026-12-16T06:11:30.4553389Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4553627Z 
+2026-12-16T06:11:30.4553829Z [277] firewall/agent firewall.event event=TRACK_END +0.001s
+2026-12-16T06:11:30.4554376Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4554715Z 
+2026-12-16T06:11:30.4555424Z [278] firewall/agent firewall.token_usage provider=gemini model=gemini-3.8-flash durationMs=202451 inputTokens=14139 outputTokens=36 cacheReadInputTokens=0 cacheCreationInputTokens=0 +0.002s
+2026-12-16T06:11:30.4556398Z   path=sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:30.4556700Z 
+2026-12-16T06:11:30.4557212Z [279] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.192s
+2026-12-16T06:11:30.4558132Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4558375Z 
+2026-12-16T06:11:30.4558879Z [280] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.124s
+2026-12-16T06:11:30.4559801Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4560030Z 
+2026-12-16T06:11:30.4560527Z [281] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.21s
+2026-12-16T06:11:30.4561237Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4561471Z 
+2026-12-16T06:11:30.4561719Z [282] firewall/agent firewall.event event=TRACK_START status=429 +0.002s
+2026-12-16T06:11:30.4562290Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4562629Z 
+2026-12-16T06:11:30.4562875Z [283] firewall/agent firewall.event event=TRACK_END status=429 +0.002s
+2026-12-16T06:11:30.4563444Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4563771Z 
+2026-12-16T06:11:30.4564033Z [284] firewall/agent firewall.upstream_error [extension payload omitted] +0s
+2026-12-16T06:11:30.4564627Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.4564942Z 
+2026-12-16T06:11:30.4565384Z [285] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +0.155s
+2026-12-16T06:11:30.4566037Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4566263Z 
+2026-12-16T06:11:30.4566584Z [286] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.044s
+2026-12-16T06:11:30.4567131Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4627730Z 
+2026-12-16T06:11:30.4628511Z [287] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.095s
+2026-12-16T06:11:30.4629231Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4629486Z 
+2026-12-16T06:11:30.4629837Z [288] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.938s
+2026-12-16T06:11:30.4630408Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4630654Z 
+2026-12-16T06:11:30.4630973Z [289] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4631511Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4631745Z 
+2026-12-16T06:11:30.4632029Z [290] firewall/agent firewall.event event=otel_span status={   "code": 1 } +0.204s
+2026-12-16T06:11:30.4632591Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4632875Z 
+2026-12-16T06:11:30.4633225Z [291] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 429" } +0s
+2026-12-16T06:11:30.4633842Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4634813Z 
+2026-12-16T06:11:30.4635164Z [292] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.829s
+2026-12-16T06:11:30.4635742Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4635990Z 
+2026-12-16T06:11:30.4636315Z [293] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4636876Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4637110Z 
+2026-12-16T06:11:30.4637637Z [294] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4638195Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4638438Z 
+2026-12-16T06:11:30.4638767Z [295] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4639324Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4639559Z 
+2026-12-16T06:11:30.4639882Z [296] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4640428Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4640661Z 
+2026-12-16T06:11:30.4640979Z [297] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4641517Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4641920Z 
+2026-12-16T06:11:30.4642237Z [298] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4642806Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4643038Z 
+2026-12-16T06:11:30.4643288Z [299] harness/agent harness.attempt [extension payload omitted] +1.804s
+2026-12-16T06:11:30.4643751Z   path=agent/harness_retry.json
+2026-12-16T06:11:30.4643962Z 
+2026-12-16T06:11:30.4644361Z [300] firewall/agent firewall.http_access host=github.com:443 method=CONNECT status=200 decision=NONE_NONE +0.237s
+2026-12-16T06:11:30.4644994Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4645234Z 
+2026-12-16T06:11:30.4645560Z [301] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.005s
+2026-12-16T06:11:30.4646117Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4646354Z 
+2026-12-16T06:11:30.4646673Z [302] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.035s
+2026-12-16T06:11:30.4647216Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4678017Z 
+2026-12-16T06:11:30.4678415Z [303] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.037s
+2026-12-16T06:11:30.4679029Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4679285Z 
+2026-12-16T06:11:30.4679742Z [304] firewall/agent firewall.http_access host=play.googleapis.com:443 method=CONNECT status=200 decision=NONE_NONE +0.829s
+2026-12-16T06:11:30.4680402Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4680651Z 
+2026-12-16T06:11:30.4680989Z [305] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +1.205s
+2026-12-16T06:11:30.4681764Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4682014Z 
+2026-12-16T06:11:30.4682337Z [306] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.032s
+2026-12-16T06:11:30.4682891Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4683129Z 
+2026-12-16T06:11:30.4683545Z [307] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +2.033s
+2026-12-16T06:11:30.4684086Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4684316Z 
+2026-12-16T06:11:30.4684569Z [308] firewall/agent firewall.event event=TRACK_START status=200 +1.454s
+2026-12-16T06:11:30.4685150Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4685487Z 
+2026-12-16T06:11:30.4685692Z [309] firewall/agent firewall.event event=TRACK_END +0.283s
+2026-12-16T06:11:30.4686220Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4686548Z 
+2026-12-16T06:11:30.4687052Z [310] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0s
+2026-12-16T06:11:30.4687963Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4688200Z 
+2026-12-16T06:11:30.4688895Z [311] firewall/agent firewall.token_usage provider=gemini model=gemini-3.8-flash durationMs=11851 inputTokens=14138 outputTokens=48 cacheReadInputTokens=0 cacheCreationInputTokens=0 +0.003s
+2026-12-16T06:11:30.4689887Z   path=sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T06:11:30.4690192Z 
+2026-12-16T06:11:30.4690703Z [312] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.138s
+2026-12-16T06:11:30.4691430Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4691665Z 
+2026-12-16T06:11:30.4692157Z [313] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.109s
+2026-12-16T06:11:30.4692882Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4693114Z 
+2026-12-16T06:11:30.4693434Z [314] firewall/agent firewall.http_access host=- method=- status=0 decision=NONE_NONE +0.047s
+2026-12-16T06:11:30.4693973Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4694202Z 
+2026-12-16T06:11:30.4694847Z [315] firewall/agent firewall.http_access host=generativelanguage.googleapis.com:443 method=CONNECT status=200 decision=TCP_TUNNEL +0.109s
+2026-12-16T06:11:30.4695582Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4695826Z 
+2026-12-16T06:11:30.4696072Z [316] firewall/agent firewall.event event=TRACK_START status=429 +0.002s
+2026-12-16T06:11:30.4696651Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4696985Z 
+2026-12-16T06:11:30.4697227Z [317] firewall/agent firewall.event event=TRACK_END status=429 +0.001s
+2026-12-16T06:11:30.4731084Z   path=sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-16T06:11:30.4731480Z 
+2026-12-16T06:11:30.4731782Z [318] firewall/agent firewall.upstream_error [extension payload omitted] +0s
+2026-12-16T06:11:30.4732392Z   path=sandbox/firewall/logs/api-proxy-logs/upstream-errors.jsonl
+2026-12-16T06:11:30.4732722Z 
+2026-12-16T06:11:30.4736339Z [319] firewall/agent firewall.http_access host=play.googleapis.com method=CONNECT status=200 decision=TCP_TUNNEL +0.127s
+2026-12-16T06:11:30.4737153Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4958108Z 
+2026-12-16T06:11:30.4958848Z [320] firewall/agent firewall.http_access host=github.com method=CONNECT status=200 decision=TCP_TUNNEL +0s
+2026-12-16T06:11:30.4959568Z   path=sandbox/firewall/logs/audit.jsonl
+2026-12-16T06:11:30.4959828Z 
+2026-12-16T06:11:30.4960121Z [321] firewall/agent firewall.event event=otel_span status={   "code": 1 } +0.64s
+2026-12-16T06:11:30.4960691Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4960976Z 
+2026-12-16T06:11:30.4961879Z [322] firewall/agent firewall.event event=otel_span status={   "code": 2,   "message": "HTTP 429" } +0.001s
+2026-12-16T06:11:30.4962543Z   path=sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-16T06:11:30.4962826Z 
+2026-12-16T06:11:30.4963311Z [323] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=core remaining=4967 limit=5000 +2.129s
+2026-12-16T06:11:30.4964009Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4964222Z 
+2026-12-16T06:11:30.4964684Z [324] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=search remaining=30 limit=30 +0s
+2026-12-16T06:11:30.4965352Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4965565Z 
+2026-12-16T06:11:30.4966043Z [325] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=graphql remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.4966728Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4966935Z 
+2026-12-16T06:11:30.4967665Z [326] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.4968405Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4968603Z 
+2026-12-16T06:11:30.4969094Z [327] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=source_import remaining=100 limit=100 +0s
+2026-12-16T06:11:30.4969794Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4969995Z 
+2026-12-16T06:11:30.4970504Z [328] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-16T06:11:30.4971210Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4971413Z 
+2026-12-16T06:11:30.4971976Z [329] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-16T06:11:30.4972736Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4973058Z 
+2026-12-16T06:11:30.4973543Z [330] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=scim remaining=15000 limit=15000 +0s
+2026-12-16T06:11:30.4974219Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4974424Z 
+2026-12-16T06:11:30.4974955Z [331] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-16T06:11:30.4975881Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4976086Z 
+2026-12-16T06:11:30.4976573Z [332] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-16T06:11:30.4977281Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4977676Z 
+2026-12-16T06:11:30.4978169Z [333] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.4978859Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4979060Z 
+2026-12-16T06:11:30.4979579Z [334] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-16T06:11:30.4980286Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4980492Z 
+2026-12-16T06:11:30.4980966Z [335] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=code_search remaining=10 limit=10 +0s
+2026-12-16T06:11:30.4981649Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4981857Z 
+2026-12-16T06:11:30.4982379Z [336] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.4983102Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4983377Z 
+2026-12-16T06:11:30.4983923Z [337] github_api/workflow github_api.rate_limit source=rate_limit_api operation=agent_end resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.4984838Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.4985049Z 
+2026-12-16T06:11:30.4985508Z [338] safe_output/safe_outputs safe_output.execution type=report_incomplete messageIndex=0 status=success staged=false +22.167s
+2026-12-16T06:11:30.4986190Z   path=safe-output-executions.jsonl
+2026-12-16T06:11:30.4986428Z 
+2026-12-16T06:11:30.4987018Z [339] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRun resource=core remaining=4964 limit=5000 +23.042s
+2026-12-16T06:11:30.5078973Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5079275Z 
+2026-12-16T06:11:30.5079891Z [340] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=29 limit=30 +0.67s
+2026-12-16T06:11:30.5081515Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5082058Z 
+2026-12-16T06:11:30.5082638Z [341] github_api/workflow github_api.rate_limit source=response_headers operation=issues.listForRepo resource=core remaining=4963 limit=5000 +0.436s
+2026-12-16T06:11:30.5083437Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5083659Z 
+2026-12-16T06:11:30.5084163Z [342] github_api/workflow github_api.rate_limit source=response_headers operation=issues.get resource=core remaining=4962 limit=5000 +0.286s
+2026-12-16T06:11:30.5084867Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5086637Z 
+2026-12-16T06:11:30.5088184Z [343] github_api/workflow github_api.rate_limit source=response_headers operation=issues.listComments resource=core remaining=4961 limit=5000 +0.267s
+2026-12-16T06:11:30.5088981Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5089199Z 
+2026-12-16T06:11:30.5089767Z [344] github_api/workflow github_api.rate_limit source=response_headers operation=issues.updateComment resource=core remaining=4966 limit=5000 +0.806s
+2026-12-16T06:11:30.5090528Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5090738Z 
+2026-12-16T06:11:30.5091273Z [345] github_api/workflow github_api.rate_limit source=response_headers operation=issues.update resource=core remaining=4965 limit=5000 +0.681s
+2026-12-16T06:11:30.5092000Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5092208Z 
+2026-12-16T06:11:30.5095341Z [346] github_api/workflow github_api.rate_limit source=response_headers operation=search.issuesAndPullRequests resource=search remaining=28 limit=30 +0.331s
+2026-12-16T06:11:30.5169820Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5170121Z 
+2026-12-16T06:11:30.5170669Z [347] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4965 limit=5000 +0.843s
+2026-12-16T06:11:30.5171439Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5171657Z 
+2026-12-16T06:11:30.5172207Z [348] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=core remaining=4965 limit=5000 +0s
+2026-12-16T06:11:30.5172956Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5173176Z 
+2026-12-16T06:11:30.5173752Z [349] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=search remaining=28 limit=30 +0s
+2026-12-16T06:11:30.5174479Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5174689Z 
+2026-12-16T06:11:30.5175230Z [350] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=graphql remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.5175993Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5176208Z 
+2026-12-16T06:11:30.5176804Z [351] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.5177914Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5178147Z 
+2026-12-16T06:11:30.5178707Z [352] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=source_import remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5179471Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5179681Z 
+2026-12-16T06:11:30.5180671Z [353] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-16T06:11:30.5181608Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5181820Z 
+2026-12-16T06:11:30.5182456Z [354] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-16T06:11:30.5183277Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5183481Z 
+2026-12-16T06:11:30.5184009Z [355] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=scim remaining=15000 limit=15000 +0s
+2026-12-16T06:11:30.5184741Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5184940Z 
+2026-12-16T06:11:30.5185544Z [356] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5186317Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5186510Z 
+2026-12-16T06:11:30.5187074Z [357] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5188044Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5188247Z 
+2026-12-16T06:11:30.5188790Z [358] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5189523Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5189726Z 
+2026-12-16T06:11:30.5190298Z [359] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-16T06:11:30.5191056Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5191256Z 
+2026-12-16T06:11:30.5191793Z [360] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=code_search remaining=10 limit=10 +0s
+2026-12-16T06:11:30.5192513Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5192714Z 
+2026-12-16T06:11:30.5193300Z [361] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5194259Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5194469Z 
+2026-12-16T06:11:30.5195090Z [362] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_before resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5195904Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5196108Z 
+2026-12-16T06:11:30.5196619Z [363] github_api/workflow github_api.rate_limit source=response_headers operation=rateLimit.get resource=core remaining=4965 limit=5000 +0.256s
+2026-12-16T06:11:30.5197330Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5248231Z 
+2026-12-16T06:11:30.5248840Z [364] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=core remaining=4965 limit=5000 +0s
+2026-12-16T06:11:30.5249627Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5249882Z 
+2026-12-16T06:11:30.5250450Z [365] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=search remaining=28 limit=30 +0s
+2026-12-16T06:11:30.5252381Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5252609Z 
+2026-12-16T06:11:30.5253171Z [366] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=graphql remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.5253918Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5254164Z 
+2026-12-16T06:11:30.5254763Z [367] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=integration_manifest remaining=5000 limit=5000 +0s
+2026-12-16T06:11:30.5266750Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5267017Z 
+2026-12-16T06:11:30.5267794Z [368] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=source_import remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5269295Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5269568Z 
+2026-12-16T06:11:30.5270156Z [369] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_scanning_autofix remaining=10 limit=10 +0s
+2026-12-16T06:11:30.5270929Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5271138Z 
+2026-12-16T06:11:30.5271757Z [370] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=actions_runner_registration remaining=10000 limit=10000 +0s
+2026-12-16T06:11:30.5272577Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5272782Z 
+2026-12-16T06:11:30.5273320Z [371] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=scim remaining=15000 limit=15000 +0s
+2026-12-16T06:11:30.5274043Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5274859Z 
+2026-12-16T06:11:30.5275466Z [372] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_snapshots remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5276271Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5276480Z 
+2026-12-16T06:11:30.5277040Z [373] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=dependency_sbom remaining=100 limit=100 +0s
+2026-12-16T06:11:30.5309038Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5309305Z 
+2026-12-16T06:11:30.5309884Z [374] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5310663Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5310876Z 
+2026-12-16T06:11:30.5311469Z [375] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=audit_log_streaming remaining=15 limit=15 +0s
+2026-12-16T06:11:30.5312431Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5312645Z 
+2026-12-16T06:11:30.5313187Z [376] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=code_search remaining=10 limit=10 +0s
+2026-12-16T06:11:30.5314188Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5314411Z 
+2026-12-16T06:11:30.5315733Z [377] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=copilot_usage_records remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5316557Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5318613Z 
+2026-12-16T06:11:30.5319327Z [378] github_api/workflow github_api.rate_limit source=rate_limit_api operation=report_failed_jobs_after resource=enterprise_token_inventory remaining=1750 limit=1750 +0s
+2026-12-16T06:11:30.5320188Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5320408Z 
+2026-12-16T06:11:30.5321037Z [379] github_api/workflow github_api.rate_limit source=response_headers operation=actions.listJobsForWorkflowRunAttempt resource=core remaining=4964 limit=5000 +1.889s
+2026-12-16T06:11:30.5321888Z   path=github_rate_limits.jsonl
+2026-12-16T06:11:30.5322107Z 
+2026-12-16T06:11:30.5322379Z [380] runtime/agent runtime.container [extension payload omitted] [untimed]
+2026-12-16T06:11:30.5322895Z   path=mcp-logs/runtime-container.json
+2026-12-16T06:11:30.5323135Z 
+2026-12-16T06:11:30.5323373Z [381] skill/activation skill.inventory installed skills=1 [untimed]
+2026-12-16T06:11:30.5323833Z   path=skill_inventory.json
+2026-12-16T06:11:30.5324031Z 
+2026-12-16T06:11:30.5324650Z [384] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=b57fe623-421d-4316-ac39-b276e26d63eb cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T06:11:30.5325764Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5326136Z 
+2026-12-16T06:11:30.5326392Z [386] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.5326968Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5327311Z 
+2026-12-16T06:11:30.5398426Z [387] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.5399148Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5399521Z 
+2026-12-16T06:11:30.5399779Z [388] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.5400378Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5400732Z 
+2026-12-16T06:11:30.5650877Z [389] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 1h54m59.718377824s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6899s]] [untimed]
+2026-12-16T06:11:30.5656601Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5656969Z 
+2026-12-16T06:11:30.5657141Z [390] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.5658293Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5658649Z 
+2026-12-16T06:11:30.5659034Z [391] agent/agent session.result numTurns=1 durationMs=10044.007712 status=error sourceType=ERROR [untimed]
+2026-12-16T06:11:30.5659750Z   path=agent-session.jsonl sessionId=b57fe623-421d-4316-ac39-b276e26d63eb
+2026-12-16T06:11:30.5660104Z 
+2026-12-16T06:11:30.5660514Z [392] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T06:11:30.5661134Z   path=agent-session.jsonl
+2026-12-16T06:11:30.5661338Z 
+2026-12-16T06:11:30.5661958Z [393] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1 cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T06:11:30.5662875Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5663224Z 
+2026-12-16T06:11:30.5663825Z [395] agent/agent usage.report durationMs=81683.219241 inputTokens=14131 outputTokens=397 cacheReadInputTokens=0 totalTokens=14528 reasoningOutputTokens=361 [untimed]
+2026-12-16T06:11:30.5664741Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5665082Z 
+2026-12-16T06:11:30.5665251Z [396] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.5665738Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5666073Z 
+2026-12-16T06:11:30.5666389Z [397] agent/agent tool.execution_start toolName=run_command stepIndex=2 [started] [untimed]
+2026-12-16T06:11:30.5667039Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5667925Z ? run_command(CommandLine: git status, command: git status) [pending]
+2026-12-16T06:11:30.5668276Z 
+2026-12-16T06:11:30.5668284Z 
+2026-12-16T06:11:30.5668732Z [398] agent/agent tool.execution_complete toolName=run_command stepIndex=2 durationMs=26.037249 [outcome unknown] [untimed]
+2026-12-16T06:11:30.5669508Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5670123Z ? run_command(CommandLine: git status, command: git status) [outcome unknown] [0s]
+2026-12-16T06:11:30.5672708Z    ├ Command exited with code 0.
+2026-12-16T06:11:30.5673178Z    └ Command output: (+ 6 more)
+2026-12-16T06:11:30.5673406Z 
+2026-12-16T06:11:30.5673415Z 
+2026-12-16T06:11:30.5673684Z [399] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.5674301Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.5674658Z 
+2026-12-16T06:11:30.6110778Z [400] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 1h53m32.170827176s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6812s]] [untimed]
+2026-12-16T06:11:30.6117031Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.6120689Z 
+2026-12-16T06:11:30.6120965Z [401] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.6121782Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.6122177Z 
+2026-12-16T06:11:30.6122715Z [402] agent/agent session.result numTurns=1 durationMs=81764.358604 status=error sourceType=ERROR [untimed]
+2026-12-16T06:11:30.6123472Z   path=agent-session.jsonl sessionId=af9eb139-96ce-49ce-b08c-18ffd319c9f1
+2026-12-16T06:11:30.6123827Z 
+2026-12-16T06:11:30.6124267Z [403] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T06:11:30.6124898Z   path=agent-session.jsonl
+2026-12-16T06:11:30.6125112Z 
+2026-12-16T06:11:30.6125906Z [404] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=f293d82b-865d-44be-9755-22c9c15aa214 cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T06:11:30.6126923Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6127285Z 
+2026-12-16T06:11:30.6128137Z [406] agent/agent usage.report durationMs=202466.627267 inputTokens=14139 outputTokens=385 cacheReadInputTokens=0 totalTokens=14524 reasoningOutputTokens=349 [untimed]
+2026-12-16T06:11:30.6129081Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6129432Z 
+2026-12-16T06:11:30.6129608Z [407] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.6130108Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6130436Z 
+2026-12-16T06:11:30.6131023Z [408] agent/agent tool.execution_start toolName=run_command stepIndex=2 [started] [untimed]
+2026-12-16T06:11:30.6131707Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6132276Z ? run_command(CommandLine: git status, command: git status) [pending]
+2026-12-16T06:11:30.6132605Z 
+2026-12-16T06:11:30.6132625Z 
+2026-12-16T06:11:30.6133051Z [409] agent/agent tool.execution_complete toolName=run_command stepIndex=2 durationMs=13.573363 [outcome unknown] [untimed]
+2026-12-16T06:11:30.6133808Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6134450Z ? run_command(CommandLine: git status, command: git status) [outcome unknown] [0s]
+2026-12-16T06:11:30.6135221Z    ├ Command exited with code 0.
+2026-12-16T06:11:30.6135601Z    └ Command output: (+ 6 more)
+2026-12-16T06:11:30.6135810Z 
+2026-12-16T06:11:30.6135818Z 
+2026-12-16T06:11:30.6136074Z [410] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.6136678Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6137020Z 
+2026-12-16T06:11:30.6200221Z [411] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 1h49m58.677957556s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6598s]] [untimed]
+2026-12-16T06:11:30.6206383Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6207011Z 
+2026-12-16T06:11:30.6207209Z [412] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.6207904Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6208251Z 
+2026-12-16T06:11:30.6208632Z [413] agent/agent session.result numTurns=1 durationMs=202581.702745 status=error sourceType=ERROR [untimed]
+2026-12-16T06:11:30.6209358Z   path=agent-session.jsonl sessionId=f293d82b-865d-44be-9755-22c9c15aa214
+2026-12-16T06:11:30.6209701Z 
+2026-12-16T06:11:30.6210117Z [414] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T06:11:30.6210740Z   path=agent-session.jsonl
+2026-12-16T06:11:30.6210937Z 
+2026-12-16T06:11:30.6211544Z [415] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=23f8489a-b140-41de-ab06-1945ca25c16a cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T06:11:30.6343630Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6344315Z 
+2026-12-16T06:11:30.6345014Z [417] agent/agent usage.report durationMs=11868.338212999999 inputTokens=14138 outputTokens=429 cacheReadInputTokens=0 totalTokens=14567 reasoningOutputTokens=381 [untimed]
+2026-12-16T06:11:30.6345997Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6346363Z 
+2026-12-16T06:11:30.6346542Z [418] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.6401451Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6402242Z 
+2026-12-16T06:11:30.6402892Z [419] agent/agent tool.execution_start toolName=run_command stepIndex=2 [started] [untimed]
+2026-12-16T06:11:30.6403601Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6404434Z ? run_command(CommandLine: git status && git log -n 5 --oneline, command: git status && git log -n 5 --oneline) [pending]
+2026-12-16T06:11:30.6404936Z 
+2026-12-16T06:11:30.6404944Z 
+2026-12-16T06:11:30.6405422Z [420] agent/agent tool.execution_complete toolName=run_command stepIndex=2 durationMs=28.398656000000003 [outcome unknown] [untimed]
+2026-12-16T06:11:30.6406220Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6407000Z ? run_command(CommandLine: git status && git log -n 5 --oneline, command: git status && git log -n 5 --oneline) [outcome unknown] [0s]
+2026-12-16T06:11:30.6408143Z    ├ Command exited with code 0.
+2026-12-16T06:11:30.6408539Z    └ Command output: (+ 7 more)
+2026-12-16T06:11:30.6408743Z 
+2026-12-16T06:11:30.6408752Z 
+2026-12-16T06:11:30.6409012Z [421] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T06:11:30.6409601Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6409968Z 
+2026-12-16T06:11:30.6415044Z [422] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 1h49m25.808355335s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:6565s]] [untimed]
+2026-12-16T06:11:30.6420928Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6421286Z 
+2026-12-16T06:11:30.6421456Z [423] agent/agent assistant.message [untimed]
+2026-12-16T06:11:30.6421970Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6422304Z 
+2026-12-16T06:11:30.6422684Z [424] agent/agent session.result numTurns=1 durationMs=11946.913299 status=error sourceType=ERROR [untimed]
+2026-12-16T06:11:30.6423377Z   path=agent-session.jsonl sessionId=23f8489a-b140-41de-ab06-1945ca25c16a
+2026-12-16T06:11:30.6423722Z 
+2026-12-16T06:11:30.6424132Z [425] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T06:11:30.6424760Z   path=agent-session.jsonl
+2026-12-16T06:11:30.6424960Z 
+2026-12-16T06:11:30.6719492Z [426] firewall/agent model.inventory endpoints=[   {     "provider": "openai",     "configured": false   },   {     "provider": "anthropic",     "configured": false   },   {     "provider": "copilot",     "configured": false   },   {     "provider": "gemini",     "configured": true,     "models": [       "antigravity-preview-05-2026",       "antigravity-preview-09-2026",       "antigravity-preview-latest",       "aqa",       "deep-research-max-preview-04-2026",       "deep-research-preview-04-2026",       "gemini-2.5-computer-use-preview-10-2025",       "gemini-2.5-flash",       "gemini-2.5-flash-image",       "gemini-2.5-flash-lite",       "gemini-2.5-flash-native-audio-latest",       "gemini-2.5-flash-native-audio-preview-09-2025",       "gemini-2.5-flash-native-audio-preview-12-2025",       "gemini-2.5-flash-preview-tts",       "gemini-2.5-pro",       "gemini-2.5-pro-preview-tts",       "gemini-3-flash-preview",       "gemini-3-pro-image",       "gemini-3-pro-image-preview",       "gemini-3.1-flash-image",       "gemini-3.1-flash-image-preview",       "gemini-3.1-flash-lite",       "gemini-3.1-flash-lite-image",       "gemini-3.1-flash-lite-preview",       "gemini-3.1-flash-live-preview",       "gemini-3.1-flash-tts-preview",       "gemini-3.1-pro-preview",       "gemini-3.1-pro-preview-customtools",       "gemini-3.5-flash",       "gemini-3.5-flash-lite",       "gemini-3.5-live-translate-preview",       "gemini-3.5-transcribe",       "gemini-3.5-transcribe-live",       "gemini-3.6-flash",       "gemini-3.7-flash",       "gemini-3.8-flash",       "gemini-3.8-flash-lite-tts",       "gemini-3.8-flash-tts",       "gemini-3.8-live",       "gemini-3.8-live-extended-thinking",       "gemini-4-argon",       "gemini-4-carbon",       "gemini-4-hydrogen",       "gemini-4-live",       "gemini-4-live-translate",       "gemini-4-neon",       "gemini-decision-1",       "gemini-decision-2",       "gemini-embedding-001",       "gemini-embedding-2",       "gemini-embedding-2-preview",       "gemini-flash-latest",       "gemini-flash-lite-latest",       "gemini-nano-banana-2.1",       "gemini-nano-banana-3",       "gemini-omni-1.1-flash",       "gemini-omni-1.2-flash",       "gemini-omni-flash-preview",       "gemini-pro-latest",       "gemini-robotics-er-2-preview",       "gemini-robotics-er-2-streaming-preview",       "gemini-transcribe-1",       "gemini-transcribe-live-1",       "gemma-4-26b-a4b-it",       "gemma-4-31b-it",       "genie-4",       "lyria-3-clip-preview",       "lyria-3-pro-preview",       "lyria-3.5",       "lyria-4",       "nano-banana-pro-preview"     ],     "routingModels": [       {         "modelId": "antigravity-preview-05-2026",         "supportedEndpoints": []       },       {         "modelId": "antigravity-preview-09-2026",         "supportedEndpoints": []       },       {         "modelId": "antigravity-preview-latest",         "supportedEndpoints": []       },       {         "modelId": "aqa",         "supportedEndpoints": []       },       {         "modelId": "deep-research-max-preview-04-2026",         "supportedEndpoints": []       },       {         "modelId": "deep-research-preview-04-2026",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-computer-use-preview-10-2025",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-image",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-lite",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-native-audio-latest",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-native-audio-preview-09-2025",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-native-audio-preview-12-2025",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-flash-preview-tts",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-pro",         "supportedEndpoints": []       },       {         "modelId": "gemini-2.5-pro-preview-tts",         "supportedEndpoints": []       },       {         "modelId": "gemini-3-flash-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3-pro-image",         "supportedEndpoints": []       },       {         "modelId": "gemini-3-pro-image-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-image",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-image-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-lite",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-lite-image",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-lite-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-live-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-flash-tts-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-pro-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.1-pro-preview-customtools",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.5-flash",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.5-flash-lite",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.5-live-translate-preview",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.5-transcribe",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.5-transcribe-live",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.6-flash",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.7-flash",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.8-flash",         "supportedEndpoints": [           "generate_content"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high"         ],         "contextWindowTokens": 1048576       },       {         "modelId": "gemini-3.8-flash-lite-tts",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.8-flash-tts",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.8-live",         "supportedEndpoints": []       },       {         "modelId": "gemini-3.8-live-extended-thinking",         "supportedEndpoints": []       },       {         "modelId": "gemini-4-argon",         "supportedEndpoints": [           "generate_content"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high"         ],         "contextWindowTokens": 1048576       },       {         "modelId": "gemini-4-carbon",         "supportedEndpoints": [           "generate_content"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high"         ],         "contextWindowTokens": 1048576       },       {         "modelId": "gemini-4-hydrogen",         "supportedEndpoints": [           "generate_content"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh"         ],         "contextWindowTokens": 1048576       },       {         "modelId": "gemini-4-live",         "supportedEndpoints": []       },       {         "modelId": "gemini-4-live-translate",         "supportedEndpoints": []       },       {         "modelId": "gemini-4-neon",         "supportedEndpoints": [           "generate_content"         ],         "supportedReasoningEfforts": [           "low",           "medium",           "high",           "xhigh"         ],         "contextWindowTokens": 1048576       },       {         "modelId": "gemini-decision-1",         "sup... [truncated: long summary line]
+2026-12-16T06:11:30.6977788Z   path=sandbox/firewall/awf-reflect.json
+2026-12-16T06:11:30.6978114Z 
+2026-12-16T06:11:30.6978824Z [427] model_resolution/agent model.resolution engine=agy role=main configured_model=gemini-3.8-flash resolved_model=gemini-3.8-flash provider=gemini status=exact cause=null [untimed]
+2026-12-16T06:11:30.7048340Z   path=agent/model-resolution.json
+2026-12-16T06:11:30.7048643Z 
+2026-12-16T06:11:30.7048842Z [428] execution/agent execution.result  [untimed]
+2026-12-16T06:11:30.7049722Z   path=agent_execution.json
+2026-12-16T06:11:30.7049955Z 
+2026-12-16T06:11:30.7050326Z [429] execution/agent agent.execution categories=[] errorCodes=[] errorTypes=[] exitCode=3 [untimed]
+2026-12-16T06:11:30.7050910Z   path=agent-session.jsonl
+2026-12-16T06:11:30.7051124Z 
+2026-12-16T06:11:30.7051458Z [430] guardrail/activation guardrail.daily_aic status=skipped exceeded=false [untimed]
+2026-12-16T06:11:30.7051993Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.7052207Z 
+2026-12-16T06:11:30.7052585Z [431] workflow/conclusion workflow.job_result jobId=activation result=success durationMs=21000 [untimed]
+2026-12-16T06:11:30.7053172Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.7054260Z 
+2026-12-16T06:11:30.7054635Z [432] workflow/conclusion workflow.job_result jobId=agent result=failure durationMs=449000 [untimed]
+2026-12-16T06:11:30.7055227Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.7055437Z 
+2026-12-16T06:11:30.7055829Z [433] workflow/conclusion workflow.job_result jobId=safe_outputs result=success durationMs=11000 [untimed]
+2026-12-16T06:11:30.7056418Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.7238108Z 
+2026-12-16T06:11:30.7238972Z [434] collector/conclusion session.collection sources=26 warnings=0 untimedEvents=58 absentComponents=[   "experiment",   "eval" ] [untimed]
+2026-12-16T06:11:30.7239858Z   path=usage/aw_session.jsonl
+2026-12-16T06:11:30.7240091Z 
+2026-12-16T06:11:30.7240346Z [435] grader/conclusion grader.manifest graders=10 [untimed]
+2026-12-16T06:11:30.7240803Z   path=usage/graders/grader_manifest.json
+2026-12-16T06:11:30.7241051Z 
+2026-12-16T06:11:30.7243799Z [436] grader/conclusion grader.result results=[id=tool-success-rate value=1 unit=ratio passed=true status=pass; id=tool-failure-count value=0 unit=count passed=true status=pass; id=retries value=3 unit=count passed=true status=pass; id=loops value=0 unit=count passed=true status=pass; id=trajectory-efficiency value=0.3333333333333333 unit=ratio passed=null status=pass; id=execution-step-count value=4 unit=count passed=null status=pass; id=execution-duration value=298192 unit=ms passed=null status=pass; id=working-set-rebuild-factor value=3.311125256383054 unit=factor passed=null status=pass; id=context-growth value=10.639165911151405 unit=factor passed=null status=pass; id=artifact-production value=0 unit=count passed=null status=pass] [untimed]
+2026-12-16T06:11:30.7247144Z   path=usage/graders/grader_results.json
+2026-12-16T06:11:31.0662822Z /tmp/gh-aw/usage/activity/summary.json
+2026-12-16T06:11:31.0669087Z /tmp/gh-aw/usage/agent/execution.json
+2026-12-16T06:11:31.0933825Z /tmp/gh-aw/usage/agent/harness_retry.json
+2026-12-16T06:11:31.0937991Z /tmp/gh-aw/usage/agent/token_usage.jsonl
+2026-12-16T06:11:31.0941021Z /tmp/gh-aw/usage/agent_usage.json
+2026-12-16T06:11:31.0943760Z /tmp/gh-aw/usage/aw_info.json
+2026-12-16T06:11:31.0946395Z /tmp/gh-aw/usage/aw_session.jsonl
+2026-12-16T06:11:31.0949673Z /tmp/gh-aw/usage/detection/token_usage.jsonl
+2026-12-16T06:11:31.0952261Z /tmp/gh-aw/usage/github_rate_limits.jsonl
+2026-12-16T06:11:31.0955305Z /tmp/gh-aw/usage/graders/grader_manifest.json
+2026-12-16T06:11:31.0958673Z /tmp/gh-aw/usage/graders/grader_results.json
+2026-12-16T06:11:31.2482454Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-16T06:11:31.2482994Z with:
+2026-12-16T06:11:31.2483282Z   name: usage
+2026-12-16T06:11:31.2488127Z   path: /tmp/gh-aw/usage/aw_session.jsonl
+/tmp/gh-aw/usage/aw_info.json
+/tmp/gh-aw/usage/aw-info.jsonl
+/tmp/gh-aw/usage/agent_usage.json
+/tmp/gh-aw/usage/agent_usage.jsonl
+/tmp/gh-aw/usage/detection_usage.jsonl
+/tmp/gh-aw/usage/evals.jsonl
+/tmp/gh-aw/usage/graders/grader_manifest.json
+/tmp/gh-aw/usage/graders/grader_results.json
+/tmp/gh-aw/usage/github_rate_limits.jsonl
+/tmp/gh-aw/usage/agent/token_usage.jsonl
+/tmp/gh-aw/usage/agent/model-routing.jsonl
+/tmp/gh-aw/usage/agent/execution.json
+/tmp/gh-aw/usage/agent/harness_retry.json
+/tmp/gh-aw/usage/agent/durable-session.jsonl
+/tmp/gh-aw/usage/detection/token_usage.jsonl
+/tmp/gh-aw/usage/detection/execution.json
+/tmp/gh-aw/usage/detection/harness_retry.json
+/tmp/gh-aw/usage/detection/detection_result.json
+/tmp/gh-aw/usage/evals/token_usage.jsonl
+/tmp/gh-aw/usage/evals/execution.json
+/tmp/gh-aw/usage/evals/evals_status.json
+/tmp/gh-aw/usage/experiment/state.jsonl
+/tmp/gh-aw/usage/experiment/state.json
+/tmp/gh-aw/usage/experiment/assignments.json
+/tmp/gh-aw/usage/activity/summary.json
+
+2026-12-16T06:11:31.2495260Z   if-no-files-found: ignore
+2026-12-16T06:11:31.2495597Z   retention-days: 0
+2026-12-16T06:11:31.2495889Z   compression-level: 6
+2026-12-16T06:11:31.2496196Z   overwrite: false
+2026-12-16T06:11:31.2496500Z   include-hidden-files: false
+2026-12-16T06:11:31.2496825Z   archive: true
+2026-12-16T06:11:31.2497100Z env:
+2026-12-16T06:11:31.2497658Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T06:11:31.2499064Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T06:11:31.2499447Z   GH_AW_OTEL_METRICS: true
+2026-12-16T06:11:31.2499802Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T06:11:31.2500686Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49731388608,github.run_id=49731388608,gh-aw.engine.id=agy
+2026-12-16T06:11:31.2501530Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T06:11:31.2501862Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T06:11:31.2502178Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T06:11:31.2502545Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T06:11:31.2502925Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T06:11:31.2503633Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T06:11:31.2504588Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T06:11:31.2505420Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T06:11:31.2506019Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T06:11:31.2506484Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T06:11:31.2507027Z   GITHUB_AW_OTEL_TRACE_ID: 07b072acb37c06bd65bdd58423d0c837
+2026-12-16T06:11:31.2507719Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4acfb4c96707422d
+2026-12-16T06:11:31.2508360Z   GITHUB_AW_OTEL_JOB_START_MS: 1797401476648
+2026-12-16T06:11:31.2508716Z ##[endgroup]
+2026-12-16T06:11:31.6228610Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-16T06:11:31.6437254Z The least common ancestor is /tmp/gh-aw/usage. This will be the root directory of the artifact
+2026-12-16T06:11:31.6438143Z With the provided path, there will be 11 files uploaded
+2026-12-16T06:11:31.6465557Z Artifact name is valid!
+2026-12-16T06:11:31.6471778Z Root directory input is valid!
+2026-12-16T06:11:31.9909503Z Uploading artifact: usage.zip
+2026-12-16T06:11:32.0031541Z Beginning upload of artifact content to blob storage
+2026-12-16T06:11:32.4537719Z Uploaded bytes 28883
+2026-12-16T06:11:32.5133956Z Finished uploading artifact content to blob storage!
+2026-12-16T06:11:32.5140159Z SHA256 digest of uploaded artifact is a34dcc07adefb3392d2550a23df210a06618febb4ab803a18ac1a1fe4cf99c9b
+2026-12-16T06:11:32.5144148Z Finalizing artifact upload
+2026-12-16T06:11:33.0332021Z Artifact usage successfully finalized. Artifact ID 16969285575
+2026-12-16T06:11:33.0335417Z Artifact usage has been successfully uploaded! Final size is 28883 bytes. Artifact ID is 16969285575
+2026-12-16T06:11:33.0342975Z Artifact download URL: https://github.com/PawarisMopha/agentics/actions/runs/49731388608/artifacts/16969285575
+2026-12-16T06:11:33.0584532Z Post job cleanup.
+2026-12-16T06:11:33.2258420Z [info] [otlp] sending conclusion span "gh-aw.conclusion.conclusion" to configured endpoints
+2026-12-16T06:11:33.2934746Z [info] [otlp] conclusion span export attempted
+2026-12-16T06:11:33.2940519Z Warning: leaving shared /tmp/gh-aw untouched; per-invocation ownership cannot be established.
+2026-12-16T06:11:33.3080998Z Evaluate and set job outputs
+2026-12-16T06:11:33.3092250Z Cleaning up orphan processes

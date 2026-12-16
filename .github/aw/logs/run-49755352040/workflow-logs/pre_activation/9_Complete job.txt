@@ -1,0 +1,6 @@
+﻿2026-12-16T08:38:58.7335617Z Evaluate and set job outputs
+2026-12-16T08:38:58.7351111Z Set output 'activated'
+2026-12-16T08:38:58.7353257Z Set output 'setup-parent-span-id'
+2026-12-16T08:38:58.7355817Z Set output 'setup-span-id'
+2026-12-16T08:38:58.7357315Z Set output 'setup-trace-id'
+2026-12-16T08:38:58.7358573Z Cleaning up orphan processes

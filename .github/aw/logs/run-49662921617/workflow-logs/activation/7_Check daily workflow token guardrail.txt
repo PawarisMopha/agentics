@@ -1,0 +1,43 @@
+﻿2026-12-15T22:26:20.9083183Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:26:20.9084010Z with:
+2026-12-15T22:26:20.9088039Z   github-token: ***
+2026-12-15T22:26:20.9090162Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-12-15T22:26:20.9092731Z   debug: false
+2026-12-15T22:26:20.9093201Z   user-agent: actions/github-script
+2026-12-15T22:26:20.9093745Z   result-encoding: json
+2026-12-15T22:26:20.9094191Z   retries: 0
+2026-12-15T22:26:20.9094650Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:26:20.9095209Z env:
+2026-12-15T22:26:20.9095623Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:26:20.9096135Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:26:20.9096644Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:26:20.9097206Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:26:20.9098587Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:26:20.9099945Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:26:20.9100464Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:26:20.9101160Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:26:20.9101711Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:26:20.9102316Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:26:20.9102829Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-15T22:26:20.9103350Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:26:20.9104044Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:26:20.9104908Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:20.9105603Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 51a6e7e9dae62268
+2026-12-15T22:26:20.9106227Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373580404
+2026-12-15T22:26:20.9106814Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-15T22:26:20.9107385Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-15T22:26:20.9108140Z   GH_AW_RUN_URL: https://github.com/PawarisMopha/agentics/actions/runs/49662921617
+2026-12-15T22:26:20.9108914Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-12-15T22:26:20.9109463Z   GH_AW_HAS_SLASH_COMMAND: true
+2026-12-15T22:26:20.9109972Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-15T22:26:20.9114159Z   GH_AW_GITHUB_TOKEN: ***
+2026-12-15T22:26:20.9114676Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-15T22:26:20.9168443Z ##[endgroup]
+2026-12-15T22:26:21.1789531Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-12-15T22:26:21.1797893Z Skipping daily workflow AI Credits guardrail for manual or command-driven runs.

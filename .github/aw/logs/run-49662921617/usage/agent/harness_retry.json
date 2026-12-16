@@ -1,0 +1,1 @@
+{"attempts":0,"exit_code":1,"attempt_results":[],"startup_attempt_results":[{"attempt":1,"attempt_id":"startup:1","started_at":1797373637301,"finished_at":1797373655097,"strategy":"restart","backoff_ms":0,"outcome":"failure","exit_code":78,"failure_classes":[]}]}

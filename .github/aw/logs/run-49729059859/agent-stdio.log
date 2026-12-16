@@ -1,0 +1,252 @@
+[INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 168.63.129.16
+[WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+[INFO] Agent timeout set to 20 minutes
+[WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+[WARN]    This may expose sensitive credentials if logs or configs are shared
+[WARN] ⚠️  Host access enabled with host.docker.internal in allowed domains
+[WARN]    Containers can access ANY service running on the host machine
+[WARN]    Only use this for trusted workloads (e.g., MCP gateways)
+[INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=false, Gemini=true, Vertex=false
+[INFO] Allowed domains: api.github.com, archive.ubuntu.com, azure.archive.ubuntu.com, crl.geotrust.com, crl.globalsign.com, crl.identrust.com, crl.sectigo.com, crl.thawte.com, crl.usertrust.com, crl.verisign.com, crl3.digicert.com, crl4.digicert.com, crls.ssl.com, github.com, json-schema.org, json.schemastore.org, keyserver.ubuntu.com, objects.githubusercontent.com, ocsp.digicert.com, ocsp.geotrust.com, ocsp.globalsign.com, ocsp.identrust.com, ocsp.sectigo.com, ocsp.ssl.com, ocsp.thawte.com, ocsp.usertrust.com, ocsp.verisign.com, release-assets.githubusercontent.com, s.symcb.com, s.symcd.com, security.ubuntu.com, ts-crl.ws.symantec.com, ts-ocsp.ws.symantec.com, host.docker.internal, https://generativelanguage.googleapis.com, awmg-mcpg
+[INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+[INFO] Generating configuration files...
+[WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+[INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+[INFO] API proxy will route through Squid to respect domain whitelisting
+[INFO] Starting containers...
+[INFO] Topology mode: starting squid-proxy first to create awf-net...
+ Network awf-net Creating 
+ Network awf-net Created 
+ Network awf-jwdh8u_awf-ext Creating 
+ Network awf-jwdh8u_awf-ext Created 
+ Container awf-squid Creating 
+ Container awf-squid Created 
+ Container awf-squid Starting 
+ Container awf-squid Started 
+[INFO] squid-proxy started; attaching topology peers before full bring-up...
+[INFO] Attaching 1 trusted container(s) to the internal network...
+[INFO] Network-isolation: connecting container "awmg-mcpg" to "awf-net"...
+[INFO] Topology peer "awmg-mcpg" has IP 172.30.0.2 on awf-net
+[INFO] cli-proxy not enabled; no topology DNS patch needed
+[INFO] Patched docker-compose.yml with 3 topology peer host(s) for static DNS compatibility
+[INFO] Appended 3 topology peer(s) to chroot hosts file: /tmp/gh-aw-runtime-Fa1cVP/awf-jWdh8u/chroot-l43QNi/hosts
+[INFO] Topology peers attached; continuing with full container bring-up...
+ Volume awf-jwdh8u_gemini-system-settings Creating 
+ Volume awf-jwdh8u_gemini-system-settings Created 
+ Container awf-jwdh8u-gemini-settings-init-1 Creating 
+ Container awf-squid Recreate 
+ Container awf-jwdh8u-gemini-settings-init-1 Created 
+ Container awf-squid Recreated 
+ Container awf-api-proxy Creating 
+ Container awf-api-proxy Created 
+ Container awf-agent Creating 
+ Container awf-agent Created 
+ Container awf-squid Starting 
+ Container awf-jwdh8u-gemini-settings-init-1 Starting 
+ Container awf-jwdh8u-gemini-settings-init-1 Started 
+ Container awf-squid Started 
+ Container awf-squid Waiting 
+ Container awf-squid Healthy 
+ Container awf-api-proxy Starting 
+ Container awf-api-proxy Started 
+ Container awf-api-proxy Waiting 
+ Container awf-jwdh8u-gemini-settings-init-1 Waiting 
+ Container awf-squid Waiting 
+ Container awf-jwdh8u-gemini-settings-init-1 Exited 
+ Container awf-squid Healthy 
+ Container awf-api-proxy Healthy 
+ Container awf-agent Starting 
+ Container awf-agent Started 
+[SUCCESS] Containers started successfully
+[INFO] Executing agent command...
+[INFO] Agent timeout: 20 minutes
+[entrypoint] Agentic Workflow Firewall - Agent Container
+[entrypoint] ==================================
+[entrypoint] Configuring DNS...
+[entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+[entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+[health-check] API Proxy Pre-flight Check
+[health-check] ==========================================
+[health-check] No API proxy configured (ANTHROPIC_BASE_URL, OPENAI_BASE_URL, and COPILOT_API_URL not set)
+[health-check] Skipping health checks
+[entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+[entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+[entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+[entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+[entrypoint] Proxy configuration:
+[entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+[entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+[entrypoint] Network information:
+[entrypoint]   IP address: 172.30.0.20 
+[entrypoint]   Hostname: 5597e787b8c4
+[entrypoint] ==================================
+[entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+[entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+[entrypoint] Executing command: /bin/bash (args: 2)
+
+[entrypoint] Chroot mode: running command inside host filesystem (/host)
+[entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+[entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+[entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+[entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+[entrypoint] Chroot working directory: /home/runner/work/agentics/agentics
+[entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+[entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+[entrypoint] Running as host user: runner (UID: 1001)
+[entrypoint] Using host PATH for chroot
+[entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+[entrypoint] DNS configuration will be removed on exit
+[entrypoint] Transferred /host/tmp/gh-aw ownership to chroot user (1001:1001)
+[entrypoint][WARN] Failed to transfer /host/home/runner/work/_temp/gh-aw/safeoutputs ownership to chroot user
+[entrypoint] Ensured ~/.gemini ownership for chroot user (1001:1001)
+[entrypoint] Unsetting sensitive tokens from parent shell environment...
+[agy-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+[agy-harness] awf-reflect: saved 115891B to /tmp/gh-aw/agent/awf-reflect.json
+[agy-harness] model alias resolution: 'gemini-3.8-flash' is a live model id (provider=gemini); not resolving it as an alias
+[agy-harness] model resolution: engine=agy role=main configured=gemini-3.8-flash resolved=gemini-3.8-flash provider=gemini status=exact
+[agy-harness] verified experimental Agy 1.3.6
+
+[gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+{"event":"init","conversation_id":"36999107-1c9b-438f-93ef-601d1a26fb67","init":{"model":"gemini-3.8-flash","cwd":"/home/runner/work/agentics/agentics","tools":["ask_custom_permission","ask_permission","ask_question","browser_click_element","browser_drag_pixel_to_pixel","browser_get_dom","browser_get_network_request","browser_input","browser_list_network_requests","browser_mouse_down","browser_mouse_up","browser_move_mouse","browser_press_key","browser_refresh_page","browser_resize_window","browser_scroll","browser_scroll_dom","browser_select_option","browser_subagent","call_mcp_tool","capture_browser_console_logs","capture_browser_screenshot","click_browser_pixel","command_status","define_subagent","delete_knowledge","execute_browser_javascript","find_by_name","finish","generate_image","grep_search","invoke_subagent","list_browser_pages","list_dir","list_permissions","list_plugin_accounts","list_resources","manage_inbox","manage_subagents","manage_task","multi_replace_file_content","notebook_edit","notebook_execution","open_browser_url","read_browser_page","read_resource","read_url_content","replace_file_content","run_command","run_workflow","schedule","search_marketplace","search_web","sed_file","send_command_input","send_message","view_file","wait","wait_5_seconds","write_to_file"],"permission_mode":"always-proceed"}}
+{"event":"step_update","step_update":{"conversation_id":"36999107-1c9b-438f-93ef-601d1a26fb67","step_index":0,"state":"DONE","step_type":"user_input"}}
+error: agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 2h12m38.836425506s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7958s]]
+AGY_ERROR: {"short_error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m38.836425506s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7958s]]","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"25475170-fdc1-40ad-90ce-37ca7d5632f0-1"}
+{"event":"step_update","step_update":{"conversation_id":"36999107-1c9b-438f-93ef-601d1a26fb67","step_index":1,"state":"DONE","step_type":"error_message"}}
+{"event":"result","result":{"conversation_id":"36999107-1c9b-438f-93ef-601d1a26fb67","status":"ERROR","response":"","error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m38.836425506s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7958s]]","duration_seconds":0,"num_turns":1,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}}
+{"type":"session.error","data":{"error":"Agy run failed, was denied, interrupted, or lacked completed inference"}}
+
+[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:1","attempt":1}
+[agy-harness] Agy run failed, was denied, interrupted, or lacked completed inference
+[agy-harness] attempt 1: failed with exitCode=3 failureClass=rate_limit_error
+[agy-harness] retry 1/3: sleeping 5000ms before next attempt (fresh run)
+[agy-harness] retry 1/3: woke up, next delay will be 10000ms
+
+[gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:2","attempt":2}
+{"event":"init","conversation_id":"c4519e61-0434-4eea-aca4-a8994c2ade97","init":{"model":"gemini-3.8-flash","cwd":"/home/runner/work/agentics/agentics","tools":["ask_custom_permission","ask_permission","ask_question","browser_click_element","browser_drag_pixel_to_pixel","browser_get_dom","browser_get_network_request","browser_input","browser_list_network_requests","browser_mouse_down","browser_mouse_up","browser_move_mouse","browser_press_key","browser_refresh_page","browser_resize_window","browser_scroll","browser_scroll_dom","browser_select_option","browser_subagent","call_mcp_tool","capture_browser_console_logs","capture_browser_screenshot","click_browser_pixel","command_status","define_subagent","delete_knowledge","execute_browser_javascript","find_by_name","finish","generate_image","grep_search","invoke_subagent","list_browser_pages","list_dir","list_permissions","list_plugin_accounts","list_resources","manage_inbox","manage_subagents","manage_task","multi_replace_file_content","notebook_edit","notebook_execution","open_browser_url","read_browser_page","read_resource","read_url_content","replace_file_content","run_command","run_workflow","schedule","search_marketplace","search_web","sed_file","send_command_input","send_message","view_file","wait","wait_5_seconds","write_to_file"],"permission_mode":"always-proceed"}}
+{"event":"step_update","step_update":{"conversation_id":"c4519e61-0434-4eea-aca4-a8994c2ade97","step_index":0,"state":"DONE","step_type":"user_input"}}
+{"event":"step_update","step_update":{"conversation_id":"c4519e61-0434-4eea-aca4-a8994c2ade97","step_index":1,"state":"DONE","step_type":"error_message"}}
+{"event":"result","result":{"conversation_id":"c4519e61-0434-4eea-aca4-a8994c2ade97","status":"ERROR","response":"","error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m33.288876665s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7953s]]","duration_seconds":0,"num_turns":1,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}}
+error: agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 2h12m33.288876665s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7953s]]
+AGY_ERROR: {"short_error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m33.288876665s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7953s]]","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"e7d53e13-f98f-4a3f-a2dc-6f6ad0656a0e-1"}
+[agy-harness] Agy run failed, was denied, interrupted, or lacked completed inference
+{"type":"session.error","data":{"error":"Agy run failed, was denied, interrupted, or lacked completed inference"}}
+
+[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:2","attempt":2}
+[agy-harness] attempt 2: failed with exitCode=3 failureClass=rate_limit_error
+[agy-harness] retry 2/3: sleeping 10000ms before next attempt (fresh run)
+[agy-harness] retry 2/3: woke up, next delay will be 20000ms
+
+[gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:3","attempt":3}
+{"event":"init","conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","init":{"model":"gemini-3.8-flash","cwd":"/home/runner/work/agentics/agentics","tools":["ask_custom_permission","ask_permission","ask_question","browser_click_element","browser_drag_pixel_to_pixel","browser_get_dom","browser_get_network_request","browser_input","browser_list_network_requests","browser_mouse_down","browser_mouse_up","browser_move_mouse","browser_press_key","browser_refresh_page","browser_resize_window","browser_scroll","browser_scroll_dom","browser_select_option","browser_subagent","call_mcp_tool","capture_browser_console_logs","capture_browser_screenshot","click_browser_pixel","command_status","define_subagent","delete_knowledge","execute_browser_javascript","find_by_name","finish","generate_image","grep_search","invoke_subagent","list_browser_pages","list_dir","list_permissions","list_plugin_accounts","list_resources","manage_inbox","manage_subagents","manage_task","multi_replace_file_content","notebook_edit","notebook_execution","open_browser_url","read_browser_page","read_resource","read_url_content","replace_file_content","run_command","run_workflow","schedule","search_marketplace","search_web","sed_file","send_command_input","send_message","view_file","wait","wait_5_seconds","write_to_file"],"permission_mode":"always-proceed"}}
+{"event":"step_update","step_update":{"conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","step_index":0,"state":"DONE","step_type":"user_input"}}
+{"event":"step_update","step_update":{"conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","step_index":1,"state":"DONE","step_type":"error_message","duration_seconds":0}}
+{"event":"step_update","step_update":{"conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","step_index":2,"state":"DONE","step_type":"error_message","duration_seconds":0}}
+{"event":"step_update","step_update":{"conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","step_index":3,"state":"DONE","step_type":"error_message"}}
+{"event":"result","result":{"conversation_id":"426dc03c-6ee3-4d4f-98be-c9e9563f3bb3","status":"ERROR","response":"","error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m8.853157485s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7928s]]","duration_seconds":6.290858257,"num_turns":1,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}}
+error: agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 2h12m8.853157485s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7928s]]
+AGY_ERROR: {"short_error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m8.853157485s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7928s]]","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"585b9b9a-42a2-4cb1-8962-d9e463095a3d-3"}
+[agy-harness] Agy run failed, was denied, interrupted, or lacked completed inference
+{"type":"session.error","data":{"error":"Agy run failed, was denied, interrupted, or lacked completed inference"}}
+
+[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:3","attempt":3}
+[agy-harness] attempt 3: failed with exitCode=3 failureClass=rate_limit_error
+[agy-harness] retry 3/3: sleeping 20000ms before next attempt (fresh run)
+[agy-harness] retry 3/3: woke up, next delay will be 40000ms
+
+[gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:4","attempt":4}
+{"event":"init","conversation_id":"1320eb28-7d02-47c7-b07e-0475950e45de","init":{"model":"gemini-3.8-flash","cwd":"/home/runner/work/agentics/agentics","tools":["ask_custom_permission","ask_permission","ask_question","browser_click_element","browser_drag_pixel_to_pixel","browser_get_dom","browser_get_network_request","browser_input","browser_list_network_requests","browser_mouse_down","browser_mouse_up","browser_move_mouse","browser_press_key","browser_refresh_page","browser_resize_window","browser_scroll","browser_scroll_dom","browser_select_option","browser_subagent","call_mcp_tool","capture_browser_console_logs","capture_browser_screenshot","click_browser_pixel","command_status","define_subagent","delete_knowledge","execute_browser_javascript","find_by_name","finish","generate_image","grep_search","invoke_subagent","list_browser_pages","list_dir","list_permissions","list_plugin_accounts","list_resources","manage_inbox","manage_subagents","manage_task","multi_replace_file_content","notebook_edit","notebook_execution","open_browser_url","read_browser_page","read_resource","read_url_content","replace_file_content","run_command","run_workflow","schedule","search_marketplace","search_web","sed_file","send_command_input","send_message","view_file","wait","wait_5_seconds","write_to_file"],"permission_mode":"always-proceed"}}
+{"event":"step_update","step_update":{"conversation_id":"1320eb28-7d02-47c7-b07e-0475950e45de","step_index":0,"state":"DONE","step_type":"user_input"}}
+{"event":"step_update","step_update":{"conversation_id":"1320eb28-7d02-47c7-b07e-0475950e45de","step_index":1,"state":"DONE","step_type":"error_message"}}
+{"event":"result","result":{"conversation_id":"1320eb28-7d02-47c7-b07e-0475950e45de","status":"ERROR","response":"","error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h11m48.220378453s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7908s]]","duration_seconds":0,"num_turns":1,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}}
+error: agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 2h11m48.220378453s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7908s]]
+AGY_ERROR: {"short_error":"agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h11m48.220378453s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7908s]]","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"0a43a10f-634b-4255-a43e-18b480d0fdd8-1"}
+[agy-harness] Agy run failed, was denied, interrupted, or lacked completed inference
+{"type":"session.error","data":{"error":"Agy run failed, was denied, interrupted, or lacked completed inference"}}
+
+[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:4","attempt":4}
+[agy-harness] attempt 4: failed with exitCode=3 failureClass=rate_limit_error
+[agy-harness] attempt 4: rate_limit_error — all 3 retries exhausted
+[entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+[entrypoint] Relaxed /host/tmp/gh-aw/memory-validation group permissions for host-side post-processing
+[WARN] Firewall blocked domains:
+[WARN]   - Blocked: antigravity-unleash.goog:443 (domain not in allowlist)
+[WARN]   - Blocked: antigravity-cli-auto-updater-974169037036.us-central1.run.app:443 (domain not in allowlist)
+[WARN]   - Blocked: play.googleapis.com:443 (domain not in allowlist)
+[WARN] Allowed domains:
+[WARN]   - Allowed: api.github.com
+[WARN]   - Allowed: archive.ubuntu.com
+[WARN]   - Allowed: azure.archive.ubuntu.com
+[WARN]   - Allowed: crl.geotrust.com
+[WARN]   - Allowed: crl.globalsign.com
+[WARN]   - Allowed: crl.identrust.com
+[WARN]   - Allowed: crl.sectigo.com
+[WARN]   - Allowed: crl.thawte.com
+[WARN]   - Allowed: crl.usertrust.com
+[WARN]   - Allowed: crl.verisign.com
+[WARN]   - Allowed: crl3.digicert.com
+[WARN]   - Allowed: crl4.digicert.com
+[WARN]   - Allowed: crls.ssl.com
+[WARN]   - Allowed: github.com
+[WARN]   - Allowed: json-schema.org
+[WARN]   - Allowed: json.schemastore.org
+[WARN]   - Allowed: keyserver.ubuntu.com
+[WARN]   - Allowed: objects.githubusercontent.com
+[WARN]   - Allowed: ocsp.digicert.com
+[WARN]   - Allowed: ocsp.geotrust.com
+[WARN]   - Allowed: ocsp.globalsign.com
+[WARN]   - Allowed: ocsp.identrust.com
+[WARN]   - Allowed: ocsp.sectigo.com
+[WARN]   - Allowed: ocsp.ssl.com
+[WARN]   - Allowed: ocsp.thawte.com
+[WARN]   - Allowed: ocsp.usertrust.com
+[WARN]   - Allowed: ocsp.verisign.com
+[WARN]   - Allowed: release-assets.githubusercontent.com
+[WARN]   - Allowed: s.symcb.com
+[WARN]   - Allowed: s.symcd.com
+[WARN]   - Allowed: security.ubuntu.com
+[WARN]   - Allowed: ts-crl.ws.symantec.com
+[WARN]   - Allowed: ts-ocsp.ws.symantec.com
+[WARN]   - Allowed: host.docker.internal
+[WARN]   - Allowed: https://generativelanguage.googleapis.com
+[WARN]   - Allowed: awmg-mcpg
+[WARN] To fix domain issues: --allow-domains "api.github.com,archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,github.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,objects.githubusercontent.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,release-assets.githubusercontent.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com,host.docker.internal,https://generativelanguage.googleapis.com,awmg-mcpg,antigravity-unleash.goog,antigravity-cli-auto-updater-974169037036.us-central1.run.app,play.googleapis.com"
+[INFO] Stopping containers...
+ Container awf-agent Stopping 
+ Container awf-agent Stopped 
+ Container awf-agent Removing 
+ Container awf-agent Removed 
+ Container awf-jwdh8u-gemini-settings-init-1 Stopping 
+ Container awf-api-proxy Stopping 
+ Container awf-jwdh8u-gemini-settings-init-1 Stopped 
+ Container awf-jwdh8u-gemini-settings-init-1 Removing 
+ Container awf-jwdh8u-gemini-settings-init-1 Removed 
+ Container awf-api-proxy Stopped 
+ Container awf-api-proxy Removing 
+ Container awf-api-proxy Removed 
+ Container awf-squid Stopping 
+ Container awf-squid Stopped 
+ Container awf-squid Removing 
+ Container awf-squid Removed 
+ Volume awf-jwdh8u_gemini-system-settings Removing 
+ Network awf-jwdh8u_awf-ext Removing 
+ Network awf-net Removing 
+ Volume awf-jwdh8u_gemini-system-settings Removed 
+ Network awf-jwdh8u_awf-ext Removed 
+ Network awf-net Removed 
+[SUCCESS] Containers stopped successfully
+[INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+[INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+[INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+[INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+[INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+[WARN] Command completed with exit code: 3
+Process exiting with code: 3
+{"type":"result","num_turns":1,"usage":{"input_tokens":0,"output_tokens":0,"cache_read_input_tokens":0,"total_tokens":0,"reasoning_output_tokens":0,"input_tokens_include_cache":false}}

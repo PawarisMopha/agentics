@@ -1,0 +1,95 @@
+﻿2026-12-16T08:40:41.4828265Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T08:40:41.4828858Z with:
+2026-12-16T08:40:41.4830499Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_agy_log.cjs'));
+await main();
+
+2026-12-16T08:40:41.4836545Z   github-token: ***
+2026-12-16T08:40:41.4836904Z   debug: false
+2026-12-16T08:40:41.4837251Z   user-agent: actions/github-script
+2026-12-16T08:40:41.4837673Z   result-encoding: json
+2026-12-16T08:40:41.4838028Z   retries: 0
+2026-12-16T08:40:41.4838391Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T08:40:41.4838839Z env:
+2026-12-16T08:40:41.4839144Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T08:40:41.4839559Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T08:40:41.4839940Z   GH_AW_OTEL_METRICS: true
+2026-12-16T08:40:41.4840397Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T08:40:41.4841492Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49755352040,github.run_id=49755352040,gh-aw.engine.id=agy
+2026-12-16T08:40:41.4842584Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T08:40:41.4842943Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T08:40:41.4843304Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T08:40:41.4843970Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T08:40:41.4844450Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T08:40:41.4844818Z   DEFAULT_BRANCH: main
+2026-12-16T08:40:41.4845164Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-16T08:40:41.4845520Z   GH_AW_ASSETS_BRANCH: 
+2026-12-16T08:40:41.4845867Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-16T08:40:41.4846233Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T08:40:41.4846956Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-16T08:40:41.4847466Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T08:40:41.4847891Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T08:40:41.4848386Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T08:40:41.4848775Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T08:40:41.4849161Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-16T08:40:41.4849539Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-16T08:40:41.4849905Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-16T08:40:41.4850266Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-16T08:40:41.4850630Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-16T08:40:41.4850984Z   GH_AW_PR_HEAD_REPO: 
+2026-12-16T08:40:41.4851303Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T08:40:41.4851663Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-16T08:40:41.4852062Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-16T08:40:41.4852601Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-16T08:40:41.4853177Z   GITHUB_AW_OTEL_TRACE_ID: 874f5f22723d33ac20e651bc6ccfcbdc
+2026-12-16T08:40:41.4853730Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: d5416b2edd4b3124
+2026-12-16T08:40:41.4854428Z   GITHUB_AW_OTEL_JOB_START_MS: 1797410378215
+2026-12-16T08:40:41.4854888Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-4zfbe4
+2026-12-16T08:40:41.4855337Z   GH_AW_RUNTIME_TMP_ID: 2049:8533419:1001
+2026-12-16T08:40:41.4855765Z   TMPDIR: /tmp/gh-aw-runtime-4zfbe4
+2026-12-16T08:40:41.4856403Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T08:40:41.4857277Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent-stdio.log
+2026-12-16T08:40:41.4857883Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-16T08:40:41.4858472Z ##[endgroup]
+2026-12-16T08:40:41.6601976Z [log-parser] Wrote Agy result entry to agent-stdio.log: num_turns=0
+2026-12-16T08:40:41.6707830Z [log-parser] Persisted 5 canonical session events
+2026-12-16T08:40:41.6807128Z === Unified session ===
+2026-12-16T08:40:41.6807735Z Records: 4 (agent=4)
+2026-12-16T08:40:41.6808016Z 
+2026-12-16T08:40:41.6808355Z Agent source: agent/agent-stdio.log
+2026-12-16T08:40:41.6808880Z Statistics:
+2026-12-16T08:40:41.6809226Z   Turns: 0
+2026-12-16T08:40:41.6809985Z   Duration: 0s
+2026-12-16T08:40:41.6810438Z   Tokens: 0 total (0 in / 0 out)
+2026-12-16T08:40:41.6810935Z   Cache Read Tokens: 0
+2026-12-16T08:40:41.6811363Z   Errors:
+2026-12-16T08:40:41.6812426Z     invalid model selection (--model "gemini-2.5-flash" --effort ""): model gemini-2.5-flash is not recognized as a known model or custom model in settings
+2026-12-16T08:40:41.6813462Z Available models:
+2026-12-16T08:40:41.6814041Z   Gemini 3.8 Flash (High)
+2026-12-16T08:40:41.6814462Z   Gemini 3.8 Flash (Medium)
+2026-12-16T08:40:41.6814860Z   Gemini 3.8 Flash (Low)
+2026-12-16T08:40:41.6815234Z   Gemini 3.7 Flash (High)
+2026-12-16T08:40:41.6815617Z   Gemini 3.7 Flash (Medium)
+2026-12-16T08:40:41.6816003Z   Gemini 3.7 Flash (Low)
+2026-12-16T08:40:41.6816381Z   Gemini 3.6 Flash (High)
+2026-12-16T08:40:41.6816758Z   Gemini 3.6 Flash (Medium)
+2026-12-16T08:40:41.6817147Z   Gemini 3.6 Flash (Low)
+2026-12-16T08:40:41.6817533Z   Gemini 3.1 Pro (High)
+2026-12-16T08:40:41.6817901Z   Gemini 3.1 Pro (Low)
+2026-12-16T08:40:41.6818141Z 
+2026-12-16T08:40:41.6818602Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-16T08:40:41.6819070Z 
+2026-12-16T08:40:41.6821888Z [1] agent/agent session.error status=ERROR error=invalid model selection (--model "gemini-2.5-flash" --effort ""): model gemini-2.5-flash is not recognized as a known model or custom model in settings Available models:   Gemini 3.8 Flash (High)   Gemini 3.8 Flash (Medium)   Gemini 3.8 Flash (Low)   Gemini 3.7 Flash (High)   Gemini 3.7 Flash (Medium)   Gemini 3.7 Flash (Low)   Gemini 3.6 Flash (High)   Gemini 3.6 Flash (Medium)   Gemini 3.6 Flash (Low)   Gemini 3.1 Pro (High)   Gemini 3.1 Pro (Low) [untimed]
+2026-12-16T08:40:41.6824595Z   path=agent-stdio.log sessionId=
+2026-12-16T08:40:41.6824903Z 
+2026-12-16T08:40:41.6825147Z [2] agent/agent assistant.message [untimed]
+2026-12-16T08:40:41.6825931Z   path=agent-stdio.log sessionId=
+2026-12-16T08:40:41.6826218Z 
+2026-12-16T08:40:41.6826790Z [3] agent/agent session.result numTurns=0 durationMs=0 status=error sourceType=ERROR [untimed]
+2026-12-16T08:40:41.6827535Z   path=agent-stdio.log sessionId=
+2026-12-16T08:40:41.6827812Z 
+2026-12-16T08:40:41.6828482Z [4] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T08:40:41.6829286Z   path=agent-stdio.log

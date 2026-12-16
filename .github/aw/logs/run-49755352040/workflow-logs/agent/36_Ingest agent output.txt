@@ -1,0 +1,75 @@
+﻿2026-12-16T08:40:41.1592939Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T08:40:41.1593329Z with:
+2026-12-16T08:40:41.1594551Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'collect_ndjson_output.cjs'));
+await main();
+
+2026-12-16T08:40:41.1598106Z   github-token: ***
+2026-12-16T08:40:41.1598335Z   debug: false
+2026-12-16T08:40:41.1598580Z   user-agent: actions/github-script
+2026-12-16T08:40:41.1598860Z   result-encoding: json
+2026-12-16T08:40:41.1599103Z   retries: 0
+2026-12-16T08:40:41.1599348Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T08:40:41.1599648Z env:
+2026-12-16T08:40:41.1599860Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T08:40:41.1600143Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T08:40:41.1600404Z   GH_AW_OTEL_METRICS: true
+2026-12-16T08:40:41.1600734Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T08:40:41.1601421Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49755352040,github.run_id=49755352040,gh-aw.engine.id=agy
+2026-12-16T08:40:41.1602083Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T08:40:41.1602338Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T08:40:41.1602583Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T08:40:41.1602860Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T08:40:41.1603160Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T08:40:41.1603414Z   DEFAULT_BRANCH: main
+2026-12-16T08:40:41.1603644Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-16T08:40:41.1604199Z   GH_AW_ASSETS_BRANCH: 
+2026-12-16T08:40:41.1604442Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-16T08:40:41.1604686Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T08:40:41.1605093Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-16T08:40:41.1605410Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T08:40:41.1605691Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T08:40:41.1605945Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T08:40:41.1606213Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T08:40:41.1606465Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-16T08:40:41.1606710Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-16T08:40:41.1606964Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-16T08:40:41.1607200Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-16T08:40:41.1607442Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-16T08:40:41.1607671Z   GH_AW_PR_HEAD_REPO: 
+2026-12-16T08:40:41.1607902Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T08:40:41.1608133Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-16T08:40:41.1608391Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-16T08:40:41.1608741Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-16T08:40:41.1609098Z   GITHUB_AW_OTEL_TRACE_ID: 874f5f22723d33ac20e651bc6ccfcbdc
+2026-12-16T08:40:41.1609458Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: d5416b2edd4b3124
+2026-12-16T08:40:41.1609770Z   GITHUB_AW_OTEL_JOB_START_MS: 1797410378215
+2026-12-16T08:40:41.1610095Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-4zfbe4
+2026-12-16T08:40:41.1610400Z   GH_AW_RUNTIME_TMP_ID: 2049:8533419:1001
+2026-12-16T08:40:41.1610689Z   TMPDIR: /tmp/gh-aw-runtime-4zfbe4
+2026-12-16T08:40:41.1611091Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T08:40:41.1611594Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-16T08:40:41.1617419Z   GH_AW_ALLOWED_DOMAINS: *.goog,*.googleapis.com,*.run.app,api.github.com,archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,generativelanguage.googleapis.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,mcp.tavily.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-16T08:40:41.1622782Z   GITHUB_SERVER_URL: https://github.com
+2026-12-16T08:40:41.1623085Z   GITHUB_API_URL: https://api.github.com
+2026-12-16T08:40:41.1623379Z   GH_AW_COMMANDS: ["dev"]
+2026-12-16T08:40:41.1623621Z ##[endgroup]
+2026-12-16T08:40:41.2929571Z Loaded validation config from /home/runner/work/_temp/gh-aw/safeoutputs/validation.json
+2026-12-16T08:40:41.2930767Z [INGESTION] Reading config from: /home/runner/work/_temp/gh-aw/safeoutputs/config.json
+2026-12-16T08:40:41.2937010Z [INGESTION] Raw config content: {"add_comment":{"max":1},"create_issue":{"max":5,"max_issue_artifact_size":1048576,"max_issue_artifacts":10},"create_pull_request":{"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md","GEMINI.md"],"protected_files_policy":"request-review"},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-16T08:40:41.2940831Z [INGESTION] Parsed config keys: ["add_comment","create_issue","create_pull_request","create_report_incomplete_issue","noop","report_incomplete","report_missing_data","report_missing_tool"]
+2026-12-16T08:40:41.2942031Z [INGESTION] Output file path: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-16T08:40:41.2942648Z Output file does not exist: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-16T08:40:41.2943051Z Output file is empty
+2026-12-16T08:40:41.2943327Z Raw output content length: 0
+2026-12-16T08:40:41.2943638Z [INGESTION] First 500 chars of output: 
+2026-12-16T08:40:41.2944296Z [INGESTION] Normalizing config keys (dash -> underscore)
+2026-12-16T08:40:41.2945471Z [INGESTION] Expected output types after normalization: ["add_comment","create_issue","create_pull_request","create_report_incomplete_issue","noop","report_incomplete","report_missing_data","report_missing_tool"]
+2026-12-16T08:40:41.2950157Z [INGESTION] Expected output types full config: {"add_comment":{"max":1},"create_issue":{"max":5,"max_issue_artifact_size":1048576,"max_issue_artifacts":10},"create_pull_request":{"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md","GEMINI.md"],"protected_files_policy":"request-review"},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-16T08:40:41.2953396Z Successfully parsed 0 valid output items
+2026-12-16T08:40:41.4626908Z Stored validated output to: /tmp/gh-aw/agent_output.json
+2026-12-16T08:40:41.4633949Z output_types: report_incomplete
+2026-12-16T08:40:41.4635366Z No patch or bundle files found in: /tmp/gh-aw

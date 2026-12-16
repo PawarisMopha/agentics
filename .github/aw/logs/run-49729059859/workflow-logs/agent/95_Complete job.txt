@@ -1,0 +1,14 @@
+﻿2026-12-16T05:48:20.0471936Z Evaluate and set job outputs
+2026-12-16T05:48:20.0477188Z Set output 'ai_credits_rate_limit_error'
+2026-12-16T05:48:20.0478234Z Set output 'ambient_context'
+2026-12-16T05:48:20.0478742Z Set output 'checkout_pr_invalidated'
+2026-12-16T05:48:20.0478957Z Set output 'checkout_pr_success'
+2026-12-16T05:48:20.0479167Z Set output 'has_patch'
+2026-12-16T05:48:20.0479365Z Set output 'model'
+2026-12-16T05:48:20.0481848Z Set output 'output'
+2026-12-16T05:48:20.0482048Z Set output 'output_types'
+2026-12-16T05:48:20.0482266Z Set output 'setup-parent-span-id'
+2026-12-16T05:48:20.0482490Z Set output 'setup-span-id'
+2026-12-16T05:48:20.0482703Z Set output 'setup-trace-id'
+2026-12-16T05:48:20.0482918Z Set output 'unknown_model_ai_credits'
+2026-12-16T05:48:20.0483340Z Cleaning up orphan processes

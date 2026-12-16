@@ -1,0 +1,43 @@
+﻿2026-12-16T05:49:02.6059642Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T05:49:02.6061602Z with:
+2026-12-16T05:49:02.6144596Z   github-token: ***
+2026-12-16T05:49:02.6150146Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_incomplete_handler.cjs'));
+await main();
+
+2026-12-16T05:49:02.6155526Z   debug: false
+2026-12-16T05:49:02.6156723Z   user-agent: actions/github-script
+2026-12-16T05:49:02.6158144Z   result-encoding: json
+2026-12-16T05:49:02.6330095Z   retries: 0
+2026-12-16T05:49:02.6332145Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T05:49:02.6333716Z env:
+2026-12-16T05:49:02.6334957Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:49:02.6336338Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:49:02.6337698Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:49:02.6339393Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:49:02.6427881Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:49:02.6451591Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:49:02.6453093Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:49:02.6454446Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:49:02.6455918Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:49:02.6457531Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:49:02.6490365Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T05:49:02.6506251Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T05:49:02.6511305Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T05:49:02.6513849Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:49:02.6515696Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T05:49:02.6521769Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:49:02.6525192Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: b476edef91f283af
+2026-12-16T05:49:02.6526848Z   GITHUB_AW_OTEL_JOB_START_MS: 1797400138282
+2026-12-16T05:49:02.6533640Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T05:49:02.6536934Z   GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: true
+2026-12-16T05:49:02.6540905Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T05:49:02.6545263Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T05:49:02.6547852Z   GH_AW_ENGINE_ID: agy
+2026-12-16T05:49:02.6549661Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T05:49:02.6551042Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T05:49:02.6552463Z ##[endgroup]
+2026-12-16T05:49:02.8091362Z Max count: unlimited

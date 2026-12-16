@@ -1,0 +1,123 @@
+﻿2026-12-16T05:46:08.5662852Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T05:46:08.5663734Z with:
+2026-12-16T05:46:08.5664155Z   github-token: no-authentication
+2026-12-16T05:46:08.5666905Z   script: const { setupPromptGlobals } = require(process.env.GH_AW_ACTIONS_DIR + '/setup_prompt_globals.cjs');
+setupPromptGlobals(core, context);
+const { main } = require(process.env.GH_AW_ACTIONS_DIR + '/interpolate_prompt.cjs');
+await main({ authorExpressions: {"needs.pre_activation.outputs.activated":"GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_ACTIVATED","needs.pre_activation.outputs.matched_command":"GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_MATCHED_COMMAND"} });
+
+2026-12-16T05:46:08.5669769Z   debug: false
+2026-12-16T05:46:08.5670197Z   user-agent: actions/github-script
+2026-12-16T05:46:08.5670973Z   result-encoding: json
+2026-12-16T05:46:08.5671428Z   retries: 0
+2026-12-16T05:46:08.5671912Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T05:46:08.5672470Z env:
+2026-12-16T05:46:08.5672865Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:46:08.5673397Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:46:08.5673874Z   GH_AW_OTEL_METRICS: 
+2026-12-16T05:46:08.5674299Z   OTEL_SERVICE_NAME: 
+2026-12-16T05:46:08.5674748Z   OTEL_RESOURCE_ATTRIBUTES: 
+2026-12-16T05:46:08.5675222Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:46:08.5675708Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:46:08.5676174Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:46:08.5676644Z   GH_AW_OTLP_ENDPOINTS: 
+2026-12-16T05:46:08.5677098Z   GH_AW_OTLP_IF_MISSING: 
+2026-12-16T05:46:08.5677567Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-16T05:46:08.5678063Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:46:08.5678730Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T05:46:08.5679557Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:46:08.5680231Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: fedcd019145cd94a
+2026-12-16T05:46:08.5681051Z   GITHUB_AW_OTEL_JOB_START_MS: 1797399964631
+2026-12-16T05:46:08.5681682Z   GH_AW_ACTIONS_DIR: /home/runner/work/_temp/gh-aw/actions
+2026-12-16T05:46:08.5682296Z   GH_AW_ENGINE_ID: agy
+2026-12-16T05:46:08.5682739Z   GH_AW_EXPR_0FB38B2A: false
+2026-12-16T05:46:08.5683205Z   GH_AW_EXPR_76DF9333: false
+2026-12-16T05:46:08.5683665Z   GH_AW_EXPR_77C1A4D2: 
+2026-12-16T05:46:08.5684103Z   GH_AW_EXPR_7C248226: false
+2026-12-16T05:46:08.5684567Z   GH_AW_EXPR_C19C384F: false
+2026-12-16T05:46:08.5685051Z   GH_AW_GITHUB_ACTOR: PawarisMopha
+2026-12-16T05:46:08.5685605Z   GH_AW_GITHUB_REPOSITORY: PawarisMopha/agentics
+2026-12-16T05:46:08.5686193Z   GH_AW_GITHUB_RUN_ID: 49729059859
+2026-12-16T05:46:08.5686795Z   GH_AW_GITHUB_WORKSPACE: /home/runner/work/agentics/agentics
+2026-12-16T05:46:08.5687451Z   GH_AW_INCLUDE_PR_CONTEXT: false
+2026-12-16T05:46:08.5688234Z   GH_AW_MCP_CLI_SERVERS_LIST: - `safeoutputs` — run `safeoutputs --help` to see available tools
+2026-12-16T05:46:08.5689305Z   GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_ACTIVATED: true
+2026-12-16T05:46:08.5689960Z   GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_MATCHED_COMMAND: 
+2026-12-16T05:46:08.5690891Z   GH_AW_PROMPT: /home/runner/work/_temp/gh-aw/aw-prompts/prompt.txt
+2026-12-16T05:46:08.5693791Z   GH_AW_PROMPT_ENV: ["GH_AW_ENGINE_ID","GH_AW_EXPR_0FB38B2A","GH_AW_EXPR_76DF9333","GH_AW_EXPR_77C1A4D2","GH_AW_EXPR_7C248226","GH_AW_EXPR_C19C384F","GH_AW_GITHUB_ACTOR","GH_AW_GITHUB_REPOSITORY","GH_AW_GITHUB_RUN_ID","GH_AW_GITHUB_WORKSPACE","GH_AW_INCLUDE_PR_CONTEXT","GH_AW_MCP_CLI_SERVERS_LIST","GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_ACTIVATED","GH_AW_NEEDS_PRE_ACTIVATION_OUTPUTS_MATCHED_COMMAND","GH_AW_PROMPT","GH_AW_SKILL_DIR","GH_AW_SKILL_EXT","GH_AW_SUB_AGENT_DIR","GH_AW_SUB_AGENT_EXT"]
+2026-12-16T05:46:08.5696545Z   GH_AW_SKILL_DIR: .agents/skills
+2026-12-16T05:46:08.5697049Z   GH_AW_SKILL_EXT: /SKILL.md
+2026-12-16T05:46:08.5697533Z   GH_AW_SUB_AGENT_DIR: .agents/agents
+2026-12-16T05:46:08.5698062Z   GH_AW_SUB_AGENT_EXT: .agent.md
+2026-12-16T05:46:08.5698528Z ##[endgroup]
+2026-12-16T05:46:08.7307180Z ========================================
+2026-12-16T05:46:08.7313288Z [main] Starting interpolate_prompt processing
+2026-12-16T05:46:08.7316328Z ========================================
+2026-12-16T05:46:08.7929015Z [main] Reading prompt file...
+2026-12-16T05:46:08.7948536Z [main] Original content length: 19360 characters
+2026-12-16T05:46:08.7952139Z [main] Writing raw template artifact
+2026-12-16T05:46:08.7967228Z 
+2026-12-16T05:46:08.7967689Z ========================================
+2026-12-16T05:46:08.7971624Z [main] STEP 1: Runtime Imports
+2026-12-16T05:46:08.7976223Z ========================================
+2026-12-16T05:46:08.7980309Z No runtime import macros found, skipping runtime import processing
+2026-12-16T05:46:08.7983898Z [main] Writing import tree artifact
+2026-12-16T05:46:08.7989397Z 
+2026-12-16T05:46:08.7989812Z ========================================
+2026-12-16T05:46:08.7993363Z [main] STEP 1.5: Inline Sub-Agent Extraction
+2026-12-16T05:46:08.7996209Z ========================================
+2026-12-16T05:46:08.7999562Z No inline sub-agent markers found, skipping
+2026-12-16T05:46:08.8002556Z 
+2026-12-16T05:46:08.8002878Z ========================================
+2026-12-16T05:46:08.8005850Z [main] STEP 1.6: Inline Skill Extraction
+2026-12-16T05:46:08.8008854Z ========================================
+2026-12-16T05:46:08.8012702Z No inline skill markers found, skipping
+2026-12-16T05:46:08.8015457Z 
+2026-12-16T05:46:08.8015685Z ========================================
+2026-12-16T05:46:08.8018576Z [main] STEP 2: Variable Interpolation
+2026-12-16T05:46:08.8022189Z ========================================
+2026-12-16T05:46:08.8025261Z Found 7 expression variable(s) to interpolate
+2026-12-16T05:46:08.8031459Z [interpolateVariables] Starting interpolation with 7 variables
+2026-12-16T05:46:08.8033699Z [interpolateVariables] Content length: 19418 characters
+2026-12-16T05:46:08.8049651Z [interpolateVariables] Completed: 9 total replacement(s)
+2026-12-16T05:46:08.8051732Z [interpolateVariables] Result length: 19625 characters
+2026-12-16T05:46:08.8053258Z Successfully interpolated 7 variable(s) in prompt
+2026-12-16T05:46:08.8054669Z Content length change: 19418 -> 19625 (+207)
+2026-12-16T05:46:08.8056318Z 
+2026-12-16T05:46:08.8056549Z ========================================
+2026-12-16T05:46:08.8057912Z [main] STEP 2.5: Experiment Placeholder Substitution
+2026-12-16T05:46:08.8059221Z ========================================
+2026-12-16T05:46:08.8061980Z No experiment placeholders found in prompt
+2026-12-16T05:46:08.8063691Z 
+2026-12-16T05:46:08.8063921Z ========================================
+2026-12-16T05:46:08.8065172Z [main] STEP 3: Template Rendering
+2026-12-16T05:46:08.8066399Z ========================================
+2026-12-16T05:46:08.8068537Z Processing 9 conditional template block(s)
+2026-12-16T05:46:08.8073856Z [renderMarkdownTemplate] Starting template rendering
+2026-12-16T05:46:08.8075434Z [renderMarkdownTemplate] Input length: 19625 characters
+2026-12-16T05:46:08.8158125Z [renderMarkdownTemplate] Preserved 127 code region(s) from template processing
+2026-12-16T05:46:08.8189858Z [renderMarkdownTemplate] Found 9 block conditional(s) and 0 inline conditional(s)
+2026-12-16T05:46:08.8200453Z [renderMarkdownTemplate]   Action: Keeping selected branch with leading newline=true
+2026-12-16T05:46:08.8207345Z [renderMarkdownTemplate]   Action: Keeping selected branch with leading newline=false
+2026-12-16T05:46:08.8211939Z [renderMarkdownTemplate]   Action: Keeping selected branch with leading newline=false
+2026-12-16T05:46:08.8216414Z [renderMarkdownTemplate]   Action: Removing entire block
+2026-12-16T05:46:08.8219918Z [renderMarkdownTemplate]   Action: Removing entire block
+2026-12-16T05:46:08.8223748Z [renderMarkdownTemplate]   Action: Removing entire block
+2026-12-16T05:46:08.8226612Z [renderMarkdownTemplate]   Action: Removing entire block
+2026-12-16T05:46:08.8229456Z [renderMarkdownTemplate]   Action: Removing entire block
+2026-12-16T05:46:08.8234495Z [renderMarkdownTemplate]   Action: Keeping selected branch with leading newline=false
+2026-12-16T05:46:08.8236494Z [renderMarkdownTemplate] First pass complete: 4 kept, 5 removed
+2026-12-16T05:46:08.8238697Z [renderMarkdownTemplate] Second pass complete: 0 kept, 0 removed
+2026-12-16T05:46:08.8244100Z [renderMarkdownTemplate] Final output length: 18397 characters
+2026-12-16T05:46:08.8245692Z Template rendered successfully
+2026-12-16T05:46:08.8247008Z Content length change: 19625 -> 18397 (-1228)
+2026-12-16T05:46:08.8249971Z 
+2026-12-16T05:46:08.8250212Z ========================================
+2026-12-16T05:46:08.8251907Z [main] STEP 4: Writing Output
+2026-12-16T05:46:08.8253154Z ========================================
+2026-12-16T05:46:08.8254396Z Writing processed prompt
+2026-12-16T05:46:08.8255621Z Final content length: 18397 characters
+2026-12-16T05:46:08.8256916Z Total length change: 19360 -> 18397 (-963)
+2026-12-16T05:46:08.8274289Z ========================================
+2026-12-16T05:46:08.8275948Z [main] Processing complete - SUCCESS
+2026-12-16T05:46:08.8278350Z ========================================

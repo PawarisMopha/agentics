@@ -1,0 +1,119 @@
+﻿2026-12-15T22:27:56.9882525Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:27:56.9882994Z with:
+2026-12-15T22:27:56.9885676Z   github-token: ***
+2026-12-15T22:27:56.9887052Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit, process.env.GH_AW_GITHUB_TOKEN_SOURCE);
+const { main } = require(path.join(actionsDir, 'process_safe_outputs.cjs'));
+await main();
+
+2026-12-15T22:27:56.9888649Z   debug: false
+2026-12-15T22:27:56.9888878Z   user-agent: actions/github-script
+2026-12-15T22:27:56.9889159Z   result-encoding: json
+2026-12-15T22:27:56.9889391Z   retries: 0
+2026-12-15T22:27:56.9889631Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:27:56.9889944Z env:
+2026-12-15T22:27:56.9890155Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:27:56.9890429Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:27:56.9890710Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:27:56.9890993Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:27:56.9891787Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:27:56.9892830Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:27:56.9893104Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:27:56.9893350Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:27:56.9893639Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:27:56.9893951Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:27:56.9894205Z   GH_AW_AGENT_AIC: 
+2026-12-15T22:27:56.9894412Z   GH_AW_AIC: 
+2026-12-15T22:27:56.9894625Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-15T22:27:56.9894952Z   GH_AW_CALLER_WORKFLOW_ID: PawarisMopha/agentics/workflow-engineer
+2026-12-15T22:27:56.9895325Z   GH_AW_COMMANDS: ["dev"]
+2026-12-15T22:27:56.9895556Z   GH_AW_ENGINE_ID: copilot
+2026-12-15T22:27:56.9895805Z   GH_AW_ENGINE_MODEL: auto
+2026-12-15T22:27:56.9896046Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-15T22:27:56.9896315Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-15T22:27:56.9896596Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-15T22:27:56.9896881Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-15T22:27:56.9897147Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-15T22:27:56.9897423Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-15T22:27:56.9897681Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:27:56.9897946Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-15T22:27:56.9898245Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-15T22:27:56.9898807Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-15T22:27:56.9899430Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-15T22:27:56.9899821Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:27:56.9900198Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f22ead4d460d1b06
+2026-12-15T22:27:56.9900522Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373674571
+2026-12-15T22:27:56.9900810Z   GH_HOST: github.com
+2026-12-15T22:27:56.9901040Z   GH_AW_JOB_CHECK_RUN_ID: 152967501644
+2026-12-15T22:27:56.9901356Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-15T22:27:56.9901664Z   GH_AW_COMMENT_ID: 
+2026-12-15T22:27:56.9904381Z   GH_AW_MENTIONS_GITHUB_TOKEN: ***
+2026-12-15T22:27:56.9904698Z   GH_AW_ALLOWED_DOMAINS: *.github.io,github.com
+2026-12-15T22:27:56.9905022Z   GITHUB_SERVER_URL: https://github.com
+2026-12-15T22:27:56.9905333Z   GITHUB_API_URL: https://api.github.com
+2026-12-15T22:27:56.9908603Z   GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"add_comment":{"max":1},"create_pull_request":{"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md"],"protected_files_policy":"request-review"},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-15T22:27:56.9912450Z   GH_AW_CI_TRIGGER_TOKEN: 
+2026-12-15T22:27:56.9912737Z   GH_AW_GITHUB_TOKEN_SOURCE: github_actions
+2026-12-15T22:27:56.9913048Z ##[endgroup]
+2026-12-15T22:27:57.1513409Z Safe Output Handler Manager starting...
+2026-12-15T22:27:57.1524932Z Loaded config from GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"add_comment":{"max":1},"create_pull_request":{"max":1,"max_patch_files":100,"max_patch_size":4096,"protect_top_level_dot_folders":true,"protected_files":["package.json","bun.lockb","bunfig.toml","deno.json","deno.jsonc","deno.lock","global.json","NuGet.Config","Directory.Packages.props","mix.exs","mix.lock","go.mod","go.sum","stack.yaml","stack.yaml.lock","pom.xml","build.gradle","build.gradle.kts","settings.gradle","settings.gradle.kts","gradle.properties","package-lock.json","yarn.lock","pnpm-lock.yaml","npm-shrinkwrap.json","requirements.txt","Pipfile","Pipfile.lock","pyproject.toml","setup.py","setup.cfg","Gemfile","Gemfile.lock","uv.lock","CODEOWNERS","DESIGN.md","README.md","CONTRIBUTING.md","SECURITY.md","CODE_OF_CONDUCT.md","AGENTS.md"],"protected_files_policy":"request-review"},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"true"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-15T22:27:57.1530986Z Agent output content length: 1124
+2026-12-15T22:27:57.1531406Z Found 1 message(s) in agent output
+2026-12-15T22:27:57.1538190Z Loading and initializing safe output handlers based on configuration...
+2026-12-15T22:27:57.1591383Z Found 1 unique mentions in text
+2026-12-15T22:27:57.5278775Z Cached 1 recent collaborators for optimistic resolution
+2026-12-15T22:27:57.5279629Z Resolved 0 mentions via individual API calls
+2026-12-15T22:27:57.5280322Z Total allowed mentions: 1
+2026-12-15T22:27:57.5280918Z [OUTPUT COLLECTOR] Allowed mentions: PawarisMopha
+2026-12-15T22:27:57.5284607Z Add comment configuration: max=1, target=triggering
+2026-12-15T22:27:57.5285380Z Default target repo: PawarisMopha/agentics
+2026-12-15T22:27:57.5294860Z ✓ Loaded and initialized handler for: add_comment
+2026-12-15T22:27:57.5433265Z Found 1 unique mentions in text
+2026-12-15T22:27:57.5433918Z Cached 1 recent collaborators for optimistic resolution
+2026-12-15T22:27:57.5434592Z Resolved 0 mentions via individual API calls
+2026-12-15T22:27:57.5435160Z Total allowed mentions: 1
+2026-12-15T22:27:57.5435722Z [OUTPUT COLLECTOR] Allowed mentions: PawarisMopha
+2026-12-15T22:27:57.5441112Z Base branch: (dynamic - resolved per target repo)
+2026-12-15T22:27:57.5441810Z Default target repo: PawarisMopha/agentics
+2026-12-15T22:27:57.5442521Z Draft default: true
+2026-12-15T22:27:57.5442904Z If no changes: warn
+2026-12-15T22:27:57.5443335Z Allow empty: false
+2026-12-15T22:27:57.5443726Z Auto-merge: false
+2026-12-15T22:27:57.5444107Z Signed commits: true
+2026-12-15T22:27:57.5444492Z Max count: 1
+2026-12-15T22:27:57.5444861Z Max patch size: 4096 KB
+2026-12-15T22:27:57.5445267Z Max patch files: 100
+2026-12-15T22:27:57.5445999Z ✓ Loaded and initialized handler for: create_pull_request
+2026-12-15T22:27:57.5458971Z Max count: unlimited
+2026-12-15T22:27:57.5459655Z ✓ Loaded and initialized handler for: report_missing_tool
+2026-12-15T22:27:57.5460544Z Max count: unlimited
+2026-12-15T22:27:57.5461184Z ✓ Loaded and initialized handler for: report_missing_data
+2026-12-15T22:27:57.5462753Z Max count: 2
+2026-12-15T22:27:57.5463268Z ✓ Loaded and initialized handler for: noop
+2026-12-15T22:27:57.5463793Z Max count: unlimited
+2026-12-15T22:27:57.5464756Z ✓ Loaded and initialized handler for: report_incomplete
+2026-12-15T22:27:57.5465814Z Title prefix: [incomplete]
+2026-12-15T22:27:57.5466498Z Default labels: agentic-workflows
+2026-12-15T22:27:57.5466997Z Max count: 1
+2026-12-15T22:27:57.5467653Z ✓ Loaded and initialized handler for: create_report_incomplete_issue
+2026-12-15T22:27:57.5470157Z Loaded 7 handler(s)
+2026-12-15T22:27:57.7826382Z ℹ️ Rate-limit headroom: 4973/5000 requests remaining (99%) [safe_outputs_pre_check]
+2026-12-15T22:27:57.7845502Z Collected 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s)
+2026-12-15T22:27:57.7846509Z Processing 1 message(s) in order of appearance...
+2026-12-15T22:27:57.7856071Z Processing message 1/1: report_incomplete
+2026-12-15T22:27:57.7881822Z ##[warning]report_incomplete: task completion unconfirmed
+2026-12-15T22:27:57.7890731Z ✓ Message 1 (report_incomplete) completed successfully
+2026-12-15T22:27:57.7891364Z Stored 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s) for footer generation
+2026-12-15T22:27:57.7912556Z 📝 Safe output summaries written to step summary
+2026-12-15T22:27:57.7913682Z 
+2026-12-15T22:27:57.7913870Z === Processing Summary ===
+2026-12-15T22:27:57.7914325Z Total messages: 1
+2026-12-15T22:27:57.7914714Z Status: success
+2026-12-15T22:27:57.7915011Z Successful: 1
+2026-12-15T22:27:57.7915229Z Failed: 0
+2026-12-15T22:27:57.7915456Z Temporary IDs registered: 0
+2026-12-15T22:27:57.7915783Z Synthetic updates: 0
+2026-12-15T22:27:57.7916272Z Wrote temporary ID map to file for artifact upload
+2026-12-15T22:27:57.7928490Z Safe Output Handler Manager completed

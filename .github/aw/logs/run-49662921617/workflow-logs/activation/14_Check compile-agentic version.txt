@@ -1,0 +1,40 @@
+﻿2026-12-15T22:26:25.1697499Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:26:25.1698712Z with:
+2026-12-15T22:26:25.1701850Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_version_updates.cjs'));
+await main();
+
+2026-12-15T22:26:25.1724728Z   github-token: ***
+2026-12-15T22:26:25.1725375Z   debug: false
+2026-12-15T22:26:25.1725897Z   user-agent: actions/github-script
+2026-12-15T22:26:25.1726557Z   result-encoding: json
+2026-12-15T22:26:25.1727083Z   retries: 0
+2026-12-15T22:26:25.1727618Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:26:25.1728337Z env:
+2026-12-15T22:26:25.1728805Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:26:25.1729425Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:26:25.1730016Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:26:25.1730951Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:26:25.1732883Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:26:25.1735249Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:26:25.1735852Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:26:25.1736456Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:26:25.1737101Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:26:25.1737827Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:26:25.1738421Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-15T22:26:25.1739030Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:26:25.1739879Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:26:25.1741181Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:25.1742058Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 51a6e7e9dae62268
+2026-12-15T22:26:25.1743094Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373580404
+2026-12-15T22:26:25.1743781Z   GH_AW_COMPILED_VERSION: v1.4.8
+2026-12-15T22:26:25.1744394Z   GH_AW_HAS_SAFE_OUTPUTS: true
+2026-12-15T22:26:25.1745024Z   GH_AW_BLOCKED_VERSION_REPORT_AS_ISSUE: true
+2026-12-15T22:26:25.1745740Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-15T22:26:25.1746374Z ##[endgroup]
+2026-12-15T22:26:25.5930323Z Checking compile-agentic version: v1.4.8
+2026-12-15T22:26:25.5938235Z Fetching update configuration from: https://raw.githubusercontent.com/github/gh-aw-actions/main/.github/aw/compat.json
+2026-12-15T22:26:25.7689202Z ✅ Version check passed: v1.4.8

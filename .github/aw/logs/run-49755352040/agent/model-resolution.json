@@ -1,0 +1,11 @@
+[
+  {
+    "engine": "agy",
+    "role": "main",
+    "configured_model": "gemini-2.5-flash",
+    "resolved_model": "gemini-2.5-flash",
+    "provider": "gemini",
+    "status": "exact",
+    "cause": null
+  }
+]

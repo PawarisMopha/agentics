@@ -1,0 +1,1 @@
+{"type":"mcp.configuration","timestamp":"2026-12-16T06:03:54.933Z","data":{"servers":[{"serverName":"github","transport":"stdio"},{"serverName":"safeoutputs","transport":"stdio"},{"serverName":"tavily","transport":"http","tools":["tavily_search","tavily_extract"]}]}}

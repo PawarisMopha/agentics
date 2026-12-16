@@ -1,0 +1,152 @@
+﻿2026-12-15T22:25:47.4739904Z Current runner version: '2.338.2'
+2026-12-15T22:25:47.4806726Z ##[group]Runner Image Provisioner
+2026-12-15T22:25:47.4818325Z Hosted Compute Agent
+2026-12-15T22:25:47.4818931Z Version: 20261207.648
+2026-12-15T22:25:47.4819584Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-15T22:25:47.4820677Z Build Date: 2026-12-07T12:11:09Z
+2026-12-15T22:25:47.4821362Z Worker ID: {460a27d7-cf34-4af5-9eb9-7f5f1ec77ddb}
+2026-12-15T22:25:47.4822055Z Region: northcentralus
+2026-12-15T22:25:47.4822658Z Cloud: Azure
+2026-12-15T22:25:47.4823193Z ##[endgroup]
+2026-12-15T22:25:47.4824979Z ##[group]VM Image
+2026-12-15T22:25:47.4825559Z - OS: Linux (x64)
+2026-12-15T22:25:47.4826130Z - Source: Docker
+2026-12-15T22:25:47.4826734Z - Name: ubuntu:24.04
+2026-12-15T22:25:47.4837769Z - Version: 20261213.83.1
+2026-12-15T22:25:47.4838494Z ##[endgroup]
+2026-12-15T22:25:47.4839555Z ##[group]GITHUB_TOKEN Permissions
+2026-12-15T22:25:47.4841963Z Metadata: read
+2026-12-15T22:25:47.4842547Z ##[endgroup]
+2026-12-15T22:25:47.4845111Z Secret source: Actions
+2026-12-15T22:25:47.4846151Z Cache mode: write
+2026-12-15T22:25:47.4846873Z Prepare workflow directory
+2026-12-15T22:25:47.7298705Z Prepare all required actions
+2026-12-15T22:25:47.7426308Z Getting action download info
+2026-12-15T22:25:48.1996699Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-15T22:25:49.6398350Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-15T22:25:50.1155282Z Complete job name: pre_activation
+2026-12-15T22:25:50.3179684Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-15T22:25:50.3181153Z with:
+2026-12-15T22:25:50.3181690Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-15T22:25:50.3182339Z   job-name: pre_activation
+2026-12-15T22:25:50.3182860Z   safe-output-artifact-client: false
+2026-12-15T22:25:50.3183571Z env:
+2026-12-15T22:25:50.3184043Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:25:50.3184575Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:25:50.3185088Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:25:50.3185634Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:25:50.3187309Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:25:50.3188761Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:25:50.3189288Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:25:50.3189791Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:25:50.3190418Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:25:50.3191021Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:25:50.3191531Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:25:50.3192060Z   GH_AW_SETUP_WORKFLOW_NAME: Workflow Engineer
+2026-12-15T22:25:50.3193068Z   GH_AW_CURRENT_WORKFLOW_REF: PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main
+2026-12-15T22:25:50.3194035Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-15T22:25:50.3194548Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-15T22:25:50.3195085Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-15T22:25:50.3195698Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-15T22:25:50.3196171Z ##[endgroup]
+2026-12-15T22:25:57.4243657Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-15T22:25:57.4429579Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-15T22:25:57.7929515Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-15T22:26:00.0613965Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-15T22:26:00.1050399Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-15T22:26:00.1053097Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-15T22:26:00.1092549Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-15T22:26:00.1094190Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-15T22:26:00.1096763Z ##[endgroup]
+2026-12-15T22:26:00.9830058Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-15T22:26:01.5024274Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-15T22:26:01.9206903Z [info] [otlp] INPUT_TRACE_ID not set, a new trace ID will be generated
+2026-12-15T22:26:01.9221571Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-15T22:26:01.9509547Z [info] [otlp] resolved trace-id=075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:01.9517367Z [info] [otlp] trace-id=075f6d908fcd09c83bcd2d1905a7e757 written to GITHUB_OUTPUT
+2026-12-15T22:26:01.9522837Z [info] [otlp] span-id=2b3e2075cdba5c19 written to GITHUB_OUTPUT
+2026-12-15T22:26:01.9527798Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-15T22:26:01.9533413Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-15T22:26:01.9537628Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV
+2026-12-15T22:26:02.9789662Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:26:02.9790315Z with:
+2026-12-15T22:26:02.9791826Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_command_position.cjs'));
+await main();
+
+2026-12-15T22:26:02.9797173Z   github-token: ***
+2026-12-15T22:26:02.9797575Z   debug: false
+2026-12-15T22:26:02.9798031Z   user-agent: actions/github-script
+2026-12-15T22:26:02.9798596Z   result-encoding: json
+2026-12-15T22:26:02.9798992Z   retries: 0
+2026-12-15T22:26:02.9799422Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:26:02.9799867Z env:
+2026-12-15T22:26:02.9801889Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:26:02.9802388Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:26:02.9802989Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:26:02.9803409Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:26:02.9806065Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:26:02.9807344Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:26:02.9809144Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:26:02.9809618Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:26:02.9810055Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:26:02.9810503Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:26:02.9812585Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:26:02.9813145Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:26:02.9813843Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:02.9814480Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 2b3e2075cdba5c19
+2026-12-15T22:26:02.9815960Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373561956
+2026-12-15T22:26:02.9816456Z   GH_AW_COMMANDS: ["dev"]
+2026-12-15T22:26:02.9817198Z ##[endgroup]
+2026-12-15T22:26:04.4674902Z workflow_dispatch without aw_context.command_name; skipping command position check
+2026-12-15T22:26:04.4880473Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:26:04.4881125Z with:
+2026-12-15T22:26:04.4884249Z   github-token: ***
+2026-12-15T22:26:04.4885630Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_membership.cjs'));
+await main();
+
+2026-12-15T22:26:04.4887621Z   debug: false
+2026-12-15T22:26:04.4887980Z   user-agent: actions/github-script
+2026-12-15T22:26:04.4888464Z   result-encoding: json
+2026-12-15T22:26:04.4888835Z   retries: 0
+2026-12-15T22:26:04.4889232Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:26:04.4889692Z env:
+2026-12-15T22:26:04.4890037Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:26:04.4892040Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:26:04.4892604Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:26:04.5060399Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:26:04.5061419Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:26:04.5062265Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:26:04.5062579Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:26:04.5062878Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:26:04.5063215Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:26:04.5063646Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:26:04.5063953Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:26:04.5064378Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:26:04.5064895Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:04.5065310Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 2b3e2075cdba5c19
+2026-12-15T22:26:04.5065681Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373561956
+2026-12-15T22:26:04.5066048Z   GH_AW_REQUIRED_ROLES: admin,maintainer,write
+2026-12-15T22:26:04.5066381Z ##[endgroup]
+2026-12-15T22:26:04.6900201Z Event workflow_dispatch requires validation
+2026-12-15T22:26:04.6909011Z Checking if user 'PawarisMopha' has required permissions for PawarisMopha/agentics
+2026-12-15T22:26:04.6912067Z Required permissions: admin, maintainer, write
+2026-12-15T22:26:05.3506303Z Repository permission level: admin
+2026-12-15T22:26:05.3512100Z ✅ User has admin access to repository
+2026-12-15T22:26:05.4419186Z Post job cleanup.
+2026-12-15T22:26:05.7179999Z [info] [otlp] sending conclusion span "gh-aw.pre_activation.conclusion" to configured endpoints
+2026-12-15T22:26:05.7784431Z [info] [otlp] conclusion span export attempted
+2026-12-15T22:26:05.7790680Z Warning: leaving shared /tmp/gh-aw untouched; per-invocation ownership cannot be established.
+2026-12-15T22:26:05.8212538Z Evaluate and set job outputs
+2026-12-15T22:26:05.8223528Z Set output 'activated'
+2026-12-15T22:26:05.8225428Z Set output 'setup-parent-span-id'
+2026-12-15T22:26:05.8226240Z Set output 'setup-span-id'
+2026-12-15T22:26:05.8226683Z Set output 'setup-trace-id'
+2026-12-15T22:26:05.8227906Z Cleaning up orphan processes

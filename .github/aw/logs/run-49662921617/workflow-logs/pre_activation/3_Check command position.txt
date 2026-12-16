@@ -1,0 +1,34 @@
+﻿2026-12-15T22:26:02.9789620Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:26:02.9790312Z with:
+2026-12-15T22:26:02.9791722Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_command_position.cjs'));
+await main();
+
+2026-12-15T22:26:02.9797162Z   github-token: ***
+2026-12-15T22:26:02.9797571Z   debug: false
+2026-12-15T22:26:02.9798027Z   user-agent: actions/github-script
+2026-12-15T22:26:02.9798592Z   result-encoding: json
+2026-12-15T22:26:02.9798988Z   retries: 0
+2026-12-15T22:26:02.9799418Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:26:02.9799864Z env:
+2026-12-15T22:26:02.9801874Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:26:02.9802385Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:26:02.9802793Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:26:02.9803405Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:26:02.9806051Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:26:02.9807340Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:26:02.9809134Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:26:02.9809615Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:26:02.9810051Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:26:02.9810500Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:26:02.9812574Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:26:02.9813140Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-15T22:26:02.9813839Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:26:02.9814476Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 2b3e2075cdba5c19
+2026-12-15T22:26:02.9815938Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373561956
+2026-12-15T22:26:02.9816452Z   GH_AW_COMMANDS: ["dev"]
+2026-12-15T22:26:02.9817194Z ##[endgroup]
+2026-12-15T22:26:04.4674810Z workflow_dispatch without aw_context.command_name; skipping command position check

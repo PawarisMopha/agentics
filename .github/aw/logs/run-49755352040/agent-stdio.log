@@ -1,0 +1,161 @@
+[INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 168.63.129.16
+[WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+[INFO] Agent timeout set to 20 minutes
+[WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+[WARN]    This may expose sensitive credentials if logs or configs are shared
+[WARN] ⚠️  Host access enabled with host.docker.internal in allowed domains
+[WARN]    Containers can access ANY service running on the host machine
+[WARN]    Only use this for trusted workloads (e.g., MCP gateways)
+[INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=false, Gemini=true, Vertex=false
+[INFO] Allowed domains: *.goog, *.googleapis.com, *.run.app, api.github.com, archive.ubuntu.com, azure.archive.ubuntu.com, crl.geotrust.com, crl.globalsign.com, crl.identrust.com, crl.sectigo.com, crl.thawte.com, crl.usertrust.com, crl.verisign.com, crl3.digicert.com, crl4.digicert.com, crls.ssl.com, github.com, json-schema.org, json.schemastore.org, keyserver.ubuntu.com, objects.githubusercontent.com, ocsp.digicert.com, ocsp.geotrust.com, ocsp.globalsign.com, ocsp.identrust.com, ocsp.sectigo.com, ocsp.ssl.com, ocsp.thawte.com, ocsp.usertrust.com, ocsp.verisign.com, release-assets.githubusercontent.com, s.symcb.com, s.symcd.com, security.ubuntu.com, ts-crl.ws.symantec.com, ts-ocsp.ws.symantec.com, host.docker.internal, https://generativelanguage.googleapis.com, awmg-mcpg
+[INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+[INFO] Generating configuration files...
+[WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+[INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+[INFO] API proxy will route through Squid to respect domain whitelisting
+[INFO] Starting containers...
+[INFO] Topology mode: starting squid-proxy first to create awf-net...
+ Network awf-pubvvw_awf-ext Creating 
+ Network awf-pubvvw_awf-ext Created 
+ Network awf-net Creating 
+ Network awf-net Created 
+ Container awf-squid Creating 
+ Container awf-squid Created 
+ Container awf-squid Starting 
+ Container awf-squid Started 
+[INFO] squid-proxy started; attaching topology peers before full bring-up...
+[INFO] Attaching 1 trusted container(s) to the internal network...
+[INFO] Network-isolation: connecting container "awmg-mcpg" to "awf-net"...
+[INFO] Topology peer "awmg-mcpg" has IP 172.30.0.2 on awf-net
+[INFO] cli-proxy not enabled; no topology DNS patch needed
+[INFO] Patched docker-compose.yml with 3 topology peer host(s) for static DNS compatibility
+[INFO] Appended 3 topology peer(s) to chroot hosts file: /tmp/gh-aw-runtime-4zfbe4/awf-PUbvvw/chroot-pp6Hxj/hosts
+[INFO] Topology peers attached; continuing with full container bring-up...
+ Volume awf-pubvvw_gemini-system-settings Creating 
+ Volume awf-pubvvw_gemini-system-settings Created 
+ Container awf-pubvvw-gemini-settings-init-1 Creating 
+ Container awf-squid Recreate 
+ Container awf-pubvvw-gemini-settings-init-1 Created 
+ Container awf-squid Recreated 
+ Container awf-api-proxy Creating 
+ Container awf-api-proxy Created 
+ Container awf-agent Creating 
+ Container awf-agent Created 
+ Container awf-squid Starting 
+ Container awf-pubvvw-gemini-settings-init-1 Starting 
+ Container awf-pubvvw-gemini-settings-init-1 Started 
+ Container awf-squid Started 
+ Container awf-squid Waiting 
+ Container awf-squid Healthy 
+ Container awf-api-proxy Starting 
+ Container awf-api-proxy Started 
+ Container awf-api-proxy Waiting 
+ Container awf-pubvvw-gemini-settings-init-1 Waiting 
+ Container awf-squid Waiting 
+ Container awf-squid Healthy 
+ Container awf-pubvvw-gemini-settings-init-1 Exited 
+ Container awf-api-proxy Healthy 
+ Container awf-agent Starting 
+ Container awf-agent Started 
+[SUCCESS] Containers started successfully
+[INFO] Executing agent command...
+[INFO] Agent timeout: 20 minutes
+[entrypoint] Agentic Workflow Firewall - Agent Container
+[entrypoint] ==================================
+[entrypoint] Configuring DNS...
+[entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+[entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+[health-check] API Proxy Pre-flight Check
+[health-check] ==========================================
+[health-check] No API proxy configured (ANTHROPIC_BASE_URL, OPENAI_BASE_URL, and COPILOT_API_URL not set)
+[health-check] Skipping health checks
+[entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+[entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+[entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+[entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+[entrypoint] Proxy configuration:
+[entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+[entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+[entrypoint] Network information:
+[entrypoint]   IP address: 172.30.0.20 
+[entrypoint]   Hostname: 95cbcf6a994d
+[entrypoint] ==================================
+[entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+[entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+[entrypoint] Executing command: /bin/bash (args: 2)
+
+[entrypoint] Chroot mode: running command inside host filesystem (/host)
+[entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+[entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+[entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+[entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+[entrypoint] Chroot working directory: /home/runner/work/agentics/agentics
+[entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+[entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+[entrypoint] Running as host user: runner (UID: 1001)
+[entrypoint] Using host PATH for chroot
+[entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+[entrypoint] DNS configuration will be removed on exit
+[entrypoint] Transferred /host/tmp/gh-aw ownership to chroot user (1001:1001)
+[entrypoint][WARN] Failed to transfer /host/home/runner/work/_temp/gh-aw/safeoutputs ownership to chroot user
+[entrypoint] Ensured ~/.gemini ownership for chroot user (1001:1001)
+[entrypoint] Unsetting sensitive tokens from parent shell environment...
+[agy-harness] awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+[agy-harness] awf-reflect: saved 115891B to /tmp/gh-aw/agent/awf-reflect.json
+[agy-harness] model resolution: engine=agy role=main configured=gemini-2.5-flash resolved=gemini-2.5-flash provider=gemini status=exact
+[agy-harness] verified experimental Agy 1.3.6
+
+[gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+{"event":"result","result":{"conversation_id":"","status":"ERROR","response":"","error":"invalid model selection (--model \"gemini-2.5-flash\" --effort \"\"): model gemini-2.5-flash is not recognized as a known model or custom model in settings\nAvailable models:\n  Gemini 3.8 Flash (High)\n  Gemini 3.8 Flash (Medium)\n  Gemini 3.8 Flash (Low)\n  Gemini 3.7 Flash (High)\n  Gemini 3.7 Flash (Medium)\n  Gemini 3.7 Flash (Low)\n  Gemini 3.6 Flash (High)\n  Gemini 3.6 Flash (Medium)\n  Gemini 3.6 Flash (Low)\n  Gemini 3.1 Pro (High)\n  Gemini 3.1 Pro (Low)","duration_seconds":0,"num_turns":0,"usage":{"input_tokens":0,"output_tokens":0,"thinking_tokens":0,"cache_read_tokens":0,"total_tokens":0}}}
+error: invalid model selection (--model "gemini-2.5-flash" --effort ""): model gemini-2.5-flash is not recognized as a known model or custom model in settings
+Available models:
+  Gemini 3.8 Flash (High)
+  Gemini 3.8 Flash (Medium)
+  Gemini 3.8 Flash (Low)
+  Gemini 3.7 Flash (High)
+  Gemini 3.7 Flash (Medium)
+  Gemini 3.7 Flash (Low)
+  Gemini 3.6 Flash (High)
+  Gemini 3.6 Flash (Medium)
+  Gemini 3.6 Flash (Low)
+  Gemini 3.1 Pro (High)
+  Gemini 3.1 Pro (Low)
+[agy-harness] Agy run failed, was denied, interrupted, or lacked completed inference
+{"type":"session.error","data":{"error":"Agy run failed, was denied, interrupted, or lacked completed inference"}}
+
+[gh-aw-harness-attempt] {"event":"finish","attempt_id":"harness:1","attempt":1}
+[agy-harness] attempt 1: failed with exitCode=1 failureClass=unclassified
+[entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+[entrypoint] Relaxed /host/tmp/gh-aw/memory-validation group permissions for host-side post-processing
+[INFO] Stopping containers...
+ Container awf-agent Stopping 
+ Container awf-agent Stopped 
+ Container awf-agent Removing 
+ Container awf-agent Removed 
+ Container awf-pubvvw-gemini-settings-init-1 Stopping 
+ Container awf-api-proxy Stopping 
+ Container awf-pubvvw-gemini-settings-init-1 Stopped 
+ Container awf-pubvvw-gemini-settings-init-1 Removing 
+ Container awf-pubvvw-gemini-settings-init-1 Removed 
+ Container awf-api-proxy Stopped 
+ Container awf-api-proxy Removing 
+ Container awf-api-proxy Removed 
+ Container awf-squid Stopping 
+ Container awf-squid Stopped 
+ Container awf-squid Removing 
+ Container awf-squid Removed 
+ Network awf-net Removing 
+ Network awf-pubvvw_awf-ext Removing 
+ Volume awf-pubvvw_gemini-system-settings Removing 
+ Volume awf-pubvvw_gemini-system-settings Removed 
+ Network awf-net Removed 
+ Network awf-pubvvw_awf-ext Removed 
+[SUCCESS] Containers stopped successfully
+[INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+[INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+[INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+[INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+[INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+[WARN] Command completed with exit code: 1
+Process exiting with code: 1
+{"type":"result","num_turns":0,"usage":{"input_tokens":0,"output_tokens":0,"cache_read_input_tokens":0,"total_tokens":0,"reasoning_output_tokens":0,"input_tokens_include_cache":false}}

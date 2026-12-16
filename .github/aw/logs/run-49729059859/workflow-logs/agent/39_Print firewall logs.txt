@@ -1,0 +1,80 @@
+﻿2026-12-16T05:48:16.5769547Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/print_firewall_logs.sh" --rootless
+2026-12-16T05:48:16.5769883Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/print_firewall_logs.sh" --rootless[0m
+2026-12-16T05:48:16.5797302Z shell: /usr/bin/bash -e {0}
+2026-12-16T05:48:16.5797457Z env:
+2026-12-16T05:48:16.5797594Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:48:16.5797753Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:48:16.5797910Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:48:16.5798074Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:48:16.5798521Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:48:16.5798940Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:48:16.5799210Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:48:16.5799361Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:48:16.5799529Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:48:16.5799736Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:48:16.5799885Z   DEFAULT_BRANCH: main
+2026-12-16T05:48:16.5800023Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-16T05:48:16.5800167Z   GH_AW_ASSETS_BRANCH: 
+2026-12-16T05:48:16.5800310Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-16T05:48:16.5800458Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T05:48:16.5800635Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-16T05:48:16.5800828Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T05:48:16.5800994Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T05:48:16.5801392Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T05:48:16.5801555Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T05:48:16.5801715Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-16T05:48:16.5801865Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-16T05:48:16.5802018Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-16T05:48:16.5802165Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-16T05:48:16.5802318Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-16T05:48:16.5802455Z   GH_AW_PR_HEAD_REPO: 
+2026-12-16T05:48:16.5802592Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:48:16.5802740Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-16T05:48:16.5802902Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-16T05:48:16.5803117Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-16T05:48:16.5803338Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:48:16.5803555Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7743b1aa56930657
+2026-12-16T05:48:16.5803746Z   GITHUB_AW_OTEL_JOB_START_MS: 1797399984599
+2026-12-16T05:48:16.5803942Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-Fa1cVP
+2026-12-16T05:48:16.5804142Z   GH_AW_RUNTIME_TMP_ID: 66305:8533418:1001
+2026-12-16T05:48:16.5804317Z   TMPDIR: /tmp/gh-aw-runtime-Fa1cVP
+2026-12-16T05:48:16.5804564Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T05:48:16.5804843Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-16T05:48:16.5805023Z   GH_AW_AMBIENT_CONTEXT: 4408
+2026-12-16T05:48:16.5805192Z   AWF_LOGS_DIR: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-16T05:48:16.5805377Z ##[endgroup]
+2026-12-16T05:48:17.0038297Z <details>
+2026-12-16T05:48:17.0038707Z <summary>Firewall Activity</summary>
+2026-12-16T05:48:17.0038917Z 
+2026-12-16T05:48:17.0039441Z ▼ 51 requests | 30 allowed | 21 blocked | 7 unique domains
+2026-12-16T05:48:17.0039684Z 
+2026-12-16T05:48:17.0039803Z | Domain | Allowed | Denied |
+2026-12-16T05:48:17.0040055Z |--------|---------|--------|
+2026-12-16T05:48:17.0040375Z | generativelanguage.googleapis.com | 17 | 0 |
+2026-12-16T05:48:17.0040713Z | play.googleapis.com | 0 | 12 |
+2026-12-16T05:48:17.0041023Z | antigravity-unleash.goog | 0 | 8 |
+2026-12-16T05:48:17.0041415Z | api.github.com | 7 | 0 |
+2026-12-16T05:48:17.0041658Z | github.com | 5 | 0 |
+2026-12-16T05:48:17.0041956Z | release-assets.githubusercontent.com | 1 | 0 |
+2026-12-16T05:48:17.0042486Z | antigravity-cli-auto-updater-974169037036.us-central1.run.app | 0 | 1 |
+2026-12-16T05:48:17.0042783Z 
+2026-12-16T05:48:17.0042861Z <details>
+2026-12-16T05:48:17.0043090Z <summary>Policy Rules</summary>
+2026-12-16T05:48:17.0043659Z 
+2026-12-16T05:48:17.0043794Z | Rule | Action | Hits | Description |
+2026-12-16T05:48:17.0044096Z |------|--------|------|-------------|
+2026-12-16T05:48:17.0044690Z | allow-topology-peer-awmg-mcpg | ✅ allow | 0 | Allow trusted topology peer "awmg-mcpg" on any port (network-isolation mode, before Safe_ports deny) |
+2026-12-16T05:48:17.0045345Z | deny-unsafe-ports | 🚫 deny | 0 | Deny requests to ports not in Safe_ports ACL (only 80, 443, and user-specified ports allowed) |
+2026-12-16T05:48:17.0045857Z | deny-connect-unsafe-ports | 🚫 deny | 0 | Deny CONNECT (HTTPS) to ports not in Safe_ports ACL |
+2026-12-16T05:48:17.0046356Z | allow-api-proxy-ip | ✅ allow | 0 | Allow connections to the AWF api-proxy sidecar IP before raw-IP deny rules |
+2026-12-16T05:48:17.0047107Z | allow-from-api-proxy | ✅ allow | 0 | Allow unrestricted outbound from api-proxy sidecar (trusted AWF component, not subject to agent domain ACL) |
+2026-12-16T05:48:17.0047766Z | deny-raw-ipv4 | 🚫 deny | 0 | Deny requests to raw IPv4 addresses (bypasses domain filtering) |
+2026-12-16T05:48:17.0048404Z | deny-raw-ipv6 | 🚫 deny | 0 | Deny requests to raw IPv6 addresses (bypasses domain filtering) |
+2026-12-16T05:48:17.0048846Z | allow-https-only-plain | ✅ allow | 17 | Allow HTTPS-only traffic to these domains (no HTTP) |
+2026-12-16T05:48:17.0049258Z | allow-both-plain | ✅ allow | 13 | Allow HTTP and HTTPS traffic to these domains |
+2026-12-16T05:48:17.0049667Z | deny-default | 🚫 deny | 21 | Deny all traffic not matching any allow rule (default deny) |
+2026-12-16T05:48:17.0049858Z 
+2026-12-16T05:48:17.0049917Z </details>
+2026-12-16T05:48:17.0049991Z 
+2026-12-16T05:48:17.0050038Z </details>
+2026-12-16T05:48:17.0050108Z 

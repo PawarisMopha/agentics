@@ -1,0 +1,108 @@
+2026/12/16 06:04:18| Processing Configuration File: /etc/squid/squid.conf (depth 0)
+2026/12/16 06:04:18| ERROR: 'pinger_enable' requires --enable-icmp
+2026/12/16 06:04:18| WARNING: HTTP requires the use of Via
+2026/12/16 06:04:18| Created PID file (/var/run/squid/squid.pid)
+2026/12/16 06:04:18| Current Directory is /
+2026/12/16 06:04:18| Starting Squid Cache version 7.6-VCS for x86_64-pc-linux-musl...
+2026/12/16 06:04:18| Service Name: squid
+2026/12/16 06:04:18| Process ID 1
+2026/12/16 06:04:18| Process Roles: master worker
+2026/12/16 06:04:18| With 65536 file descriptors available
+2026/12/16 06:04:18| Initializing IP Cache...
+2026/12/16 06:04:18| DNS IPv6 socket created at [::], FD 10
+2026/12/16 06:04:18| DNS IPv4 socket created at 0.0.0.0, FD 11
+2026/12/16 06:04:18| Adding nameserver 168.63.129.16 from squid.conf
+2026/12/16 06:04:18| Logfile: opening log /var/log/squid/access.log
+2026/12/16 06:04:18| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/access.log'
+2026/12/16 06:04:18| Logfile: opening log /var/log/squid/audit.jsonl
+2026/12/16 06:04:18| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/audit.jsonl'
+2026/12/16 06:04:18| Local cache digest enabled; rebuild/rewrite every 3600/3600 sec
+2026/12/16 06:04:18| Store logging disabled
+2026/12/16 06:04:18| Swap maxSize 0 + 65536 KB, estimated 5041 objects
+2026/12/16 06:04:18| Target number of buckets: 252
+2026/12/16 06:04:18| Using 8192 Store buckets
+2026/12/16 06:04:18| Max Mem  size: 65536 KB
+2026/12/16 06:04:18| Max Swap size: 0 KB
+2026/12/16 06:04:18| Using Least Load store dir selection
+2026/12/16 06:04:18| Current Directory is /
+2026/12/16 06:04:18| Finished loading MIME types and icons.
+2026/12/16 06:04:18| HTCP Disabled.
+2026/12/16 06:04:18| Squid plugin modules loaded: 0
+2026/12/16 06:04:18| Adaptation support is off.
+2026/12/16 06:04:18| Accepting SSL bumped HTTP Socket connections at conn3 local=[::]:3128 remote=[::] FD 14 flags=9
+    listening port: 3128
+2026/12/16 06:04:18| Accepting SSL bumped HTTP Socket connections at conn5 local=[::]:3128 remote=[::] FD 15 flags=9
+    listening port: [::]:3128
+2026/12/16 06:04:18| ERROR: listen(..., 16384) system call failed: (98) Address in use
+    listening port: [::]:3128
+2026/12/16 06:04:18| Preparing for shutdown after 0 requests
+2026/12/16 06:04:18| Waiting 0 seconds for active connections to finish
+2026/12/16 06:04:18| Closing HTTP(S) port [::]:3128
+    listening port: 3128
+2026/12/16 06:04:18| Closing HTTP(S) port [::]:3128
+    listening port: [::]:3128
+2026/12/16 06:04:19| storeLateRelease: released 0 objects
+2026/12/16 06:04:19| Shutdown: Negotiate authentication.
+2026/12/16 06:04:19| Shutdown: Digest authentication.
+2026/12/16 06:04:19| Shutdown: Basic authentication.
+2026/12/16 06:04:20| Shutting down...
+2026/12/16 06:04:20| storeDirWriteCleanLogs: Starting...
+2026/12/16 06:04:20|   Finished.  Wrote 0 entries.
+2026/12/16 06:04:20|   Took 0.00 seconds (  0.00 entries/sec).
+CPU Usage: 0.084 seconds = 0.057 user + 0.028 sys
+Maximum Resident Size: 136032 KB
+Page faults with physical i/o: 0
+2026/12/16 06:04:20| Logfile: closing log stdio:/var/log/squid/access.log
+2026/12/16 06:04:20| Logfile: closing log stdio:/var/log/squid/audit.jsonl
+2026/12/16 06:04:20| Open FD UNSTARTED     0 stdin
+2026/12/16 06:04:20| Open FD UNSTARTED     1 stdout
+2026/12/16 06:04:20| Open FD UNSTARTED     2 stderr
+2026/12/16 06:04:20| Squid Cache (Version 7.6-VCS): Exiting normally.
+2026/12/16 06:04:20| Removing PID file (/var/run/squid/squid.pid)
+2026/12/16 06:04:21| Processing Configuration File: /etc/squid/squid.conf (depth 0)
+2026/12/16 06:04:21| ERROR: 'pinger_enable' requires --enable-icmp
+2026/12/16 06:04:21| WARNING: HTTP requires the use of Via
+2026/12/16 06:04:21| Created PID file (/var/run/squid/squid.pid)
+2026/12/16 06:04:21| Current Directory is /
+2026/12/16 06:04:21| Starting Squid Cache version 7.6-VCS for x86_64-pc-linux-musl...
+2026/12/16 06:04:21| Service Name: squid
+2026/12/16 06:04:21| Process ID 1
+2026/12/16 06:04:21| Process Roles: master worker
+2026/12/16 06:04:21| With 65536 file descriptors available
+2026/12/16 06:04:21| Initializing IP Cache...
+2026/12/16 06:04:21| DNS IPv6 socket created at [::], FD 10
+2026/12/16 06:04:21| DNS IPv4 socket created at 0.0.0.0, FD 11
+2026/12/16 06:04:21| Adding nameserver 168.63.129.16 from squid.conf
+2026/12/16 06:04:21| Logfile: opening log /var/log/squid/access.log
+2026/12/16 06:04:21| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/access.log'
+2026/12/16 06:04:21| Logfile: opening log /var/log/squid/audit.jsonl
+2026/12/16 06:04:21| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/audit.jsonl'
+2026/12/16 06:04:21| Local cache digest enabled; rebuild/rewrite every 3600/3600 sec
+2026/12/16 06:04:21| Store logging disabled
+2026/12/16 06:04:21| Swap maxSize 0 + 65536 KB, estimated 5041 objects
+2026/12/16 06:04:21| Target number of buckets: 252
+2026/12/16 06:04:21| Using 8192 Store buckets
+2026/12/16 06:04:21| Max Mem  size: 65536 KB
+2026/12/16 06:04:21| Max Swap size: 0 KB
+2026/12/16 06:04:21| Using Least Load store dir selection
+2026/12/16 06:04:21| Current Directory is /
+2026/12/16 06:04:21| Finished loading MIME types and icons.
+2026/12/16 06:04:21| HTCP Disabled.
+2026/12/16 06:04:21| Squid plugin modules loaded: 0
+2026/12/16 06:04:21| Adaptation support is off.
+2026/12/16 06:04:21| Accepting SSL bumped HTTP Socket connections at conn3 local=[::]:3128 remote=[::] FD 14 flags=9
+    listening port: 3128
+2026/12/16 06:04:21| Accepting SSL bumped HTTP Socket connections at conn5 local=[::]:3128 remote=[::] FD 15 flags=9
+    listening port: [::]:3128
+2026/12/16 06:04:21| ERROR: listen(..., 16384) system call failed: (98) Address in use
+    listening port: [::]:3128
+2026/12/16 06:04:22| storeLateRelease: released 0 objects
+2026/12/16 06:10:35| Preparing for shutdown after 60 requests
+2026/12/16 06:10:35| Waiting 0 seconds for active connections to finish
+2026/12/16 06:10:35| Closing HTTP(S) port [::]:3128
+    listening port: 3128
+2026/12/16 06:10:35| Closing HTTP(S) port [::]:3128
+    listening port: [::]:3128
+2026/12/16 06:10:36| Shutdown: Negotiate authentication.
+2026/12/16 06:10:36| Shutdown: Digest authentication.
+2026/12/16 06:10:36| Shutdown: Basic authentication.

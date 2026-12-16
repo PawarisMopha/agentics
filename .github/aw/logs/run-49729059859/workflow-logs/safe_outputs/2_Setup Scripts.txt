@@ -1,0 +1,64 @@
+﻿2026-12-16T05:48:28.4537862Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-16T05:48:28.4540132Z with:
+2026-12-16T05:48:28.4541266Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-16T05:48:28.4542633Z   job-name: safe_outputs
+2026-12-16T05:48:28.4543772Z   trace-id: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:48:28.4545017Z   parent-span-id: bfb2745e79f1de9b
+2026-12-16T05:48:28.4546349Z   safe-output-artifact-client: false
+2026-12-16T05:48:28.4547648Z env:
+2026-12-16T05:48:28.4548589Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:48:28.4549909Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:48:28.4551037Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:48:28.4552228Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:48:28.4555106Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:48:28.4557889Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:48:28.4559187Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:48:28.4560262Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:48:28.4561470Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:48:28.4562747Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:48:28.4563848Z   GH_AW_AGENT_AIC: 
+2026-12-16T05:48:28.4564802Z   GH_AW_AIC: 
+2026-12-16T05:48:28.4565754Z   GH_AW_AMBIENT_CONTEXT: 4408
+2026-12-16T05:48:28.4567406Z   GH_AW_CALLER_WORKFLOW_ID: PawarisMopha/agentics/workflow-engineer
+2026-12-16T05:48:28.4569137Z   GH_AW_COMMANDS: ["dev"]
+2026-12-16T05:48:28.4570262Z   GH_AW_ENGINE_ID: agy
+2026-12-16T05:48:28.4571338Z   GH_AW_ENGINE_MODEL: gemini-3.8-flash
+2026-12-16T05:48:28.4572517Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T05:48:28.4573619Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T05:48:28.4574722Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T05:48:28.4575823Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T05:48:28.4576915Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T05:48:28.4577972Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:48:28.4579302Z   GH_AW_WORKFLOW_ID: workflow-engineer
+2026-12-16T05:48:28.4580481Z   GH_AW_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T05:48:28.4582764Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/PawarisMopha/agentics/blob/main/.github/workflows/workflow-engineer.md
+2026-12-16T05:48:28.4584878Z   GH_AW_SETUP_WORKFLOW_NAME: Workflow Engineer
+2026-12-16T05:48:28.4586885Z   GH_AW_CURRENT_WORKFLOW_REF: PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main
+2026-12-16T05:48:28.4589030Z   GH_AW_INFO_VERSION: 1.3.6
+2026-12-16T05:48:28.4590179Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-16T05:48:28.4591318Z   GH_AW_INFO_ENGINE_ID: agy
+2026-12-16T05:48:28.4592425Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-16T05:48:28.4593510Z ##[endgroup]
+2026-12-16T05:48:31.7314620Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-16T05:48:31.7393773Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-16T05:48:31.7480607Z curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+2026-12-16T05:48:31.9044780Z Node v24.22.3; OpenSSL 3.5.9
+2026-12-16T05:48:32.3556479Z go1.26.11
+2026-12-16T05:48:32.3608462Z /usr/bin/gh: go1.27.4
+2026-12-16T05:48:32.3610986Z gh-aw: unavailable for build-toolchain inspection
+2026-12-16T05:48:32.3612500Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-16T05:48:32.3613655Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-16T05:48:32.3614308Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-16T05:48:32.3616291Z ##[endgroup]
+2026-12-16T05:48:32.9068325Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-16T05:48:33.1571889Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-16T05:48:33.2259360Z [info] [otlp] INPUT_TRACE_ID=d72521485e333a885442c4f15eebdf16 (will reuse activation trace)
+2026-12-16T05:48:33.2260318Z [info] [otlp] INPUT_PARENT_SPAN_ID=bfb2745e79f1de9b (will parent setup span)
+2026-12-16T05:48:33.2268069Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-16T05:48:33.2319331Z [info] [otlp] resolved trace-id=d72521485e333a885442c4f15eebdf16
+2026-12-16T05:48:33.2320449Z [info] [otlp] trace-id=d72521485e333a885442c4f15eebdf16 written to GITHUB_OUTPUT
+2026-12-16T05:48:33.2321512Z [info] [otlp] span-id=0037e2e3b60f3ec4 written to GITHUB_OUTPUT
+2026-12-16T05:48:33.2331061Z [info] [otlp] parent-span-id=bfb2745e79f1de9b written to GITHUB_OUTPUT
+2026-12-16T05:48:33.2332021Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-16T05:48:33.2332708Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-16T05:48:33.2333389Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV

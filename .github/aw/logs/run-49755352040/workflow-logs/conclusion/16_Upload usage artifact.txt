@@ -1,0 +1,70 @@
+﻿2026-12-16T08:41:34.6152540Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-16T08:41:34.6155174Z with:
+2026-12-16T08:41:34.6157824Z   name: usage
+2026-12-16T08:41:34.6180034Z   path: /tmp/gh-aw/usage/aw_session.jsonl
+/tmp/gh-aw/usage/aw_info.json
+/tmp/gh-aw/usage/aw-info.jsonl
+/tmp/gh-aw/usage/agent_usage.json
+/tmp/gh-aw/usage/agent_usage.jsonl
+/tmp/gh-aw/usage/detection_usage.jsonl
+/tmp/gh-aw/usage/evals.jsonl
+/tmp/gh-aw/usage/graders/grader_manifest.json
+/tmp/gh-aw/usage/graders/grader_results.json
+/tmp/gh-aw/usage/github_rate_limits.jsonl
+/tmp/gh-aw/usage/agent/token_usage.jsonl
+/tmp/gh-aw/usage/agent/model-routing.jsonl
+/tmp/gh-aw/usage/agent/execution.json
+/tmp/gh-aw/usage/agent/harness_retry.json
+/tmp/gh-aw/usage/agent/durable-session.jsonl
+/tmp/gh-aw/usage/detection/token_usage.jsonl
+/tmp/gh-aw/usage/detection/execution.json
+/tmp/gh-aw/usage/detection/harness_retry.json
+/tmp/gh-aw/usage/detection/detection_result.json
+/tmp/gh-aw/usage/evals/token_usage.jsonl
+/tmp/gh-aw/usage/evals/execution.json
+/tmp/gh-aw/usage/evals/evals_status.json
+/tmp/gh-aw/usage/experiment/state.jsonl
+/tmp/gh-aw/usage/experiment/state.json
+/tmp/gh-aw/usage/experiment/assignments.json
+/tmp/gh-aw/usage/activity/summary.json
+
+2026-12-16T08:41:34.6231444Z   if-no-files-found: ignore
+2026-12-16T08:41:34.6233114Z   retention-days: 0
+2026-12-16T08:41:34.6234116Z   compression-level: 6
+2026-12-16T08:41:34.6240839Z   overwrite: false
+2026-12-16T08:41:34.6242137Z   include-hidden-files: false
+2026-12-16T08:41:34.6244789Z   archive: true
+2026-12-16T08:41:34.6246310Z env:
+2026-12-16T08:41:34.6247271Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T08:41:34.6248414Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T08:41:34.6249887Z   GH_AW_OTEL_METRICS: true
+2026-12-16T08:41:34.6251392Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T08:41:34.6255026Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49755352040,github.run_id=49755352040,gh-aw.engine.id=agy
+2026-12-16T08:41:34.6259161Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T08:41:34.6260279Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T08:41:34.6262856Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T08:41:34.6264069Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T08:41:34.6265363Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T08:41:34.6270614Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-16T08:41:34.6274241Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"safe_outputs":{"result":"success"}}
+2026-12-16T08:41:34.6286194Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"pre_activation":true,"safe_outputs":true}
+2026-12-16T08:41:34.6289062Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T08:41:34.6290570Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T08:41:34.6293865Z   GITHUB_AW_OTEL_TRACE_ID: 874f5f22723d33ac20e651bc6ccfcbdc
+2026-12-16T08:41:34.6298277Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 61e00e8edf4fccce
+2026-12-16T08:41:34.6299626Z   GITHUB_AW_OTEL_JOB_START_MS: 1797410484227
+2026-12-16T08:41:34.6300796Z ##[endgroup]
+2026-12-16T08:41:34.8446303Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-16T08:41:34.8485901Z The least common ancestor is /tmp/gh-aw/usage. This will be the root directory of the artifact
+2026-12-16T08:41:34.8487824Z With the provided path, there will be 10 files uploaded
+2026-12-16T08:41:34.8505228Z Artifact name is valid!
+2026-12-16T08:41:34.8506329Z Root directory input is valid!
+2026-12-16T08:41:35.1258994Z Uploading artifact: usage.zip
+2026-12-16T08:41:35.1308148Z Beginning upload of artifact content to blob storage
+2026-12-16T08:41:35.3703975Z Uploaded bytes 20591
+2026-12-16T08:41:35.4138419Z Finished uploading artifact content to blob storage!
+2026-12-16T08:41:35.4156897Z SHA256 digest of uploaded artifact is 8a32a5c67d1f6587851c0aebdc623afb162da297f3211034686bcf628e930300
+2026-12-16T08:41:35.4176924Z Finalizing artifact upload
+2026-12-16T08:41:35.8395880Z Artifact usage successfully finalized. Artifact ID 16979156071
+2026-12-16T08:41:35.8397067Z Artifact usage has been successfully uploaded! Final size is 20591 bytes. Artifact ID is 16979156071
+2026-12-16T08:41:35.8398506Z Artifact download URL: https://github.com/PawarisMopha/agentics/actions/runs/49755352040/artifacts/16979156071

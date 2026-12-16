@@ -1,0 +1,9 @@
+[2026-12-16T06:04:07.088Z] [INFO] [difc] Guard policy: {"write-sink":{"accept":["*"],"sink-visibility":"public"}}
+[2026-12-16T06:04:07.088Z] [INFO] [difc] Sink visibility runtime verification passed: repo=PawarisMopha/agentics, configured="public", actual="public"
+[2026-12-16T06:04:07.089Z] [INFO] [difc] Created write-sink guard with 1 accept patterns, sink-visibility="public"
+[2026-12-16T06:04:07.089Z] [INFO] [difc] Registered guard 'write-sink'
+[2026-12-16T06:04:07.090Z] [DEBUG] [backend] GetOrLaunch called for server: tavily
+[2026-12-16T06:04:07.091Z] [INFO] [backend] Configuring HTTP MCP backend: tavily, url=https://mcp.tavily.com/mcp/
+[2026-12-16T06:04:07.355Z] [INFO] [backend] Successfully configured HTTP MCP backend: tavily
+[2026-12-16T06:04:07.356Z] [INFO] [backend] Backend server info: name=tavily-mcp, version=4.2.4
+[2026-12-16T06:04:09.316Z] [INFO] [backend] Successfully registered tools from tavily (took 432.310798ms)

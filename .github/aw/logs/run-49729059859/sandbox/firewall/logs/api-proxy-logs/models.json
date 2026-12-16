@@ -1,0 +1,656 @@
+{
+  "timestamp": "2026-12-16T05:47:07.621Z",
+  "providers": {
+    "openai": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "anthropic": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "copilot": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "gemini": {
+      "configured": true,
+      "models": [
+        "antigravity-preview-05-2026",
+        "antigravity-preview-09-2026",
+        "antigravity-preview-latest",
+        "aqa",
+        "deep-research-max-preview-04-2026",
+        "deep-research-preview-04-2026",
+        "gemini-2.5-computer-use-preview-10-2025",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-image",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash-native-audio-latest",
+        "gemini-2.5-flash-native-audio-preview-09-2025",
+        "gemini-2.5-flash-native-audio-preview-12-2025",
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro",
+        "gemini-2.5-pro-preview-tts",
+        "gemini-3-flash-preview",
+        "gemini-3-pro-image",
+        "gemini-3-pro-image-preview",
+        "gemini-3.1-flash-image",
+        "gemini-3.1-flash-image-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-flash-lite-image",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-3.1-flash-live-preview",
+        "gemini-3.1-flash-tts-preview",
+        "gemini-3.1-pro-preview",
+        "gemini-3.1-pro-preview-customtools",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-live-translate-preview",
+        "gemini-3.5-transcribe",
+        "gemini-3.5-transcribe-live",
+        "gemini-3.6-flash",
+        "gemini-3.7-flash",
+        "gemini-3.8-flash",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-live",
+        "gemini-3.8-live-extended-thinking",
+        "gemini-4-argon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-live",
+        "gemini-4-live-translate",
+        "gemini-4-neon",
+        "gemini-decision-1",
+        "gemini-decision-2",
+        "gemini-embedding-001",
+        "gemini-embedding-2",
+        "gemini-embedding-2-preview",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-nano-banana-2.1",
+        "gemini-nano-banana-3",
+        "gemini-omni-1.1-flash",
+        "gemini-omni-1.2-flash",
+        "gemini-omni-flash-preview",
+        "gemini-pro-latest",
+        "gemini-robotics-er-2-preview",
+        "gemini-robotics-er-2-streaming-preview",
+        "gemini-transcribe-1",
+        "gemini-transcribe-live-1",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+        "genie-4",
+        "lyria-3-clip-preview",
+        "lyria-3-pro-preview",
+        "lyria-3.5",
+        "lyria-4",
+        "nano-banana-pro-preview"
+      ],
+      "model_metadata": [
+        {
+          "id": "antigravity-preview-05-2026",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "antigravity-preview-09-2026",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "antigravity-preview-latest",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "aqa",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "deep-research-max-preview-04-2026",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "deep-research-preview-04-2026",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-computer-use-preview-10-2025",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-image",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-lite",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-native-audio-latest",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-native-audio-preview-09-2025",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-native-audio-preview-12-2025",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-flash-preview-tts",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-pro",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-2.5-pro-preview-tts",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3-flash-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3-pro-image",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3-pro-image-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-image",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-image-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-lite",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-lite-image",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-lite-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-live-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-flash-tts-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-pro-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.1-pro-preview-customtools",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.5-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.5-flash-lite",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.5-live-translate-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.5-transcribe",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.5-transcribe-live",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.6-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.7-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.8-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.8-flash-lite-tts",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.8-flash-tts",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.8-live",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-3.8-live-extended-thinking",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-argon",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-carbon",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-live",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-live-translate",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-4-neon",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-decision-1",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-decision-2",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-embedding-001",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-embedding-2",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-embedding-2-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-flash-latest",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-flash-lite-latest",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-nano-banana-2.1",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-nano-banana-3",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-omni-1.1-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-omni-1.2-flash",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-omni-flash-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-pro-latest",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-robotics-er-2-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-robotics-er-2-streaming-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-transcribe-1",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemini-transcribe-live-1",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemma-4-26b-a4b-it",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "gemma-4-31b-it",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "genie-4",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "lyria-3-clip-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "lyria-3-pro-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "lyria-3.5",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "lyria-4",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        },
+        {
+          "id": "nano-banana-pro-preview",
+          "source": "provider",
+          "observed_at": "2026-12-16T05:47:07.590Z"
+        }
+      ],
+      "target": "generativelanguage.googleapis.com"
+    },
+    "vertex": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "foundry": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    }
+  },
+  "model_aliases": {
+    "agent": [
+      "sonnet-6x",
+      "gpt-6",
+      "gpt-5.4",
+      "gpt-5.5",
+      "gpt-5.6",
+      "gpt-5.3",
+      "gemini-pro",
+      "any"
+    ],
+    "antigravity": [
+      "copilot/antigravity*",
+      "google/antigravity*",
+      "gemini/antigravity*"
+    ],
+    "any": [
+      "copilot/*",
+      "anthropic/*",
+      "openai/*",
+      "google/*",
+      "gemini/*"
+    ],
+    "auto": [
+      "copilot/auto",
+      "large"
+    ],
+    "claude": [
+      "agent"
+    ],
+    "codex": [
+      "agent"
+    ],
+    "computer-use": [
+      "copilot/*computer-use*",
+      "google/*computer-use*",
+      "gemini/*computer-use*",
+      "openai/*computer-use*"
+    ],
+    "copilot": [
+      "agent"
+    ],
+    "deep-research": [
+      "copilot/deep-research*",
+      "copilot/o3-deep-research*",
+      "copilot/o4-mini-deep-research*",
+      "google/deep-research*",
+      "gemini/deep-research*",
+      "openai/o3-deep-research*",
+      "openai/o4-mini-deep-research*"
+    ],
+    "detection": [
+      "small",
+      "copilot/gpt-*-luna",
+      "openai/gpt-*-luna",
+      "small-agent",
+      "agent"
+    ],
+    "gemini": [
+      "agent"
+    ],
+    "gemini-3-flash": [
+      "copilot/gemini-3*flash*",
+      "google/gemini-3*flash*",
+      "gemini/gemini-3*flash*"
+    ],
+    "gemini-3-pro": [
+      "copilot/gemini-3*pro*",
+      "google/gemini-3*pro*",
+      "google/nano-banana*",
+      "gemini/gemini-3*pro*"
+    ],
+    "gemini-3.1-flash": [
+      "copilot/gemini-3.1*flash*",
+      "google/gemini-3.1*flash*",
+      "gemini/gemini-3.1*flash*"
+    ],
+    "gemini-3.1-pro": [
+      "copilot/gemini-3.1*pro*",
+      "google/gemini-3.1*pro*",
+      "gemini/gemini-3.1*pro*"
+    ],
+    "gemini-3.5-flash": [
+      "copilot/gemini-3.5*flash*",
+      "google/gemini-3.5*flash*",
+      "gemini/gemini-3.5*flash*"
+    ],
+    "gemini-3.6-flash": [
+      "copilot/gemini-3.6*flash*",
+      "google/gemini-3.6*flash*",
+      "gemini/gemini-3.6*flash*"
+    ],
+    "gemini-3.7-flash": [
+      "copilot/gemini-3.7*flash*",
+      "google/gemini-3.7*flash*",
+      "gemini/gemini-3.7*flash*"
+    ],
+    "gemini-3.8-flash": [
+      "copilot/gemini-3.8*flash*",
+      "google/gemini-3.8*flash*",
+      "gemini/gemini-3.8*flash*"
+    ],
+    "gemini-flash": [
+      "copilot/gemini-*flash*",
+      "google/gemini-*flash*",
+      "gemini/gemini-*flash*"
+    ],
+    "gemini-flash-lite": [
+      "copilot/gemini-*flash*lite*",
+      "google/gemini-*flash*lite*",
+      "gemini/gemini-*flash*lite*"
+    ],
+    "gemini-omni": [
+      "copilot/gemini-omni*",
+      "google/gemini-omni*",
+      "gemini/gemini-omni*"
+    ],
+    "gemini-pro": [
+      "copilot/gemini-*pro*",
+      "google/gemini-*pro*",
+      "gemini/gemini-*pro*"
+    ],
+    "gemma": [
+      "copilot/gemma*",
+      "google/gemma*",
+      "gemini/gemma*"
+    ],
+    "image-generation": [
+      "copilot/gpt-image*",
+      "openai/gpt-image*",
+      "openai/chatgpt-image*",
+      "copilot/gemini-*image*",
+      "google/gemini-*image*",
+      "gemini/gemini-*image*",
+      "google/imagen*"
+    ],
+    "large": [
+      "sonnet",
+      "gpt-6",
+      "gpt-5-pro",
+      "gpt-5",
+      "gemini-pro"
+    ],
+    "lyria": [
+      "google/lyria*",
+      "gemini/lyria*",
+      "copilot/lyria*"
+    ],
+    "mini": [
+      "haiku",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "gemini-flash-lite"
+    ],
+    "nano-banana": [
+      "copilot/nano-banana*",
+      "google/nano-banana*",
+      "gemini/nano-banana*"
+    ],
+    "robotics": [
+      "copilot/*robotics*",
+      "google/*robotics*",
+      "gemini/*robotics*"
+    ],
+    "small": [
+      "mini"
+    ],
+    "small-agent": [
+      "haiku",
+      "gpt-5-mini",
+      "gemini-flash"
+    ],
+    "summarization": [
+      "haiku",
+      "gpt-5-mini",
+      "gemini-flash-lite",
+      "mini"
+    ],
+    "vision": [
+      "copilot/gemini-*image*",
+      "google/gemini-*image*",
+      "gemini/gemini-*image*",
+      "copilot/gemini-*flash*",
+      "google/gemini-*flash*",
+      "gemini/gemini-*flash*"
+    ]
+  }
+}

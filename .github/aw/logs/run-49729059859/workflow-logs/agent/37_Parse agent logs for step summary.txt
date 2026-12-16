@@ -1,0 +1,167 @@
+﻿2026-12-16T05:48:16.1790010Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-16T05:48:16.1790425Z with:
+2026-12-16T05:48:16.1791592Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_agy_log.cjs'));
+await main();
+
+2026-12-16T05:48:16.1815040Z   github-token: ***
+2026-12-16T05:48:16.1815290Z   debug: false
+2026-12-16T05:48:16.1815428Z   user-agent: actions/github-script
+2026-12-16T05:48:16.1815598Z   result-encoding: json
+2026-12-16T05:48:16.1815730Z   retries: 0
+2026-12-16T05:48:16.1815878Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-16T05:48:16.1816059Z env:
+2026-12-16T05:48:16.1816233Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T05:48:16.1816513Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T05:48:16.1816843Z   GH_AW_OTEL_METRICS: true
+2026-12-16T05:48:16.1817125Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T05:48:16.1817794Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49729059859,github.run_id=49729059859,gh-aw.engine.id=agy
+2026-12-16T05:48:16.1818200Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T05:48:16.1818350Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T05:48:16.1818493Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T05:48:16.1818662Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T05:48:16.1818840Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T05:48:16.1818984Z   DEFAULT_BRANCH: main
+2026-12-16T05:48:16.1819121Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-16T05:48:16.1819263Z   GH_AW_ASSETS_BRANCH: 
+2026-12-16T05:48:16.1819395Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-16T05:48:16.1819533Z   GH_AW_ENGINE_VERSION: 1.3.6
+2026-12-16T05:48:16.1819704Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-16T05:48:16.1819894Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-16T05:48:16.1820052Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-16T05:48:16.1820201Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-16T05:48:16.1820355Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-16T05:48:16.1820509Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-16T05:48:16.1820655Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-16T05:48:16.1820876Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-16T05:48:16.1821227Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-16T05:48:16.1821459Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-16T05:48:16.1821690Z   GH_AW_PR_HEAD_REPO: 
+2026-12-16T05:48:16.1821902Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T05:48:16.1822131Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-16T05:48:16.1822375Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-16T05:48:16.1822703Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-16T05:48:16.1823047Z   GITHUB_AW_OTEL_TRACE_ID: d72521485e333a885442c4f15eebdf16
+2026-12-16T05:48:16.1823379Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7743b1aa56930657
+2026-12-16T05:48:16.1823683Z   GITHUB_AW_OTEL_JOB_START_MS: 1797399984599
+2026-12-16T05:48:16.1823992Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-Fa1cVP
+2026-12-16T05:48:16.1824298Z   GH_AW_RUNTIME_TMP_ID: 66305:8533418:1001
+2026-12-16T05:48:16.1824562Z   TMPDIR: /tmp/gh-aw-runtime-Fa1cVP
+2026-12-16T05:48:16.1824953Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-16T05:48:16.1825384Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent-stdio.log
+2026-12-16T05:48:16.1825773Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-16T05:48:16.1826147Z ##[endgroup]
+2026-12-16T05:48:16.3071639Z [log-parser] Wrote Agy result entry to agent-stdio.log: num_turns=1
+2026-12-16T05:48:16.3196494Z [log-parser] Persisted 31 canonical session events
+2026-12-16T05:48:16.3422414Z === Unified session ===
+2026-12-16T05:48:16.3422791Z Records: 30 (agent=30)
+2026-12-16T05:48:16.3422933Z 
+2026-12-16T05:48:16.3423092Z Agent source: agent/agent-stdio.log
+2026-12-16T05:48:16.3423341Z Model: gemini-3.8-flash
+2026-12-16T05:48:16.3424025Z Initialization:
+2026-12-16T05:48:16.3424170Z   Engine: agy
+2026-12-16T05:48:16.3424349Z   Session ID: 1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3424613Z   Working Directory: /home/runner/work/agentics/agentics
+2026-12-16T05:48:16.3427119Z   Available Tools (60): ask_custom_permission, ask_permission, ask_question, browser_click_element, browser_drag_pixel_to_pixel, browser_get_dom, browser_get_network_request, browser_input, browser_list_network_requests, browser_mouse_down, browser_mouse_up, browser_move_mouse, browser_press_key, browser_refresh_page, browser_resize_window, browser_scroll, browser_scroll_dom, browser_select_option, browser_subagent, call_mcp_tool, capture_browser_console_logs, capture_browser_screenshot, click_browser_pixel, command_status, define_subagent, delete_knowledge, execute_browser_javascript, find_by_name, finish, generate_image, grep_search, invoke_subagent, list_browser_pages, list_dir, list_permissions, list_plugin_accounts, list_resources, manage_inbox, manage_subagents, manage_task, multi_replace_file_content, notebook_edit, notebook_execution, open_browser_url, read_browser_page, read_resource, read_url_content, replace_file_content, run_command, run_workflow, schedule, search_marketplace, search_web, sed_file, send_command_input, send_message, view_file, wait, wait_5_seconds, write_to_file
+2026-12-16T05:48:16.3429453Z 
+2026-12-16T05:48:16.3429514Z Statistics:
+2026-12-16T05:48:16.3429653Z   Turns: 1
+2026-12-16T05:48:16.3429776Z   Duration: 0s
+2026-12-16T05:48:16.3429928Z   Tokens: 0 total (0 in / 0 out)
+2026-12-16T05:48:16.3430092Z   Cache Read Tokens: 0
+2026-12-16T05:48:16.3430240Z   Errors:
+2026-12-16T05:48:16.3431008Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T05:48:16.3432568Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T05:48:16.3434828Z Please retry in 2h12m38.836425506s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7958s]]
+2026-12-16T05:48:16.3436859Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T05:48:16.3438080Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T05:48:16.3440275Z Please retry in 2h12m33.288876665s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7953s]]
+2026-12-16T05:48:16.3442606Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T05:48:16.3444024Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T05:48:16.3446164Z Please retry in 2h12m8.853157485s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7928s]]
+2026-12-16T05:48:16.3448125Z     agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+2026-12-16T05:48:16.3449285Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+2026-12-16T05:48:16.3452463Z Please retry in 2h11m48.220378453s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7908s]]
+2026-12-16T05:48:16.3454852Z 
+2026-12-16T05:48:16.3455148Z Chronological trace (user prompts omitted; untimed observations follow):
+2026-12-16T05:48:16.3455420Z 
+2026-12-16T05:48:16.3456046Z [1] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=36999107-1c9b-438f-93ef-601d1a26fb67 cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T05:48:16.3456790Z   path=agent-stdio.log sessionId=36999107-1c9b-438f-93ef-601d1a26fb67
+2026-12-16T05:48:16.3457059Z 
+2026-12-16T05:48:16.3457301Z [3] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3457761Z   path=agent-stdio.log sessionId=36999107-1c9b-438f-93ef-601d1a26fb67
+2026-12-16T05:48:16.3458048Z 
+2026-12-16T05:48:16.3461836Z [4] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 2h12m38.836425506s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7958s]] [untimed]
+2026-12-16T05:48:16.3464858Z   path=agent-stdio.log sessionId=36999107-1c9b-438f-93ef-601d1a26fb67
+2026-12-16T05:48:16.3465020Z 
+2026-12-16T05:48:16.3465117Z [5] agent/agent assistant.message [untimed]
+2026-12-16T05:48:16.3465350Z   path=agent-stdio.log sessionId=36999107-1c9b-438f-93ef-601d1a26fb67
+2026-12-16T05:48:16.3465507Z 
+2026-12-16T05:48:16.3465715Z [6] agent/agent session.result numTurns=1 durationMs=0 status=error sourceType=ERROR [untimed]
+2026-12-16T05:48:16.3466038Z   path=agent-stdio.log sessionId=36999107-1c9b-438f-93ef-601d1a26fb67
+2026-12-16T05:48:16.3466190Z 
+2026-12-16T05:48:16.3466433Z [7] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T05:48:16.3466752Z   path=agent-stdio.log
+2026-12-16T05:48:16.3466841Z 
+2026-12-16T05:48:16.3467204Z [8] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97 cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T05:48:16.3467664Z   path=agent-stdio.log sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97
+2026-12-16T05:48:16.3467818Z 
+2026-12-16T05:48:16.3467965Z [10] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3468253Z   path=agent-stdio.log sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97
+2026-12-16T05:48:16.3468405Z 
+2026-12-16T05:48:16.3471602Z [11] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 2h12m33.288876665s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7953s]] [untimed]
+2026-12-16T05:48:16.3474647Z   path=agent-stdio.log sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97
+2026-12-16T05:48:16.3474815Z 
+2026-12-16T05:48:16.3474914Z [12] agent/agent assistant.message [untimed]
+2026-12-16T05:48:16.3475162Z   path=agent-stdio.log sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97
+2026-12-16T05:48:16.3475440Z 
+2026-12-16T05:48:16.3475646Z [13] agent/agent session.result numTurns=1 durationMs=0 status=error sourceType=ERROR [untimed]
+2026-12-16T05:48:16.3475981Z   path=agent-stdio.log sessionId=c4519e61-0434-4eea-aca4-a8994c2ade97
+2026-12-16T05:48:16.3476141Z 
+2026-12-16T05:48:16.3476385Z [14] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T05:48:16.3476776Z   path=agent-stdio.log
+2026-12-16T05:48:16.3476868Z 
+2026-12-16T05:48:16.3477234Z [15] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3 cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T05:48:16.3477691Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3477850Z 
+2026-12-16T05:48:16.3477990Z [17] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3478283Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3478446Z 
+2026-12-16T05:48:16.3478593Z [18] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3478885Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3479048Z 
+2026-12-16T05:48:16.3479196Z [19] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3479492Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3479650Z 
+2026-12-16T05:48:16.3483018Z [20] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 2h12m8.853157485s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7928s]] [untimed]
+2026-12-16T05:48:16.3486057Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3486219Z 
+2026-12-16T05:48:16.3486313Z [21] agent/agent assistant.message [untimed]
+2026-12-16T05:48:16.3486565Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3486723Z 
+2026-12-16T05:48:16.3486947Z [22] agent/agent session.result numTurns=1 durationMs=6290.858257 status=error sourceType=ERROR [untimed]
+2026-12-16T05:48:16.3487287Z   path=agent-stdio.log sessionId=426dc03c-6ee3-4d4f-98be-c9e9563f3bb3
+2026-12-16T05:48:16.3487459Z 
+2026-12-16T05:48:16.3487707Z [23] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T05:48:16.3487998Z   path=agent-stdio.log
+2026-12-16T05:48:16.3488095Z 
+2026-12-16T05:48:16.3488459Z [24] agent/agent session.init sourceEngine=agy model=gemini-3.8-flash sessionId=1320eb28-7d02-47c7-b07e-0475950e45de cwd=/home/runner/work/agentics/agentics [untimed]
+2026-12-16T05:48:16.3488902Z   path=agent-stdio.log sessionId=1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3489170Z 
+2026-12-16T05:48:16.3489310Z [26] agent/agent agy.step_update [extension payload omitted] [untimed]
+2026-12-16T05:48:16.3489580Z   path=agent-stdio.log sessionId=1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3489732Z 
+2026-12-16T05:48:16.3492942Z [27] agent/agent session.error status=ERROR error=agent executor error: generating and executing: Error 429, Message: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 2h11m48.220378453s., Status: RESOURCE_EXHAUSTED, Details: [map[@type:type.googleapis.com/google.rpc.Help links:[map[description:Learn more about Gemini API quotas url:https://aistudio.google.com/docs/rate-limits]]] map[@type:type.googleapis.com/google.rpc.QuotaFailure violations:[map[description:Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. quotaDimensions:map[location:global model:gemini-3.8-flash] quotaId:GenerateRequestsPerDayPerProjectPerModel-FreeTier quotaMetric:generativelanguage.googleapis.com/generate_content_free_tier_requests quotaValue:20]]] map[@type:type.googleapis.com/google.rpc.RetryInfo retryDelay:7908s]] [untimed]
+2026-12-16T05:48:16.3495859Z   path=agent-stdio.log sessionId=1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3496010Z 
+2026-12-16T05:48:16.3496104Z [28] agent/agent assistant.message [untimed]
+2026-12-16T05:48:16.3496346Z   path=agent-stdio.log sessionId=1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3496496Z 
+2026-12-16T05:48:16.3496690Z [29] agent/agent session.result numTurns=1 durationMs=0 status=error sourceType=ERROR [untimed]
+2026-12-16T05:48:16.3497012Z   path=agent-stdio.log sessionId=1320eb28-7d02-47c7-b07e-0475950e45de
+2026-12-16T05:48:16.3497166Z 
+2026-12-16T05:48:16.3497401Z [30] agent/agent session.error error=Agy run failed, was denied, interrupted, or lacked completed inference [untimed]
+2026-12-16T05:48:16.3497694Z   path=agent-stdio.log

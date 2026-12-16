@@ -1,0 +1,192 @@
+2026/12/16 05:46:58| Processing Configuration File: /etc/squid/squid.conf (depth 0)
+2026/12/16 05:46:58| ERROR: 'pinger_enable' requires --enable-icmp
+2026/12/16 05:46:58| WARNING: HTTP requires the use of Via
+2026/12/16 05:46:58| Created PID file (/var/run/squid/squid.pid)
+2026/12/16 05:46:58| Current Directory is /
+2026/12/16 05:46:58| Starting Squid Cache version 7.6-VCS for x86_64-pc-linux-musl...
+2026/12/16 05:46:58| Service Name: squid
+2026/12/16 05:46:58| Process ID 1
+2026/12/16 05:46:58| Process Roles: master worker
+2026/12/16 05:46:58| With 65536 file descriptors available
+2026/12/16 05:46:58| Initializing IP Cache...
+2026/12/16 05:46:58| DNS IPv6 socket created at [::], FD 10
+2026/12/16 05:46:58| DNS IPv4 socket created at 0.0.0.0, FD 11
+2026/12/16 05:46:58| Adding nameserver 168.63.129.16 from squid.conf
+2026/12/16 05:46:58| Logfile: opening log /var/log/squid/access.log
+2026/12/16 05:46:58| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/access.log'
+2026/12/16 05:46:58| Logfile: opening log /var/log/squid/audit.jsonl
+2026/12/16 05:46:58| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/audit.jsonl'
+2026/12/16 05:46:58| Local cache digest enabled; rebuild/rewrite every 3600/3600 sec
+2026/12/16 05:46:58| Store logging disabled
+2026/12/16 05:46:58| Swap maxSize 0 + 65536 KB, estimated 5041 objects
+2026/12/16 05:46:58| Target number of buckets: 252
+2026/12/16 05:46:58| Using 8192 Store buckets
+2026/12/16 05:46:58| Max Mem  size: 65536 KB
+2026/12/16 05:46:58| Max Swap size: 0 KB
+2026/12/16 05:46:58| Using Least Load store dir selection
+2026/12/16 05:46:58| Current Directory is /
+2026/12/16 05:46:58| Finished loading MIME types and icons.
+2026/12/16 05:46:58| HTCP Disabled.
+2026/12/16 05:46:58| Squid plugin modules loaded: 0
+2026/12/16 05:46:58| Adaptation support is off.
+2026/12/16 05:46:58| Accepting SSL bumped HTTP Socket connections at conn3 local=[::]:3128 remote=[::] FD 14 flags=9
+    listening port: 3128
+2026/12/16 05:46:58| Accepting SSL bumped HTTP Socket connections at conn5 local=[::]:3128 remote=[::] FD 15 flags=9
+    listening port: [::]:3128
+2026/12/16 05:46:58| ERROR: listen(..., 16384) system call failed: (98) Address in use
+    listening port: [::]:3128
+2026/12/16 05:46:58| Preparing for shutdown after 0 requests
+2026/12/16 05:46:58| Waiting 0 seconds for active connections to finish
+2026/12/16 05:46:58| Closing HTTP(S) port [::]:3128
+    listening port: 3128
+2026/12/16 05:46:58| Closing HTTP(S) port [::]:3128
+    listening port: [::]:3128
+2026/12/16 05:46:59| storeLateRelease: released 0 objects
+2026/12/16 05:46:59| Shutdown: Negotiate authentication.
+2026/12/16 05:46:59| Shutdown: Digest authentication.
+2026/12/16 05:46:59| Shutdown: Basic authentication.
+2026/12/16 05:47:00| Shutting down...
+2026/12/16 05:47:00| storeDirWriteCleanLogs: Starting...
+2026/12/16 05:47:00|   Finished.  Wrote 0 entries.
+2026/12/16 05:47:00|   Took 0.00 seconds (  0.00 entries/sec).
+CPU Usage: 0.059 seconds = 0.037 user + 0.022 sys
+Maximum Resident Size: 136528 KB
+Page faults with physical i/o: 0
+2026/12/16 05:47:00| Logfile: closing log stdio:/var/log/squid/access.log
+2026/12/16 05:47:00| Logfile: closing log stdio:/var/log/squid/audit.jsonl
+2026/12/16 05:47:00| Open FD UNSTARTED     0 stdin
+2026/12/16 05:47:00| Open FD UNSTARTED     1 stdout
+2026/12/16 05:47:00| Open FD UNSTARTED     2 stderr
+2026/12/16 05:47:00| Squid Cache (Version 7.6-VCS): Exiting normally.
+2026/12/16 05:47:00| Removing PID file (/var/run/squid/squid.pid)
+2026/12/16 05:47:01| Processing Configuration File: /etc/squid/squid.conf (depth 0)
+2026/12/16 05:47:01| ERROR: 'pinger_enable' requires --enable-icmp
+2026/12/16 05:47:01| WARNING: HTTP requires the use of Via
+2026/12/16 05:47:01| Created PID file (/var/run/squid/squid.pid)
+2026/12/16 05:47:01| Current Directory is /
+2026/12/16 05:47:01| Starting Squid Cache version 7.6-VCS for x86_64-pc-linux-musl...
+2026/12/16 05:47:01| Service Name: squid
+2026/12/16 05:47:01| Process ID 1
+2026/12/16 05:47:01| Process Roles: master worker
+2026/12/16 05:47:01| With 65536 file descriptors available
+2026/12/16 05:47:01| Initializing IP Cache...
+2026/12/16 05:47:01| DNS IPv6 socket created at [::], FD 10
+2026/12/16 05:47:01| DNS IPv4 socket created at 0.0.0.0, FD 11
+2026/12/16 05:47:01| Adding nameserver 168.63.129.16 from squid.conf
+2026/12/16 05:47:01| Logfile: opening log /var/log/squid/access.log
+2026/12/16 05:47:01| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/access.log'
+2026/12/16 05:47:01| Logfile: opening log /var/log/squid/audit.jsonl
+2026/12/16 05:47:01| WARNING: log name now starts with a module name. Use 'stdio:/var/log/squid/audit.jsonl'
+2026/12/16 05:47:01| Local cache digest enabled; rebuild/rewrite every 3600/3600 sec
+2026/12/16 05:47:01| Store logging disabled
+2026/12/16 05:47:01| Swap maxSize 0 + 65536 KB, estimated 5041 objects
+2026/12/16 05:47:01| Target number of buckets: 252
+2026/12/16 05:47:01| Using 8192 Store buckets
+2026/12/16 05:47:01| Max Mem  size: 65536 KB
+2026/12/16 05:47:01| Max Swap size: 0 KB
+2026/12/16 05:47:01| Using Least Load store dir selection
+2026/12/16 05:47:01| Current Directory is /
+2026/12/16 05:47:01| Finished loading MIME types and icons.
+2026/12/16 05:47:01| HTCP Disabled.
+2026/12/16 05:47:01| Squid plugin modules loaded: 0
+2026/12/16 05:47:01| Adaptation support is off.
+2026/12/16 05:47:01| Accepting SSL bumped HTTP Socket connections at conn3 local=[::]:3128 remote=[::] FD 14 flags=9
+    listening port: 3128
+2026/12/16 05:47:01| Accepting SSL bumped HTTP Socket connections at conn5 local=[::]:3128 remote=[::] FD 15 flags=9
+    listening port: [::]:3128
+2026/12/16 05:47:01| ERROR: listen(..., 16384) system call failed: (98) Address in use
+    listening port: [::]:3128
+2026/12/16 05:47:02| storeLateRelease: released 0 objects
+2026/12/16 05:47:20| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master88
+2026/12/16 05:47:20| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master89
+2026/12/16 05:47:20| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master96
+2026/12/16 05:47:21| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master104
+2026/12/16 05:47:21| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master106
+2026/12/16 05:47:26| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master112
+2026/12/16 05:47:26| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master113
+2026/12/16 05:47:26| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master122
+2026/12/16 05:47:26| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master124
+2026/12/16 05:47:36| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master133
+2026/12/16 05:47:36| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master132
+2026/12/16 05:47:41| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master147
+2026/12/16 05:47:41| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master148
+2026/12/16 05:47:46| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master154
+2026/12/16 05:47:46| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master155
+2026/12/16 05:47:51| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master161
+2026/12/16 05:47:51| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master163
+2026/12/16 05:48:11| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master177
+2026/12/16 05:48:11| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master176
+2026/12/16 05:48:11| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master190
+2026/12/16 05:48:11| ERROR: Cannot accept a TLS connection
+    problem: failure
+    error detail: SQUID_TLS_ERR_ACCEPT+TLS_LIB_ERR=A000412+TLS_IO_ERR=1
+    current master transaction: master192
+2026/12/16 05:48:12| Preparing for shutdown after 57 requests
+2026/12/16 05:48:12| Waiting 0 seconds for active connections to finish
+2026/12/16 05:48:12| Closing HTTP(S) port [::]:3128
+    listening port: 3128
+2026/12/16 05:48:12| Closing HTTP(S) port [::]:3128
+    listening port: [::]:3128
+2026/12/16 05:48:13| Shutdown: Negotiate authentication.
+2026/12/16 05:48:13| Shutdown: Digest authentication.
+2026/12/16 05:48:13| Shutdown: Basic authentication.

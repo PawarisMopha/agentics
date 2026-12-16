@@ -1,0 +1,2365 @@
+{
+  "schema_version": 17,
+  "cache_source": "full",
+  "overview": {
+    "run_id": 49755352040,
+    "workflow_name": "Workflow Engineer",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-16T08:38:43Z",
+    "started_at": "2026-12-16T08:38:43Z",
+    "updated_at": "2026-12-16T08:41:39Z",
+    "duration": "2.9m",
+    "event": "workflow_dispatch",
+    "branch": "main",
+    "url": "https://github.com/PawarisMopha/agentics/actions/runs/49755352040",
+    "logs_path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040"
+  },
+  "comparison": {
+    "baseline_found": false
+  },
+  "task_domain": {
+    "name": "code_fix",
+    "label": "Code Fix",
+    "reason": "The workflow appears oriented toward code changes or pull request review."
+  },
+  "behavior_fingerprint": {
+    "execution_style": "directed",
+    "tool_breadth": "narrow",
+    "actuation_style": "read_only",
+    "resource_profile": "lean",
+    "dispatch_mode": "standalone",
+    "agentic_fraction": 0
+  },
+  "metrics": {
+    "working_set": {
+      "measurement_state": "unavailable",
+      "cumulative_input_tokens": 0,
+      "peak_input_tokens": 0,
+      "rebuild_excess_tokens": 0,
+      "invocations": 0
+    },
+    "action_minutes": 3,
+    "error_count": 3,
+    "warning_count": 0
+  },
+  "key_findings": [
+    {
+      "code": "workflow_failed",
+      "category": "error",
+      "severity": "critical",
+      "title": "Workflow Failed",
+      "description": "Workflow 'Workflow Engineer' failed with 3 error(s): ##[error]Agent execution exited with code 1\n##[error]Process completed with exit code 1.",
+      "impact": "Workflow did not complete successfully and may need intervention",
+      "playbook_url": "https://github.com/github/gh-aw/blob/main/.github/aw/debug-playbook.md#audit-findings"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "action": "Review error logs to identify root cause of failure",
+      "reason": "Understanding failure causes helps prevent recurrence",
+      "example": "Check the errors field for specific error messages, or inspect the log files in logs_path"
+    }
+  ],
+  "observability_insights": [
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Directed execution path",
+      "summary": "The run remained relatively linear with 0 turns and 0 tool types.",
+      "evidence": "turns=0 tool_types=0"
+    },
+    {
+      "category": "actuation",
+      "severity": "info",
+      "title": "Read-only posture observed",
+      "summary": "The workflow stayed in an analysis posture and did not emit any GitHub write actions.",
+      "evidence": "created_items=0 safe_items=0"
+    },
+    {
+      "category": "network",
+      "severity": "info",
+      "title": "Network policy aligned",
+      "summary": "The firewall observed 22 request(s) with 0 blocked, for a 0% block rate.",
+      "evidence": "blocked=0 total=22"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Log template patterns mined",
+      "summary": "Analysis identified 2 distinct event templates across 6 pipeline stages from 1 events.",
+      "evidence": "plan=1 finish=1"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Agent stage sequence",
+      "summary": "The observed pipeline stage sequence for this run.",
+      "evidence": "finish"
+    }
+  ],
+  "performance_metrics": {
+    "network_requests": 22
+  },
+  "engine_config": {
+    "engine_id": "agy",
+    "engine_name": "Google Antigravity CLI",
+    "model": "gemini-2.5-flash",
+    "requested_model": "gemini-2.5-flash",
+    "version": "1.3.6",
+    "cli_version": "v1.4.8",
+    "firewall_version": "v0.29.23",
+    "trigger_event": "workflow_dispatch",
+    "repository": "PawarisMopha/agentics",
+    "dry_run": false
+  },
+  "prompt_analysis": {
+    "prompt_size": 19141,
+    "prompt_file": "aw-prompts/prompt.txt"
+  },
+  "session_analysis": {
+    "wall_time": "2.9m",
+    "timeout_detected": false,
+    "continuation_request_count": 0
+  },
+  "safe_output_summary": {
+    "total_items": 0,
+    "items_by_type": {},
+    "summary": "No items",
+    "temporary_id_map_status": "loaded"
+  },
+  "jobs": [
+    {
+      "name": "pre_activation",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "12.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-16T08:38:49Z",
+          "completed_at": "2026-12-16T08:38:51Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-16T08:38:51Z",
+          "completed_at": "2026-12-16T08:38:57Z"
+        },
+        {
+          "name": "Check command position",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-16T08:38:57Z",
+          "completed_at": "2026-12-16T08:38:57Z"
+        },
+        {
+          "name": "Check team membership for command workflow",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-16T08:38:57Z",
+          "completed_at": "2026-12-16T08:38:58Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-16T08:38:58Z",
+          "completed_at": "2026-12-16T08:38:58Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-16T08:38:58Z",
+          "completed_at": "2026-12-16T08:38:58Z"
+        }
+      ]
+    },
+    {
+      "name": "activation",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "23.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-16T08:39:05Z",
+          "completed_at": "2026-12-16T08:39:08Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-16T08:39:09Z",
+          "completed_at": "2026-12-16T08:39:15Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-16T08:39:15Z",
+          "completed_at": "2026-12-16T08:39:15Z"
+        },
+        {
+          "name": "Generate agentic run info",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-16T08:39:15Z",
+          "completed_at": "2026-12-16T08:39:15Z"
+        },
+        {
+          "name": "Restore daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-16T08:39:15Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Check daily workflow token guardrail",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Publish daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Add eyes reaction for immediate feedback",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Validate GEMINI_API_KEY secret",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Check for OAuth tokens",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:16Z"
+        },
+        {
+          "name": "Checkout base repository snapshot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-16T08:39:16Z",
+          "completed_at": "2026-12-16T08:39:17Z"
+        },
+        {
+          "name": "Save agent config folders for base branch restoration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-16T08:39:17Z",
+          "completed_at": "2026-12-16T08:39:17Z"
+        },
+        {
+          "name": "Check workflow lock file",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-16T08:39:17Z",
+          "completed_at": "2026-12-16T08:39:18Z"
+        },
+        {
+          "name": "Check compile-agentic version",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-16T08:39:18Z",
+          "completed_at": "2026-12-16T08:39:19Z"
+        },
+        {
+          "name": "Compute current body text",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-16T08:39:19Z",
+          "completed_at": "2026-12-16T08:39:19Z"
+        },
+        {
+          "name": "Add comment with workflow run link",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-16T08:39:19Z",
+          "completed_at": "2026-12-16T08:39:19Z"
+        },
+        {
+          "name": "Log runtime features",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-16T08:39:19Z",
+          "completed_at": "2026-12-16T08:39:19Z"
+        },
+        {
+          "name": "Create prompt with built-in context",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-16T08:39:19Z",
+          "completed_at": "2026-12-16T08:39:20Z"
+        },
+        {
+          "name": "Interpolate variables and render templates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-16T08:39:20Z",
+          "completed_at": "2026-12-16T08:39:20Z"
+        },
+        {
+          "name": "Substitute placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-16T08:39:20Z",
+          "completed_at": "2026-12-16T08:39:21Z"
+        },
+        {
+          "name": "Validate prompt placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-16T08:39:21Z",
+          "completed_at": "2026-12-16T08:39:21Z"
+        },
+        {
+          "name": "Print prompt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-16T08:39:21Z",
+          "completed_at": "2026-12-16T08:39:21Z"
+        },
+        {
+          "name": "Inventory installed skills",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-16T08:39:21Z",
+          "completed_at": "2026-12-16T08:39:21Z"
+        },
+        {
+          "name": "Upload info artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-16T08:39:21Z",
+          "completed_at": "2026-12-16T08:39:22Z"
+        },
+        {
+          "name": "Stage prompt files for artifact upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-16T08:39:22Z",
+          "completed_at": "2026-12-16T08:39:22Z"
+        },
+        {
+          "name": "Upload activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-16T08:39:22Z",
+          "completed_at": "2026-12-16T08:39:23Z"
+        },
+        {
+          "name": "Post Checkout base repository snapshot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 51,
+          "started_at": "2026-12-16T08:39:23Z",
+          "completed_at": "2026-12-16T08:39:23Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 52,
+          "started_at": "2026-12-16T08:39:23Z",
+          "completed_at": "2026-12-16T08:39:24Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 53,
+          "started_at": "2026-12-16T08:39:24Z",
+          "completed_at": "2026-12-16T08:39:24Z"
+        }
+      ]
+    },
+    {
+      "name": "agent",
+      "status": "completed",
+      "conclusion": "failure",
+      "duration": "1.3m",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-16T08:39:29Z",
+          "completed_at": "2026-12-16T08:39:32Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-16T08:39:32Z",
+          "completed_at": "2026-12-16T08:39:38Z"
+        },
+        {
+          "name": "Set runtime paths",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-16T08:39:38Z",
+          "completed_at": "2026-12-16T08:39:38Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-16T08:39:38Z",
+          "completed_at": "2026-12-16T08:39:38Z"
+        },
+        {
+          "name": "Check OTLP telemetry configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-16T08:39:38Z",
+          "completed_at": "2026-12-16T08:39:38Z"
+        },
+        {
+          "name": "Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-16T08:39:38Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Initialize agent execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Create gh-aw temp directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Configure gh CLI for GitHub Enterprise",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Download activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Checkout PR branch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:39Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-16T08:39:39Z",
+          "completed_at": "2026-12-16T08:39:40Z"
+        },
+        {
+          "name": "Install AWF binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-16T08:39:40Z",
+          "completed_at": "2026-12-16T08:39:41Z"
+        },
+        {
+          "name": "Determine automatic lockdown mode for GitHub MCP Server",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-16T08:39:41Z",
+          "completed_at": "2026-12-16T08:39:41Z"
+        },
+        {
+          "name": "Restore agent config folders from base branch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-16T08:39:41Z",
+          "completed_at": "2026-12-16T08:39:41Z"
+        },
+        {
+          "name": "Restore inline sub-agents from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-16T08:39:41Z",
+          "completed_at": "2026-12-16T08:39:41Z"
+        },
+        {
+          "name": "Restore inline skills from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-16T08:39:41Z",
+          "completed_at": "2026-12-16T08:39:41Z"
+        },
+        {
+          "name": "Download container images",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-16T08:39:41Z",
+          "completed_at": "2026-12-16T08:39:52Z"
+        },
+        {
+          "name": "Prepare Safe Outputs Directories",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-16T08:39:52Z",
+          "completed_at": "2026-12-16T08:39:52Z"
+        },
+        {
+          "name": "Generate Safe Outputs Config",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-16T08:39:52Z",
+          "completed_at": "2026-12-16T08:39:53Z"
+        },
+        {
+          "name": "Generate Safe Outputs Tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-16T08:39:53Z",
+          "completed_at": "2026-12-16T08:39:53Z"
+        },
+        {
+          "name": "Start MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-16T08:39:53Z",
+          "completed_at": "2026-12-16T08:40:07Z"
+        },
+        {
+          "name": "Mount MCP servers as CLIs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-16T08:40:07Z",
+          "completed_at": "2026-12-16T08:40:07Z"
+        },
+        {
+          "name": "Clean credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-16T08:40:07Z",
+          "completed_at": "2026-12-16T08:40:07Z"
+        },
+        {
+          "name": "Audit pre-agent workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-16T08:40:07Z",
+          "completed_at": "2026-12-16T08:40:07Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent start",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-16T08:40:07Z",
+          "completed_at": "2026-12-16T08:40:07Z"
+        },
+        {
+          "name": "Execute experimental Agy CLI",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 28,
+          "started_at": "2026-12-16T08:40:07Z",
+          "completed_at": "2026-12-16T08:40:39Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent end",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-16T08:40:39Z",
+          "completed_at": "2026-12-16T08:40:39Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 30,
+          "started_at": "2026-12-16T08:40:39Z",
+          "completed_at": "2026-12-16T08:40:39Z"
+        },
+        {
+          "name": "Stop MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-16T08:40:39Z",
+          "completed_at": "2026-12-16T08:40:40Z"
+        },
+        {
+          "name": "Redact secrets in logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-16T08:40:40Z",
+          "completed_at": "2026-12-16T08:40:40Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-16T08:40:40Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Append agent step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Copy Safe Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Ingest agent output",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Parse agent logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Parse MCP Gateway logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:41Z"
+        },
+        {
+          "name": "Print firewall logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-16T08:40:41Z",
+          "completed_at": "2026-12-16T08:40:42Z"
+        },
+        {
+          "name": "Parse token usage for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-16T08:40:42Z",
+          "completed_at": "2026-12-16T08:40:42Z"
+        },
+        {
+          "name": "Print AWF reflect summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-16T08:40:42Z",
+          "completed_at": "2026-12-16T08:40:42Z"
+        },
+        {
+          "name": "Generate observability summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42,
+          "started_at": "2026-12-16T08:40:42Z",
+          "completed_at": "2026-12-16T08:40:42Z"
+        },
+        {
+          "name": "Write agent output placeholder if missing",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43,
+          "started_at": "2026-12-16T08:40:42Z",
+          "completed_at": "2026-12-16T08:40:42Z"
+        },
+        {
+          "name": "Emit OTLP job conclusion before artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 44,
+          "started_at": "2026-12-16T08:40:42Z",
+          "completed_at": "2026-12-16T08:40:43Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45,
+          "started_at": "2026-12-16T08:40:43Z",
+          "completed_at": "2026-12-16T08:40:43Z"
+        },
+        {
+          "name": "Upload agent output fallback artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46,
+          "started_at": "2026-12-16T08:40:43Z",
+          "completed_at": "2026-12-16T08:40:44Z"
+        },
+        {
+          "name": "Upload agent artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47,
+          "started_at": "2026-12-16T08:40:44Z",
+          "completed_at": "2026-12-16T08:40:45Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 92,
+          "started_at": "2026-12-16T08:40:45Z",
+          "completed_at": "2026-12-16T08:40:45Z"
+        },
+        {
+          "name": "Post Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 93,
+          "started_at": "2026-12-16T08:40:45Z",
+          "completed_at": "2026-12-16T08:40:45Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 94,
+          "started_at": "2026-12-16T08:40:45Z",
+          "completed_at": "2026-12-16T08:40:45Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 95,
+          "started_at": "2026-12-16T08:40:45Z",
+          "completed_at": "2026-12-16T08:40:45Z"
+        }
+      ]
+    },
+    {
+      "name": "safe_outputs",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "22.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-16T08:40:51Z",
+          "completed_at": "2026-12-16T08:40:55Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-16T08:40:55Z",
+          "completed_at": "2026-12-16T08:41:04Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-16T08:41:04Z",
+          "completed_at": "2026-12-16T08:41:04Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-16T08:41:04Z",
+          "completed_at": "2026-12-16T08:41:05Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-16T08:41:05Z",
+          "completed_at": "2026-12-16T08:41:05Z"
+        },
+        {
+          "name": "Download patch artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-16T08:41:05Z",
+          "completed_at": "2026-12-16T08:41:07Z"
+        },
+        {
+          "name": "Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-16T08:41:07Z",
+          "completed_at": "2026-12-16T08:41:07Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-16T08:41:07Z",
+          "completed_at": "2026-12-16T08:41:07Z"
+        },
+        {
+          "name": "Configure GH_HOST for enterprise compatibility",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-16T08:41:07Z",
+          "completed_at": "2026-12-16T08:41:07Z"
+        },
+        {
+          "name": "Process Safe Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-16T08:41:07Z",
+          "completed_at": "2026-12-16T08:41:08Z"
+        },
+        {
+          "name": "Upload Safe Outputs Items",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-16T08:41:08Z",
+          "completed_at": "2026-12-16T08:41:09Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-16T08:41:09Z",
+          "completed_at": "2026-12-16T08:41:09Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-16T08:41:09Z",
+          "completed_at": "2026-12-16T08:41:09Z"
+        }
+      ]
+    },
+    {
+      "name": "conclusion",
+      "status": "completed",
+      "conclusion": "failure",
+      "duration": "23.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-16T08:41:17Z",
+          "completed_at": "2026-12-16T08:41:20Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-16T08:41:20Z",
+          "completed_at": "2026-12-16T08:41:24Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-16T08:41:24Z",
+          "completed_at": "2026-12-16T08:41:25Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-16T08:41:25Z",
+          "completed_at": "2026-12-16T08:41:25Z"
+        },
+        {
+          "name": "Download workflow metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-16T08:41:25Z",
+          "completed_at": "2026-12-16T08:41:26Z"
+        },
+        {
+          "name": "Download Safe Outputs Items Manifest",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-16T08:41:26Z",
+          "completed_at": "2026-12-16T08:41:27Z"
+        },
+        {
+          "name": "Clear Azure token broker evidence directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-16T08:41:27Z",
+          "completed_at": "2026-12-16T08:41:27Z"
+        },
+        {
+          "name": "Process no-op messages",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-16T08:41:27Z",
+          "completed_at": "2026-12-16T08:41:27Z"
+        },
+        {
+          "name": "Record missing tool",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-16T08:41:27Z",
+          "completed_at": "2026-12-16T08:41:27Z"
+        },
+        {
+          "name": "Record incomplete",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-16T08:41:27Z",
+          "completed_at": "2026-12-16T08:41:28Z"
+        },
+        {
+          "name": "Handle agent failure",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 11,
+          "started_at": "2026-12-16T08:41:28Z",
+          "completed_at": "2026-12-16T08:41:31Z"
+        },
+        {
+          "name": "Report failed jobs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-16T08:41:31Z",
+          "completed_at": "2026-12-16T08:41:32Z"
+        },
+        {
+          "name": "Update reaction comment with completion status",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-16T08:41:32Z",
+          "completed_at": "2026-12-16T08:41:32Z"
+        },
+        {
+          "name": "Collect usage artifact files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-16T08:41:32Z",
+          "completed_at": "2026-12-16T08:41:33Z"
+        },
+        {
+          "name": "Generate usage activity summary and unified session",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-16T08:41:33Z",
+          "completed_at": "2026-12-16T08:41:34Z"
+        },
+        {
+          "name": "Upload usage artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-16T08:41:34Z",
+          "completed_at": "2026-12-16T08:41:35Z"
+        },
+        {
+          "name": "Wait before retrying usage artifact upload",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-16T08:41:35Z",
+          "completed_at": "2026-12-16T08:41:35Z"
+        },
+        {
+          "name": "Retry upload usage artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-16T08:41:35Z",
+          "completed_at": "2026-12-16T08:41:35Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-16T08:41:35Z",
+          "completed_at": "2026-12-16T08:41:36Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-16T08:41:36Z",
+          "completed_at": "2026-12-16T08:41:36Z"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/.downloaded-artifacts/all",
+      "size": 0,
+      "description": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent/harness_retry.json",
+      "size": 249,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent/model-resolution.json",
+      "size": 206,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent-session.jsonl",
+      "size": 5098,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent-stdio.log",
+      "size": 10577,
+      "description": "Agent standard output/error logs"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent_execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent_execution_exit_code.txt",
+      "size": 1,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/agent_output.json",
+      "size": 1149,
+      "description": "Validated safe outputs"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/prompt-import-tree.json",
+      "size": 20412,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/prompt-literal-values.json",
+      "size": 77999,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/prompt-template.txt",
+      "size": 20144,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/prompt.txt",
+      "size": 19141,
+      "description": "Input prompt for AI agent"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/system.txt",
+      "size": 17630,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw-prompts/user.txt",
+      "size": 1511,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/aw_info.json",
+      "size": 1625,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/awf-config.json",
+      "size": 5907,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/github_rate_limits.jsonl",
+      "size": 683,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/jobs.json",
+      "size": 24616,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/configuration.jsonl",
+      "size": 268,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/gateway.md",
+      "size": 3583,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/github.log",
+      "size": 1896,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/mcp-gateway.log",
+      "size": 67415,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/observed-url-domains.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/rpc-messages.jsonl",
+      "size": 178069,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/runtime-container.json",
+      "size": 299,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/safeoutputs.log",
+      "size": 2342,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/tavily.log",
+      "size": 943,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/mcp-logs/tools.json",
+      "size": 11404,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/models.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/otel-metrics.jsonl",
+      "size": 9452,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/otel.jsonl",
+      "size": 16062,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/pre-agent-audit.txt",
+      "size": 86717,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/run.obom.cdx.json",
+      "size": 19918,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/safe-output-executions.jsonl",
+      "size": 119,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/safe-output-items.jsonl",
+      "size": 0,
+      "description": "Created items manifest (audit trail)"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 10810,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 19963,
+      "description": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/policy-manifest.json",
+      "size": 4535,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/audit/squid.conf",
+      "size": 13365,
+      "description": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/awf-reflect.json",
+      "size": 115895,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/access.log",
+      "size": 3931,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 17777,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/audit.jsonl",
+      "size": 7441,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/sandbox/firewall/logs/cache.log",
+      "size": 6330,
+      "description": "Log file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/skill_inventory.json",
+      "size": 205,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/temporary-id-map.json",
+      "size": 3,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/activity/summary.json",
+      "size": 4772,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/agent/execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/agent/harness_retry.json",
+      "size": 249,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/agent/token_usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/aw_info.json",
+      "size": 1625,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/aw_session.jsonl",
+      "size": 96163,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/detection/token_usage.jsonl",
+      "size": 0,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/github_rate_limits.jsonl",
+      "size": 14986,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/graders/grader_manifest.json",
+      "size": 2813,
+      "description": "Grader manifest (configured graders and thresholds)"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/usage/graders/grader_results.json",
+      "size": 3728,
+      "description": "Deterministic grader results for the run"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/.complete",
+      "size": 25,
+      "description": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/0_conclusion.txt",
+      "size": 114801,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/1_safe_outputs.txt",
+      "size": 44679,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/2_agent.txt",
+      "size": 415315,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/3_activation.txt",
+      "size": 107541,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/4_pre_activation.txt",
+      "size": 10972,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/10_Check for OAuth tokens.txt",
+      "size": 1755,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/11_Checkout base repository snapshot.txt",
+      "size": 13313,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/12_Save agent config folders for base branch restoration.txt",
+      "size": 2093,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/13_Check workflow lock file.txt",
+      "size": 3931,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/14_Check compile-agentic version.txt",
+      "size": 2720,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/15_Compute current body text.txt",
+      "size": 3009,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/18_Create prompt with built-in context.txt",
+      "size": 5900,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/19_Interpolate variables and render templates.txt",
+      "size": 9236,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/1_Set up job.txt",
+      "size": 2237,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/20_Substitute placeholders.txt",
+      "size": 4544,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/21_Validate prompt placeholders.txt",
+      "size": 1916,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/22_Print prompt.txt",
+      "size": 23942,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/23_Inventory installed skills.txt",
+      "size": 2295,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/24_Upload info artifact.txt",
+      "size": 2895,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/25_Stage prompt files for artifact upload.txt",
+      "size": 1634,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/26_Upload activation artifact.txt",
+      "size": 3550,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/2_Setup Scripts.txt",
+      "size": 4139,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/3_Mask OTLP telemetry headers.txt",
+      "size": 1581,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/4_Generate agentic run info.txt",
+      "size": 4586,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/51_Post Checkout base repository snapshot.txt",
+      "size": 1743,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/52_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/53_Complete job.txt",
+      "size": 857,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/5_Restore daily AIC scan observations.txt",
+      "size": 2297,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/6_Check daily workflow token guardrail.txt",
+      "size": 3020,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/7_Publish daily AIC scan observations.txt",
+      "size": 2072,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/9_Validate GEMINI_API_KEY secret.txt",
+      "size": 1981,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/activation/system.txt",
+      "size": 2592,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/10_Download activation artifact.txt",
+      "size": 4180,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/11_Configure Git credentials.txt",
+      "size": 3055,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/12_Checkout PR branch.txt",
+      "size": 3297,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/13_Setup Node.js.txt",
+      "size": 3029,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/14_Install AWF binary.txt",
+      "size": 3465,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/15_Determine automatic lockdown mode for GitHub MCP Server.txt",
+      "size": 4302,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/17_Restore inline sub-agents from activation artifact.txt",
+      "size": 3139,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/18_Restore inline skills from activation artifact.txt",
+      "size": 3067,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/19_Download container images.txt",
+      "size": 8214,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/1_Set up job.txt",
+      "size": 2859,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/20_Prepare Safe Outputs Directories.txt",
+      "size": 2924,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/21_Generate Safe Outputs Config.txt",
+      "size": 4796,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/22_Generate Safe Outputs Tools.txt",
+      "size": 8373,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/23_Start MCP Gateway.txt",
+      "size": 23421,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/24_Mount MCP servers as CLIs.txt",
+      "size": 5155,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/25_Clean credentials.txt",
+      "size": 3274,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/26_Audit pre-agent workspace.txt",
+      "size": 2913,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/27_Log GitHub rate limits at agent start.txt",
+      "size": 3764,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/28_Execute experimental Agy CLI.txt",
+      "size": 32860,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/29_Log GitHub rate limits at agent end.txt",
+      "size": 3874,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/2_Setup Scripts.txt",
+      "size": 5227,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/31_Stop MCP Gateway.txt",
+      "size": 3569,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/32_Redact secrets in logs.txt",
+      "size": 3944,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/33_Validate recovery envelopes before upload.txt",
+      "size": 3606,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/34_Append agent step summary.txt",
+      "size": 2931,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/35_Copy Safe Outputs.txt",
+      "size": 3134,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/36_Ingest agent output.txt",
+      "size": 8188,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/37_Parse agent logs for step summary.txt",
+      "size": 6549,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/38_Parse MCP Gateway logs for step summary.txt",
+      "size": 169240,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/39_Print firewall logs.txt",
+      "size": 5742,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/3_Set runtime paths.txt",
+      "size": 3247,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/40_Parse token usage for step summary.txt",
+      "size": 3656,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/41_Print AWF reflect summary.txt",
+      "size": 10706,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/42_Generate observability summary.txt",
+      "size": 3677,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/43_Write agent output placeholder if missing.txt",
+      "size": 3601,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/44_Emit OTLP job conclusion before artifacts.txt",
+      "size": 3378,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/45_Validate recovery envelopes before upload.txt",
+      "size": 4486,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/46_Upload agent output fallback artifact.txt",
+      "size": 5651,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/47_Upload agent artifacts.txt",
+      "size": 5147,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/4_Mask OTLP telemetry headers.txt",
+      "size": 2581,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/5_Check OTLP telemetry configuration.txt",
+      "size": 2726,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/6_Checkout repository (gh-aw default).txt",
+      "size": 13294,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/7_Initialize agent execution evidence.txt",
+      "size": 2888,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/8_Create gh-aw temp directory.txt",
+      "size": 2688,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/93_Post Checkout repository (gh-aw default).txt",
+      "size": 1883,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/94_Post Setup Scripts.txt",
+      "size": 173,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/95_Complete job.txt",
+      "size": 764,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/9_Configure gh CLI for GitHub Enterprise.txt",
+      "size": 2819,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/agent/system.txt",
+      "size": 850,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/10_Record incomplete.txt",
+      "size": 3206,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/11_Handle agent failure.txt",
+      "size": 9274,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/12_Report failed jobs.txt",
+      "size": 3419,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/13_Update reaction comment with completion status.txt",
+      "size": 5162,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/14_Collect usage artifact files.txt",
+      "size": 4970,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/15_Generate usage activity summary and unified session.txt",
+      "size": 51110,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/16_Upload usage artifact.txt",
+      "size": 4585,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/1_Set up job.txt",
+      "size": 2244,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/2_Setup Scripts.txt",
+      "size": 4568,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/36_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/37_Complete job.txt",
+      "size": 119,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/3_Download agent output artifact.txt",
+      "size": 4461,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/4_Setup agent output environment variable.txt",
+      "size": 5074,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/5_Download workflow metadata.txt",
+      "size": 3594,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/6_Download Safe Outputs Items Manifest.txt",
+      "size": 3697,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/7_Clear Azure token broker evidence directory.txt",
+      "size": 2153,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/8_Process no-op messages.txt",
+      "size": 3658,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/9_Record missing tool.txt",
+      "size": 3188,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/conclusion/system.txt",
+      "size": 1787,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/1_Set up job.txt",
+      "size": 1689,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/2_Setup Scripts.txt",
+      "size": 3715,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/3_Check command position.txt",
+      "size": 2277,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/4_Check team membership for command workflow.txt",
+      "size": 2585,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/8_Post Setup Scripts.txt",
+      "size": 374,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/9_Complete job.txt",
+      "size": 347,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/pre_activation/system.txt",
+      "size": 2596,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/10_Process Safe Outputs.txt",
+      "size": 11201,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/11_Upload Safe Outputs Items.txt",
+      "size": 4278,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/1_Set up job.txt",
+      "size": 2704,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/22_Post Setup Scripts.txt",
+      "size": 372,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/23_Complete job.txt",
+      "size": 950,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/2_Setup Scripts.txt",
+      "size": 5159,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/3_Mask OTLP telemetry headers.txt",
+      "size": 2506,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/4_Download agent output artifact.txt",
+      "size": 4958,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/5_Setup agent output environment variable.txt",
+      "size": 5571,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/6_Download patch artifact.txt",
+      "size": 4096,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/9_Configure GH_HOST for enterprise compatibility.txt",
+      "size": 2914,
+      "description": "Text file"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/agentics/.github/aw/logs/run-49755352040/workflow-logs/safe_outputs/system.txt",
+      "size": 717,
+      "description": "Text file"
+    }
+  ],
+  "incomplete": [
+    {
+      "reason": "engine_driver_failure",
+      "details": "Failure classification: driver_crash\nDriver exit code: 1. The engine driver exited before a terminal safe output was recorded.\nDriver exit meaning: General failure\nLast driver stderr summary: not recorded (no classified stderr diagnostic)\nLast tool call status: not recorded\nLast agent action: assistant response recorded\nFailed tool calls observed: 0\nToken budget state: unknown (no exhaustion signal recorded)\nStep budget state (LLM invocations): unknown (no exhaustion signal recorded)\nSafe-output tools: available at setup (registered 7 tools)\nSafe-output CLI calls observed: unknown (not recorded)\nSafe-output MCP calls observed: 0\nSafe-output persistence: not recorded\nAgent finished without emitting a terminal safe output; task completion could not be confirmed.\nLast engine error type: unknown\nRetry attempts observed: 0",
+      "timestamp": "",
+      "workflow_name": "Workflow Engineer",
+      "run_id": 49755352040
+    }
+  ],
+  "continuation_requests": [],
+  "github_rate_limit_usage": {
+    "total_requests_made": 3,
+    "core_consumed": 1,
+    "core_consumed_source": "response_headers_delta",
+    "core_remaining": 4991,
+    "core_limit": 5000,
+    "resources": [
+      {
+        "resource": "core",
+        "requests_made": 3,
+        "quota_consumed": 1,
+        "final_remaining": 4991,
+        "limit": 5000
+      }
+    ]
+  },
+  "firewall_analysis": {
+    "allowed_domains": [
+      "antigravity-unleash.goog",
+      "antigravity-unleash.goog:443",
+      "api.github.com:443",
+      "generativelanguage.googleapis.com:443",
+      "github.com",
+      "github.com:443",
+      "play.googleapis.com",
+      "play.googleapis.com:443",
+      "release-assets.githubusercontent.com",
+      "release-assets.githubusercontent.com:443"
+    ],
+    "total_requests": 22,
+    "allowed_requests": 22,
+    "blocked_requests": 0,
+    "requests_by_domain": {
+      "antigravity-unleash.goog": {
+        "allowed": 2,
+        "blocked": 0
+      },
+      "antigravity-unleash.goog:443": {
+        "allowed": 2,
+        "blocked": 0
+      },
+      "api.github.com:443": {
+        "allowed": 7,
+        "blocked": 0
+      },
+      "generativelanguage.googleapis.com:443": {
+        "allowed": 3,
+        "blocked": 0
+      },
+      "github.com": {
+        "allowed": 2,
+        "blocked": 0
+      },
+      "github.com:443": {
+        "allowed": 2,
+        "blocked": 0
+      },
+      "play.googleapis.com": {
+        "allowed": 1,
+        "blocked": 0
+      },
+      "play.googleapis.com:443": {
+        "allowed": 1,
+        "blocked": 0
+      },
+      "release-assets.githubusercontent.com": {
+        "allowed": 1,
+        "blocked": 0
+      },
+      "release-assets.githubusercontent.com:443": {
+        "allowed": 1,
+        "blocked": 0
+      }
+    }
+  },
+  "policy_analysis": {
+    "policy_summary": "10 rules, SSL Bump disabled, DLP disabled",
+    "rule_hits": [],
+    "total_requests": 0,
+    "allowed_count": 0,
+    "denied_count": 0,
+    "unique_domains": 0
+  },
+  "errors": [
+    {
+      "type": "step_failure",
+      "message": "##[error]Agent execution exited with code 1\n##[error]Process completed with exit code 1.",
+      "file": "agent"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]Agent execution exited with code 1\n##[error]Process completed with exit code 1.",
+      "file": "agent/Execute experimental Agy CLI"
+    },
+    {
+      "type": "step_failure",
+      "message": "##[error]The workflow recorded a report_incomplete signal; task completion was not confirmed. A successful agent job does not confirm task completion. Collector classification: engine_driver_failure. Check the conclusion job summary for runtime evidence, if available. Inspect agent_output.json in the agent artifact or run gh aw audit 49755352040 for runtime evidence.",
+      "file": "conclusion/Handle agent failure"
+    }
+  ],
+  "graders": {
+    "version": 2,
+    "results": [
+      {
+        "id": "artifact-production",
+        "name": "Artifact Production",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "context-growth",
+        "name": "Context Growth",
+        "status": "unavailable",
+        "unit": "factor",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-duration",
+        "name": "Execution Duration",
+        "status": "unavailable",
+        "unit": "ms",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-step-count",
+        "name": "Execution Step Count",
+        "status": "unavailable",
+        "unit": "count",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "loops",
+        "name": "Loops",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 3
+      },
+      {
+        "id": "retries",
+        "name": "Retries",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 10
+      },
+      {
+        "id": "tool-failure-count",
+        "name": "Tool Failure Count",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 5
+      },
+      {
+        "id": "tool-success-rate",
+        "name": "Tool Success Rate",
+        "status": "pass",
+        "value": 1,
+        "unit": "ratio",
+        "passed": true,
+        "direction": "higher_is_better",
+        "threshold": 0.8
+      },
+      {
+        "id": "trajectory-efficiency",
+        "name": "Trajectory Efficiency",
+        "status": "pass",
+        "value": 1,
+        "unit": "ratio",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "working-set-rebuild-factor",
+        "name": "Working-Set Rebuild Factor",
+        "status": "unavailable",
+        "unit": "factor",
+        "direction": "lower_is_better"
+      }
+    ],
+    "total": 10,
+    "passed": 6,
+    "failed": 0,
+    "error_count": 0,
+    "unavailable_count": 4
+  },
+  "ledger": {
+    "transactions_added": 0
+  },
+  "friction": {
+    "measurement_state": "measured",
+    "canonical_unit": "aic",
+    "sources": [
+      "firewall"
+    ],
+    "total_events": 0,
+    "total_occurrences": 0,
+    "counted_occurrences": 0,
+    "suppressed_occurrences": 0,
+    "cost": {
+      "aic": 0,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0,
+        "total": 0
+      },
+      "turns": 0,
+      "tool_calls": 0,
+      "latency_ms": 0
+    },
+    "dimension_states": {
+      "aic": "measured",
+      "latency_ms": "measured",
+      "tokens": "measured",
+      "tool_calls": "measured",
+      "turns": "measured"
+    },
+    "uncertainty": {
+      "aic": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "AI credits of errored invocations (measured), of linked follow-up invocations (causal), or the mean healthy-invocation cost (statistical)"
+      },
+      "latency_ms": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "wall-clock duration recorded on the failing tool call or invocation"
+      },
+      "tokens": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "token classes of the attributed invocations"
+      },
+      "tool_calls": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "counted friction occurrences that consumed a tool call"
+      },
+      "turns": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 0,
+        "upper_bound": 0,
+        "basis": "one additional turn per errored or retried model invocation"
+      }
+    },
+    "unmeasured_drivers": [
+      {
+        "driver": "agent_api_error",
+        "reason": "source_unavailable:agent_token_usage"
+      },
+      {
+        "driver": "firewall_block",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "integrity_filter",
+        "reason": "source_unavailable:mcp_gateway"
+      },
+      {
+        "driver": "mcp_tool_error",
+        "reason": "source_unavailable:mcp_gateway"
+      },
+      {
+        "driver": "session_tool_failure",
+        "reason": "source_unavailable:agent_session"
+      }
+    ]
+  },
+  "retries": {
+    "agent_retries": 0,
+    "detection_retries": 0,
+    "attempts": [
+      {
+        "attempt": 1,
+        "attemptId": "harness:1",
+        "exitCode": 1,
+        "failureClasses": [
+          "unknown_error"
+        ],
+        "startedAt": 1797410436225,
+        "finishedAt": 1797410436599,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "failure",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      }
+    ],
+    "engine_retries": 0,
+    "detection_engine_retries": 0
+  }
+}

@@ -1,0 +1,40 @@
+﻿2026-12-16T08:39:21.3521146Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-16T08:39:21.3522105Z with:
+2026-12-16T08:39:21.3522545Z   name: info
+2026-12-16T08:39:21.3523023Z   path: /tmp/gh-aw/aw_info.json
+2026-12-16T08:39:21.3523596Z   if-no-files-found: ignore
+2026-12-16T08:39:21.3525315Z   retention-days: 0
+2026-12-16T08:39:21.3525911Z   compression-level: 6
+2026-12-16T08:39:21.3526409Z   overwrite: false
+2026-12-16T08:39:21.3526892Z   include-hidden-files: false
+2026-12-16T08:39:21.3527441Z   archive: true
+2026-12-16T08:39:21.3527911Z env:
+2026-12-16T08:39:21.3528387Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-16T08:39:21.3528944Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-16T08:39:21.3529488Z   GH_AW_OTEL_METRICS: true
+2026-12-16T08:39:21.3563352Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-16T08:39:21.3565248Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49755352040,github.run_id=49755352040,gh-aw.engine.id=agy
+2026-12-16T08:39:21.3566833Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-16T08:39:21.3567385Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-16T08:39:21.3567937Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-16T08:39:21.3568544Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-16T08:39:21.3569196Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-16T08:39:21.3569811Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-16T08:39:21.3570369Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-16T08:39:21.3571412Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-16T08:39:21.3572374Z   GITHUB_AW_OTEL_TRACE_ID: 874f5f22723d33ac20e651bc6ccfcbdc
+2026-12-16T08:39:21.3573119Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 3615af32bf8610ea
+2026-12-16T08:39:21.3573804Z   GITHUB_AW_OTEL_JOB_START_MS: 1797410354969
+2026-12-16T08:39:21.3574437Z ##[endgroup]
+2026-12-16T08:39:21.6297832Z With the provided path, there will be 1 file uploaded
+2026-12-16T08:39:21.6312087Z Artifact name is valid!
+2026-12-16T08:39:21.6316853Z Root directory input is valid!
+2026-12-16T08:39:22.4088578Z Uploading artifact: info.zip
+2026-12-16T08:39:22.4089683Z Beginning upload of artifact content to blob storage
+2026-12-16T08:39:22.4091073Z Uploaded bytes 827
+2026-12-16T08:39:22.4091693Z Finished uploading artifact content to blob storage!
+2026-12-16T08:39:22.4093247Z SHA256 digest of uploaded artifact is 8a9d6270e3c56aa3dda181659b2caa6550060762c5ab56d2ef1d32a6178065de
+2026-12-16T08:39:22.4094452Z Finalizing artifact upload
+2026-12-16T08:39:22.4096896Z Artifact info successfully finalized. Artifact ID 16977468294
+2026-12-16T08:39:22.4098596Z Artifact info has been successfully uploaded! Final size is 827 bytes. Artifact ID is 16977468294
+2026-12-16T08:39:22.4100420Z Artifact download URL: https://github.com/PawarisMopha/agentics/actions/runs/49755352040/artifacts/16977468294

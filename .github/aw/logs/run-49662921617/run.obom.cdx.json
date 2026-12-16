@@ -1,0 +1,397 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:e782ea3a-e3bc-55d0-bd90-279238e55daa",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "gh-aw:root:06b07c6e210e4c6f924be83c0809142bc26b956993ee249bac9e5e5d304e5a52",
+      "name": "workflow-run-49662921617",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "obom"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "gh-aw:inventory-completeness",
+        "value": "incomplete"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "historical SBOM unavailable: immutable execution provenance unavailable"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "lock-sha256"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "workflow-hash"
+      },
+      {
+        "name": "gh-aw:run-id",
+        "value": "49662921617"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "gh-aw:component:15cb33e24da32257005380c77725f2cabe6435047b61a0e996669b105dabb60a",
+      "name": "auto",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+      "name": "inference-endpoint-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "inference-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+      "name": "execution-environment",
+      "properties": [
+        {
+          "name": "gh-aw:architecture",
+          "value": "X64"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "execution-environment"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:os",
+          "value": "Linux"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "activation-runner; not engine-host attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:57eb2007ed262909c694292f88a464906e1b6c656c6e080418daae68a1f4081d",
+      "name": "copilot",
+      "version": "1.0.115",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+      "name": "gh-aw",
+      "version": "v1.4.8",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "runtime-tool"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+      "name": "model-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+      "name": "engine-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+      "name": "agentic-workflows-firewall",
+      "version": "v0.29.23",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "runtime-tool"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "bom-ref": "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+      "name": "mcp-gateway-image-config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gh-aw:digest-kind",
+          "value": "image-config; not registry manifest"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "container"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:source",
+          "value": "runner-reported runtime.container; not cryptographic attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "bom-ref": "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+      "name": "ghcr.io/github/gh-aw-mcpg",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gh-aw:digest-kind",
+          "value": "registry-repodigest"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:image-config-sha256",
+          "value": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "container"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:source",
+          "value": "runner-reported runtime.container; not cryptographic attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "bom-ref": "gh-aw:service:1d99c8250ef9d0711ab016b50fdf0580451ccbb126bc8496e1bbb6d78361478a",
+      "name": "api.githubcopilot.com:443",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "network-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "network access; inference attribution unknown"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "bom-ref": "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2",
+      "name": "api.github.com:443",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "network-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "network access; inference attribution unknown"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "gh-aw:component:15cb33e24da32257005380c77725f2cabe6435047b61a0e996669b105dabb60a",
+        "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+        "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+        "gh-aw:component:57eb2007ed262909c694292f88a464906e1b6c656c6e080418daae68a1f4081d",
+        "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+        "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+        "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+        "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+        "gh-aw:root:06b07c6e210e4c6f924be83c0809142bc26b956993ee249bac9e5e5d304e5a52",
+        "gh-aw:service:1d99c8250ef9d0711ab016b50fdf0580451ccbb126bc8496e1bbb6d78361478a",
+        "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2"
+      ],
+      "dependencies": [
+        "gh-aw:root:06b07c6e210e4c6f924be83c0809142bc26b956993ee249bac9e5e5d304e5a52"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "gh-aw:root:06b07c6e210e4c6f924be83c0809142bc26b956993ee249bac9e5e5d304e5a52",
+      "dependsOn": [
+        "gh-aw:component:15cb33e24da32257005380c77725f2cabe6435047b61a0e996669b105dabb60a",
+        "gh-aw:component:3500faa21ced2a13c54d83e686f95a51db1ed3de7e45339df5b793e38b8e4dd1",
+        "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+        "gh-aw:component:57eb2007ed262909c694292f88a464906e1b6c656c6e080418daae68a1f4081d",
+        "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+        "gh-aw:component:653552e14aa47c6461f166627ff68f44d3aec5ae9a5dc5dfff267ba37c29e93d",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+        "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+        "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+        "gh-aw:service:1d99c8250ef9d0711ab016b50fdf0580451ccbb126bc8496e1bbb6d78361478a",
+        "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2"
+      ]
+    }
+  ]
+}

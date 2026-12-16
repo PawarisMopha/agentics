@@ -1,0 +1,55 @@
+﻿2026-12-15T22:27:38.5457450Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-15T22:27:38.5457787Z with:
+2026-12-15T22:27:38.5458569Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { main } = require(path.join(actionsDir, 'validate_recovery_envelopes.cjs'));
+main({ core, additionalRoots: JSON.parse(process.env.GH_AW_RECOVERY_ADDITIONAL_ROOTS) });
+
+2026-12-15T22:27:38.5461209Z   github-token: ***
+2026-12-15T22:27:38.5461395Z   debug: false
+2026-12-15T22:27:38.5461594Z   user-agent: actions/github-script
+2026-12-15T22:27:38.5461823Z   result-encoding: json
+2026-12-15T22:27:38.5462016Z   retries: 0
+2026-12-15T22:27:38.5462215Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-15T22:27:38.5462460Z env:
+2026-12-15T22:27:38.5462633Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-15T22:27:38.5462852Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-15T22:27:38.5463069Z   GH_AW_OTEL_METRICS: true
+2026-12-15T22:27:38.5463283Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-15T22:27:38.5464187Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49662921617,github.run_id=49662921617,gh-aw.engine.id=copilot
+2026-12-15T22:27:38.5464907Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-15T22:27:38.5465124Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-15T22:27:38.5465336Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-15T22:27:38.5465562Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-15T22:27:38.5465810Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-15T22:27:38.5466020Z   DEFAULT_BRANCH: main
+2026-12-15T22:27:38.5466212Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-15T22:27:38.5466417Z   GH_AW_ASSETS_BRANCH: 
+2026-12-15T22:27:38.5466612Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-15T22:27:38.5466847Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-15T22:27:38.5467099Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-15T22:27:38.5467311Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-15T22:27:38.5467525Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-15T22:27:38.5467751Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-15T22:27:38.5467964Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-15T22:27:38.5468165Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-15T22:27:38.5468369Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-15T22:27:38.5468557Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-15T22:27:38.5468749Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-15T22:27:38.5468944Z   GH_AW_PR_HEAD_REPO: 
+2026-12-15T22:27:38.5469123Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-15T22:27:38.5469316Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-15T22:27:38.5469527Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-15T22:27:38.5469808Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-15T22:27:38.5470097Z   GITHUB_AW_OTEL_TRACE_ID: 075f6d908fcd09c83bcd2d1905a7e757
+2026-12-15T22:27:38.5470422Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7bcfc8fa97b109d9
+2026-12-15T22:27:38.5470676Z   GITHUB_AW_OTEL_JOB_START_MS: 1797373608729
+2026-12-15T22:27:38.5470928Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-zUqlJ9
+2026-12-15T22:27:38.5471188Z   GH_AW_RUNTIME_TMP_ID: 64512:8282871:1001
+2026-12-15T22:27:38.5471417Z   TMPDIR: /tmp/gh-aw-runtime-zUqlJ9
+2026-12-15T22:27:38.5471778Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 1f0968a6d6eb7a239e1662186ae650f260e769f8cbe96731917cc59dec08d106
+2026-12-15T22:27:38.5472259Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-15T22:27:38.5472624Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-15T22:27:38.5475392Z   GH_AW_RECOVERY_ADDITIONAL_ROOTS: ["/tmp/gh-aw/aw-prompts/prompt.txt","/tmp/gh-aw/agent_execution.json","/tmp/gh-aw/agent_execution_exit_code.txt","/tmp/gh-aw/agent-session.jsonl","/tmp/gh-aw/agent-errors.jsonl","/tmp/gh-aw/aw-prompts/user.txt","/tmp/gh-aw/aw-prompts/system.txt","/tmp/gh-aw/skill_inventory.json","/tmp/gh-aw/sandbox/agent/logs/","/tmp/gh-aw/redacted-urls.log","/tmp/gh-aw/mcp-logs/","/tmp/gh-aw/agent_usage.json","/tmp/gh-aw/agent/aw_info.json","/tmp/gh-aw/agent/awf-routing-outcome.json","/tmp/gh-aw/runtime/aw_info.json","/tmp/gh-aw/agent_usage.jsonl","/tmp/gh-aw/agent/model-endpoint-mismatch.json","/tmp/gh-aw/agent/model-resolution.json","/tmp/gh-aw/agent-stdio.log","/tmp/gh-aw/agent/harness_retry.json","/tmp/gh-aw/pre-agent-audit.txt","/tmp/gh-aw/github_rate_limits.jsonl","/tmp/gh-aw/otel.jsonl","/tmp/gh-aw/otlp-export-errors.jsonl","/tmp/gh-aw/safeoutputs.jsonl","/tmp/gh-aw/agent_output.json","/tmp/gh-aw","/tmp/gh-aw","/tmp/gh-aw/awf-config.json","/tmp/gh-aw/awf-resolved-config.json","/tmp/gh-aw/sandbox/firewall/logs/","/tmp/gh-aw/sandbox/firewall/audit/"]
+2026-12-15T22:27:38.5478234Z ##[endgroup]
+2026-12-15T22:27:38.6475124Z Removed 0 recovery envelope(s) without unchanged previews

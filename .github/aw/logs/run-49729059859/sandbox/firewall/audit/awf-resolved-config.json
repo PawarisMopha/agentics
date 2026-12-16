@@ -1,0 +1,417 @@
+{
+  "agentCommand": "/bin/bash -c 'set +o histexpand; export PATH=\"${RUNNER_TEMP}/gh-aw/mcp-cli/bin:$PATH\" && export no_proxy=\"${NO_PROXY:-}\" && : \"${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}\"; GH_AW_TOOL_CACHE=\"$RUNNER_TOOL_CACHE\"; GH_AW_TOOL_BINS=\"$(find \"$GH_AW_TOOL_CACHE\" -maxdepth 5 -type d -name bin 2>/dev/null | tr \"\\n\" \":\")\"; GH_AW_TOOL_BINS=\"${GH_AW_TOOL_BINS%:}\"; export PATH=\"$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS\"; [ -n \"$GOROOT\" ] && export PATH=\"$GOROOT/bin:$PATH\" || true; [ -n \"$ERLANG_HOME\" ] && export PATH=\"$ERLANG_HOME/bin:$PATH\" || true && GH_AW_NODE_EXEC=\"${GH_AW_NODE_BIN:-}\"; if [ -z \"$GH_AW_NODE_EXEC\" ] || [ ! -x \"$GH_AW_NODE_EXEC\" ]; then GH_AW_NODE_EXEC=\"$(command -v node 2>/dev/null || true)\"; fi; if [ -z \"$GH_AW_NODE_EXEC\" ]; then echo \"node runtime missing on this runner — check runtimes.node in workflow YAML\" >&2; exit 127; fi; GH_AW_NPM_GLOBAL_ROOT=\"$(npm root -g 2>/dev/null || true)\"; if [ -n \"$GH_AW_NPM_GLOBAL_ROOT\" ]; then export NODE_PATH=\"${GH_AW_NPM_GLOBAL_ROOT}${NODE_PATH:+:${NODE_PATH}}\"; fi; \"$GH_AW_NODE_EXEC\" ${RUNNER_TEMP}/gh-aw/actions/agy_harness.cjs agy'",
+  "logLevel": "info",
+  "keepContainers": false,
+  "tty": false,
+  "buildLocal": false,
+  "skipPull": true,
+  "agentImage": "default",
+  "imageRegistry": "ghcr.io/github/gh-aw-firewall",
+  "imageTag": "0.29.23,squid=sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2,agent=sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709,api-proxy=sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347,cli-proxy=sha256:6f2f20fd32a507c687756664bdfc6a4e3fb49d75e6b3c6422c9e6542c35f9d06",
+  "memoryLimit": "6g",
+  "pidsLimit": 1000,
+  "workDir": "/tmp/gh-aw-runtime-Fa1cVP/awf-jWdh8u",
+  "envAll": true,
+  "excludeEnv": [
+    "ACTIONS_ID_TOKEN_REQUEST_TOKEN",
+    "ACTIONS_ID_TOKEN_REQUEST_URL",
+    "GEMINI_API_KEY",
+    "GH_AW_OTLP_ALL_HEADERS",
+    "GH_AW_OTLP_ENDPOINTS",
+    "GH_AW_RUNTIME_TMP_DIR",
+    "GH_AW_RUNTIME_TMP_ID",
+    "GITHUB_MCP_SERVER_TOKEN",
+    "MCP_GATEWAY_AGENT_ID",
+    "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "OTEL_EXPORTER_OTLP_HEADERS",
+    "OTEL_EXPORTER_OTLP_LOGS_ENDPOINT",
+    "OTEL_EXPORTER_OTLP_LOGS_HEADERS",
+    "OTEL_EXPORTER_OTLP_METRICS_ENDPOINT",
+    "OTEL_EXPORTER_OTLP_METRICS_HEADERS",
+    "OTEL_EXPORTER_OTLP_TRACES_ENDPOINT",
+    "OTEL_EXPORTER_OTLP_TRACES_HEADERS",
+    "TAVILY_API_KEY",
+    "TMPDIR"
+  ],
+  "volumeMounts": [
+    "/home/runner/work/_temp/gh-aw:/home/runner/work/_temp/gh-aw:ro",
+    "/home/runner/work/_temp/gh-aw:/host/home/runner/work/_temp/gh-aw:ro",
+    "/tmp/gh-aw:/tmp/gh-aw:rw"
+  ],
+  "containerWorkDir": "/home/runner/work/agentics/agentics",
+  "proxyLogsDir": "/tmp/gh-aw/sandbox/firewall/logs",
+  "auditDir": "/tmp/gh-aw/sandbox/firewall/audit",
+  "diagnosticLogs": false,
+  "allowedDomains": [
+    "api.github.com",
+    "archive.ubuntu.com",
+    "azure.archive.ubuntu.com",
+    "crl.geotrust.com",
+    "crl.globalsign.com",
+    "crl.identrust.com",
+    "crl.sectigo.com",
+    "crl.thawte.com",
+    "crl.usertrust.com",
+    "crl.verisign.com",
+    "crl3.digicert.com",
+    "crl4.digicert.com",
+    "crls.ssl.com",
+    "github.com",
+    "json-schema.org",
+    "json.schemastore.org",
+    "keyserver.ubuntu.com",
+    "objects.githubusercontent.com",
+    "ocsp.digicert.com",
+    "ocsp.geotrust.com",
+    "ocsp.globalsign.com",
+    "ocsp.identrust.com",
+    "ocsp.sectigo.com",
+    "ocsp.ssl.com",
+    "ocsp.thawte.com",
+    "ocsp.usertrust.com",
+    "ocsp.verisign.com",
+    "release-assets.githubusercontent.com",
+    "s.symcb.com",
+    "s.symcd.com",
+    "security.ubuntu.com",
+    "ts-crl.ws.symantec.com",
+    "ts-ocsp.ws.symantec.com",
+    "host.docker.internal",
+    "https://generativelanguage.googleapis.com",
+    "awmg-mcpg"
+  ],
+  "dnsServers": [
+    "168.63.129.16"
+  ],
+  "dnsServersExplicit": false,
+  "enableHostAccess": true,
+  "networkIsolation": true,
+  "verifySbxEgress": false,
+  "topologyAttach": [
+    "awmg-mcpg"
+  ],
+  "localhostDetected": false,
+  "sslBump": false,
+  "enableDind": false,
+  "enableDlp": false,
+  "modelAliases": {
+    "agent": [
+      "sonnet-6x",
+      "gpt-6",
+      "gpt-5.4",
+      "gpt-5.5",
+      "gpt-5.6",
+      "gpt-5.3",
+      "gemini-pro",
+      "any"
+    ],
+    "antigravity": [
+      "copilot/antigravity*",
+      "google/antigravity*",
+      "gemini/antigravity*"
+    ],
+    "any": [
+      "copilot/*",
+      "anthropic/*",
+      "openai/*",
+      "google/*",
+      "gemini/*"
+    ],
+    "auto": [
+      "copilot/auto",
+      "large"
+    ],
+    "claude": [
+      "agent"
+    ],
+    "codex": [
+      "agent"
+    ],
+    "coding": [
+      "copilot/gpt-5*codex*",
+      "openai/gpt-5*codex*",
+      "gpt-5-codex",
+      "kimi"
+    ],
+    "computer-use": [
+      "copilot/*computer-use*",
+      "google/*computer-use*",
+      "gemini/*computer-use*",
+      "openai/*computer-use*"
+    ],
+    "copilot": [
+      "agent"
+    ],
+    "deep-research": [
+      "copilot/deep-research*",
+      "copilot/o3-deep-research*",
+      "copilot/o4-mini-deep-research*",
+      "google/deep-research*",
+      "gemini/deep-research*",
+      "openai/o3-deep-research*",
+      "openai/o4-mini-deep-research*"
+    ],
+    "detection": [
+      "small",
+      "copilot/gpt-*-luna",
+      "openai/gpt-*-luna",
+      "small-agent",
+      "agent"
+    ],
+    "evals": [
+      "copilot/gpt-6-luna-decisions"
+    ],
+    "fable": [
+      "copilot/*fable*",
+      "anthropic/*fable*"
+    ],
+    "gemini": [
+      "agent"
+    ],
+    "gemini-3-flash": [
+      "copilot/gemini-3*flash*",
+      "google/gemini-3*flash*",
+      "gemini/gemini-3*flash*"
+    ],
+    "gemini-3-pro": [
+      "copilot/gemini-3*pro*",
+      "google/gemini-3*pro*",
+      "google/nano-banana*",
+      "gemini/gemini-3*pro*"
+    ],
+    "gemini-3.1-flash": [
+      "copilot/gemini-3.1*flash*",
+      "google/gemini-3.1*flash*",
+      "gemini/gemini-3.1*flash*"
+    ],
+    "gemini-3.1-pro": [
+      "copilot/gemini-3.1*pro*",
+      "google/gemini-3.1*pro*",
+      "gemini/gemini-3.1*pro*"
+    ],
+    "gemini-3.5-flash": [
+      "copilot/gemini-3.5*flash*",
+      "google/gemini-3.5*flash*",
+      "gemini/gemini-3.5*flash*"
+    ],
+    "gemini-3.6-flash": [
+      "copilot/gemini-3.6*flash*",
+      "google/gemini-3.6*flash*",
+      "gemini/gemini-3.6*flash*"
+    ],
+    "gemini-3.7-flash": [
+      "copilot/gemini-3.7*flash*",
+      "google/gemini-3.7*flash*",
+      "gemini/gemini-3.7*flash*"
+    ],
+    "gemini-3.8-flash": [
+      "copilot/gemini-3.8*flash*",
+      "google/gemini-3.8*flash*",
+      "gemini/gemini-3.8*flash*"
+    ],
+    "gemini-flash": [
+      "copilot/gemini-*flash*",
+      "google/gemini-*flash*",
+      "gemini/gemini-*flash*"
+    ],
+    "gemini-flash-lite": [
+      "copilot/gemini-*flash*lite*",
+      "google/gemini-*flash*lite*",
+      "gemini/gemini-*flash*lite*"
+    ],
+    "gemini-omni": [
+      "copilot/gemini-omni*",
+      "google/gemini-omni*",
+      "gemini/gemini-omni*"
+    ],
+    "gemini-pro": [
+      "copilot/gemini-*pro*",
+      "google/gemini-*pro*",
+      "gemini/gemini-*pro*"
+    ],
+    "gemma": [
+      "copilot/gemma*",
+      "google/gemma*",
+      "gemini/gemma*"
+    ],
+    "gpt-5": [
+      "copilot/gpt-5*",
+      "openai/gpt-5*"
+    ],
+    "gpt-5-codex": [
+      "copilot/gpt-5*codex*",
+      "openai/gpt-5*codex*"
+    ],
+    "gpt-5-mini": [
+      "copilot/gpt-5*mini*",
+      "openai/gpt-5*mini*"
+    ],
+    "gpt-5-nano": [
+      "copilot/gpt-5*nano*",
+      "openai/gpt-5*nano*"
+    ],
+    "gpt-5-pro": [
+      "copilot/gpt-5*pro*",
+      "openai/gpt-5*pro*"
+    ],
+    "gpt-5.1": [
+      "copilot/gpt-5.1*",
+      "openai/gpt-5.1*"
+    ],
+    "gpt-5.2": [
+      "copilot/gpt-5.2*",
+      "openai/gpt-5.2*"
+    ],
+    "gpt-5.3": [
+      "copilot/gpt-5.3*",
+      "openai/gpt-5.3*"
+    ],
+    "gpt-5.4": [
+      "copilot/gpt-5.4*",
+      "openai/gpt-5.4*"
+    ],
+    "gpt-5.5": [
+      "copilot/gpt-5.5*",
+      "openai/gpt-5.5*"
+    ],
+    "gpt-5.6": [
+      "copilot/gpt-5.6*",
+      "openai/gpt-5.6*"
+    ],
+    "gpt-6": [
+      "copilot/gpt-6*",
+      "openai/gpt-6*"
+    ],
+    "grok": [
+      "copilot/*grok*",
+      "openai/*grok*"
+    ],
+    "haiku": [
+      "copilot/*haiku*",
+      "anthropic/*haiku*"
+    ],
+    "image-generation": [
+      "copilot/gpt-image*",
+      "openai/gpt-image*",
+      "openai/chatgpt-image*",
+      "copilot/gemini-*image*",
+      "google/gemini-*image*",
+      "gemini/gemini-*image*",
+      "google/imagen*"
+    ],
+    "kimi": [
+      "copilot/kimi*",
+      "openai/kimi*"
+    ],
+    "kiwi": [
+      "copilot/kiwi*",
+      "openai/kiwi*"
+    ],
+    "large": [
+      "sonnet",
+      "gpt-6",
+      "gpt-5-pro",
+      "gpt-5",
+      "gemini-pro"
+    ],
+    "lyria": [
+      "google/lyria*",
+      "gemini/lyria*",
+      "copilot/lyria*"
+    ],
+    "mai-code": [
+      "copilot/MAI-Code*",
+      "copilot/mai-code*",
+      "openai/MAI-Code*"
+    ],
+    "mini": [
+      "haiku",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "gemini-flash-lite"
+    ],
+    "nano-banana": [
+      "copilot/nano-banana*",
+      "google/nano-banana*",
+      "gemini/nano-banana*"
+    ],
+    "opus": [
+      "copilot/*opus*",
+      "anthropic/*opus*"
+    ],
+    "opusplan": [
+      "opus?effort=high"
+    ],
+    "raptor-mini": [
+      "copilot/raptor*",
+      "openai/raptor*"
+    ],
+    "reasoning": [
+      "copilot/o1*",
+      "copilot/o3*",
+      "copilot/o4*",
+      "openai/o1*",
+      "openai/o3*",
+      "openai/o4*"
+    ],
+    "robotics": [
+      "copilot/*robotics*",
+      "google/*robotics*",
+      "gemini/*robotics*"
+    ],
+    "small": [
+      "mini"
+    ],
+    "small-agent": [
+      "haiku",
+      "gpt-5-mini",
+      "gemini-flash"
+    ],
+    "sonnet": [
+      "copilot/*sonnet*",
+      "anthropic/*sonnet*"
+    ],
+    "sonnet-6x": [
+      "copilot/*sonnet-4.5*",
+      "copilot/*sonnet-4.6*",
+      "copilot/*sonnet-5*",
+      "copilot/*sonnet-4-5-*",
+      "anthropic/*sonnet-4-5-*",
+      "copilot/*sonnet-4-6*",
+      "anthropic/*sonnet-4-6*",
+      "anthropic/*sonnet-5*"
+    ],
+    "summarization": [
+      "haiku",
+      "gpt-5-mini",
+      "gemini-flash-lite",
+      "mini"
+    ],
+    "veo": [
+      "google/veo*",
+      "gemini/veo*"
+    ],
+    "vision": [
+      "copilot/gemini-*image*",
+      "google/gemini-*image*",
+      "gemini/gemini-*image*",
+      "copilot/gemini-*flash*",
+      "google/gemini-*flash*",
+      "gemini/gemini-*flash*"
+    ]
+  },
+  "maxAiCredits": 1000,
+  "maxRuns": 500,
+  "maxCacheMisses": 5,
+  "enableTokenSteering": true,
+  "enableApiProxy": true,
+  "anthropicAutoCache": false,
+  "geminiApiTarget": "generativelanguage.googleapis.com",
+  "agentTimeout": 20,
+  "rateLimitConfig": {
+    "enabled": false,
+    "rpm": 0,
+    "rph": 0,
+    "bytesPm": 0
+  }
+}
