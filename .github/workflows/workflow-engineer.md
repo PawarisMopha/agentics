@@ -3,7 +3,7 @@ description: ผู้ช่วย AI สำหรับเขียนโค้
 engine:
   id: agy
   version: "1.3.6"
-  model: gemini-2.5-flash
+  model: gemini-3.6-flash
 
 network:
   allowed:
