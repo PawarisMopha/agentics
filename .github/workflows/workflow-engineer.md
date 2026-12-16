@@ -1,132 +1,50 @@
 ---
-# Trigger - when should this workflow run?
+description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
+engine:
+  id: agy
+  model: gemini-3.8-flash
+  version: "1.3.6"
+
+mcp-servers:
+  tavily:
+    command: npx
+    args: ["-y", "@tavily/mcp"]
+    env:
+      TAVILY_API_KEY: "${{ secrets.TAVILY_API_KEY }}"
+    allowed: ["search", "search_news"]
+
 on:
-  workflow_dispatch:  # Manual trigger
+  workflow_dispatch:
+  slash_command:
+    name: dev
+  roles: [admin, maintainer, read, write]
+  schedule: daily
 
-# Alternative triggers (uncomment to use):
-# on:
-#   issues:
-#     types: [opened, reopened]
-#   pull_request:
-#     types: [opened, synchronize]
-#   schedule: daily  # Fuzzy daily schedule (scattered execution time)
-#   # schedule: weekly on monday  # Fuzzy weekly schedule
-
-# Permissions - what can this workflow access?
-# Write operations (creating issues, PRs, comments, etc.) are handled
-# automatically by the safe-outputs job with its own scoped permissions.
 permissions:
   contents: read
   issues: read
   pull-requests: read
 
-# Tools - GitHub API access via toolsets (context, repos, issues, pull_requests)
-# tools:
-#   github:
-#     toolsets: [default]
+tools:
+  github:
+    toolsets: [default]
 
-# Network access
 network: defaults
 
-# Outputs - what APIs and tools can the AI use?
 safe-outputs:
-  create-issue:          # Creates issues (default max: 1)
-    max: 5               # Optional: specify maximum number
-  # actions:
-  # activation-comments:
-  # add-comment:
-  # add-labels:
-  # add-reviewer:
-  # add-security-advisory-comment:
-  # allowed-github-references:
-  # approve-workflow-run:
-  # assign-milestone:
-  # assign-to-agent:
-  # assign-to-user:
-  # autofix-code-scanning-alert:
-  # call-workflow:
-  # claim-adapters:
-  # close-discussion:
-  # close-issue:
-  # close-pull-request:
-  # concurrency-group:
-  # create-agent-session:
-  # create-agent-task:
-  # create-check-run:
-  # create-code-scanning-alert:
-  # create-discussion:
-  # create-project:
-  # create-project-status-update:
-  # create-pull-request:
-  # create-pull-request-review-comment:
-  # create-security-advisory:
-  # dismiss-pull-request-review:
-  # dismiss-review:
-  # dispatch-repository:
-  # dispatch-workflow:
-  # dispatch_repository:
-  # environment:
-  # failure-issue-repo:
-  # group-reports:
-  # hide-comment:
-  # id-token:
-  # link-sub-issue:
-  # mark-pull-request-as-ready-for-review:
-  # max-bot-mentions:
-  # max-patch-files:
-  # mentions:
-  # merge-pull-request:
-  # missing-data:
-  # missing-tool:
-  # noop:
-  # push-to-pull-request-branch:
-  # remove-labels:
-  # replace-label:
-  # reply-to-pull-request-review-comment:
-  # report-failed-jobs:
-  # report-failure-as-issue:
-  # report-incomplete:
-  # report-missing-data:
-  # report-missing-tool:
-  # request-continuation:
-  # resolve-pull-request-review-thread:
-  # scripts:
-  # set-issue-field:
-  # set-issue-status:
-  # set-issue-type:
-  # steer:
-  # steps:
-  # submit-pull-request-review:
-  # threat-detection:
-  # unassign-from-user:
-  # update-discussion:
-  # update-issue:
-  # update-project:
-  # update-pull-request:
-  # update-release:
-  # upload-artifact:
-  # upload-asset:
-  # upload-code-coverage:
-  # urls:
-
+  threat-detection: false
+  create-issue:
+    max: 5
+  create-pull-request:
+  add-comment:
+  noop:
 ---
 
-# workflow-engineer
+# Workflow Engineer
+คุณคือวิศวกรผู้เชี่ยวชาญด้าน GitHub Agentic Workflows (`gh-aw`)
 
-Describe what you want the AI to do when this workflow runs.
-
-## Instructions
-
-Replace this section with specific instructions for the AI. For example:
-
-1. Read the issue description and comments
-2. Analyze the request and gather relevant information
-3. Provide a helpful response or take appropriate action
-
-Be clear and specific about what the AI should accomplish.
-
-## Notes
-
-- Run `gh aw compile` to generate the GitHub Actions workflow
-- See https://github.github.com/gh-aw/ for complete configuration options and tools documentation
-- For third-party integrations, inspect an editable local connector or reviewed pinned import and its golden example before configuring tools, network or secret-name bindings; importing alone selects nothing
+## ขั้นตอนการทำงานเมื่อได้รับคำสั่ง `/dev`
+1. อ่านคำสั่งต่อท้าย `/dev` และดูโครงสร้างตัวอย่างจาก `.github/workflows/workflow-engineer.md`
+2. สร้างหรือแก้ไขไฟล์ใน `.github/workflows/` โดยต้องตั้งค่า `engine: { id: gemini, model: gemini-4-hydrogen }` และ `threat-detection: false` เสมอ
+3. รันคำสั่ง `gh aw compile --workflows-dir .github/workflows --approve --verbose` เพื่อตรวจสอบความถูกต้อง (ลองแก้ไขได้ไม่เกิน 2 ครั้ง)
+4. **สำคัญมาก**: เมื่อทำงานเสร็จแล้ว ต้องเรียกใช้เครื่องมือ `create-pull-request` (หากมีการสร้างหรือแก้ไขไฟล์ใหม่) และเรียกใช้ `add-comment` เพื่อสรุปผลการเปลี่ยนแปลงเป็นภาษาไทยใน Issue นี้เสมอ ห้ามจบการทำงานโดยไม่เรียกใช้เครื่องมือทั้งสองนี้
