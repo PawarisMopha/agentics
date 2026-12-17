@@ -1,9 +1,36 @@
 ---
-description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
+description: ผู้ช่วย AI สำหรับเขียนโค้ด รับคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
+on:
+  workflow_dispatch:
+    inputs:
+      issue_url:
+        description: "Issue URL"
+        required: false
+        type: string
+      task:
+        description: "คำสั่งหรือสิ่งที่ต้องการให้ Workflow Engineer ดำเนินการ"
+        required: false
+        type: string
+  slash_command:
+    name: dev
+  roles: [admin, maintainer, write]
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+  copilot-requests: write
 engine:
   id: copilot
-  version: default
   model: router
+safe-outputs:
+  threat-detection: false
+  create-issue:
+    max: 5
+  add-comment:
+  create-pull-request:
+    if-no-changes: "warn"
+    protected-files: fallback-to-issue
+  noop:
 
 network:
   allowed:
@@ -13,6 +40,7 @@ network:
     - https://googleapis.com
     - https://generativelanguage.googleapis.com
     - https://aistudio.google.com
+    - https://mcp.tavily.com
 
 mcp-servers:
   tavily:
@@ -21,25 +49,8 @@ mcp-servers:
       Authorization: "Bearer ${{ secrets.TAVILY_API_KEY }}"
     allowed: ["tavily_search", "tavily_extract"]
 
-on:
-  workflow_dispatch:
-    inputs:
-      task:
-        description: "คำสั่งหรือสิ่งที่ต้องการให้ Workflow Engineer ดำเนินการ"
-        required: false
-        type: string
-  slash_command:
-    name: dev
-  roles: [admin, maintainer, write]
-
 concurrency:
   job-discriminator: ${{ github.event.issue.number || github.event.pull_request.number || github.run_id }}
-
-permissions:
-  contents: read
-  issues: read
-  pull-requests: read
-  copilot-requests: write
 
 steps:
   - name: Checkout repository
@@ -58,16 +69,6 @@ tools:
     toolsets: [default]
   edit: true
   bash: true
-
-safe-outputs:
-  threat-detection: false
-  create-issue:
-    max: 5
-  create-pull-request:
-    if-no-changes: "warn"
-    protected-files: fallback-to-issue
-  add-comment:
-  noop:
 ---
 
 # Workflow Engineer
