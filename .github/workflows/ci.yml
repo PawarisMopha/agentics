@@ -5,27 +5,36 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   install-gh-aw:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Test Repo Assist guards
         run: python3 -m unittest discover -s tests -p 'test_repo_assist_*.py'
       - name: Install gh-aw
         run: gh extension install github/gh-aw
-        env: 
+        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Verify gh-aw installation
         run: gh aw --version
-        env: 
+        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Compile workflows in .github/workflows
         run: gh aw compile --verbose
-        env: 
+        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Compile workflows in workflows directory
-        run: gh aw compile --workflows-dir workflows --verbose
-        env: 
+        run: gh aw compile --dir workflows --verbose
+        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

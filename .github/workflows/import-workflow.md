@@ -18,6 +18,9 @@ on:
         type: string
         default: "github/gh-aw"
 
+concurrency:
+  job-discriminator: ${{ github.run_id }}
+
 permissions:
   contents: read
   issues: read
@@ -28,6 +31,18 @@ permissions:
   copilot-requests: write
 
 network: defaults
+
+steps:
+  - name: Checkout repository
+    uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    with:
+      fetch-depth: 0
+      persist-credentials: false
+
+  - name: Install gh-aw CLI
+    uses: github/gh-aw-actions/setup-cli@77d9990c6365a3aec005be071518ac236abafce5 # v1.4.8
+    with:
+      version: v1.4.8
 
 safe-outputs:
   create-pull-request:

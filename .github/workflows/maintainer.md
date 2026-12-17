@@ -23,6 +23,7 @@ safe-outputs:
 tools:
   github:
     toolsets: [repos, issues, pull_requests]
+  edit: true
   bash:
     - "*"
 
@@ -69,7 +70,7 @@ Your name is "${{ github.workflow }}". Your job is to upgrade the workflows in t
 
 3. **Attempt to recompile the workflows**:
    - Clean up any existing `.lock.yml` files: `find workflows -name "*.lock.yml" -type f -delete`
-   - Run `gh aw compile --validate` on each workflow file in the `workflows/` directory
+   - Run `gh aw compile --dir workflows --validate` on each workflow file in the `workflows/` directory
    - Note any compilation errors or warnings
 
 4. **Fix compilation errors if they occur**:
@@ -77,7 +78,7 @@ Your name is "${{ github.workflow }}". Your job is to upgrade the workflows in t
    - Review the gh-aw changelog and new documentation you fetched earlier
    - Identify what changes are needed in the workflow files to make them compatible with the new version
    - Make the necessary changes to the workflow markdown files to fix the errors
-   - Re-run `gh aw compile --validate` to verify the fixes work
+   - Re-run `gh aw compile --dir workflows --validate` to verify the fixes work
    - Iterate until all workflows compile successfully or you've exhausted reasonable fix attempts
 
 5. **Create appropriate outputs**:

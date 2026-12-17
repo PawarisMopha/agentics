@@ -2,6 +2,7 @@
 description: Daily automated link checker that finds and fixes broken links in documentation files
 on:
   schedule: daily on weekdays
+  workflow_dispatch:
 permissions:
   contents: read
   issues: read
@@ -23,61 +24,80 @@ steps:
   - name: Check and test all documentation links
     id: link-check
     run: |
+      mkdir -p /tmp/gh-aw/agent
       echo "# Link Check Results" > /tmp/gh-aw/agent/link-check-results.md
       echo "" >> /tmp/gh-aw/agent/link-check-results.md
-      
+
       # Find all markdown files in docs directory and README
       echo "Finding all markdown files..."
-      MARKDOWN_FILES=$(find docs README.md -type f -name "*.md" 2>/dev/null || echo "")
-      
-      if [ -z "$MARKDOWN_FILES" ]; then
+      mapfile -t MARKDOWN_FILES < <(find docs README.md -type f -name "*.md" 2>/dev/null | sort)
+
+      if [ ${#MARKDOWN_FILES[@]} -eq 0 ]; then
         echo "No markdown files found"
-        echo "no_files=true" >> $GITHUB_OUTPUT
+        echo "no_files=true" >> "$GITHUB_OUTPUT"
         exit 0
       fi
-      
-      # Extract all links from markdown files
+
+      # Extract all HTTP(S) links cleanly from markdown files
       echo "## Links Found" >> /tmp/gh-aw/agent/link-check-results.md
       echo "" >> /tmp/gh-aw/agent/link-check-results.md
-      
-      # Use grep to find markdown links and HTTP(S) URLs
-      for file in $MARKDOWN_FILES; do
-        echo "Checking $file..."
-        # Extract markdown links [text](url)
-        grep -oP '\[([^\]]+)\]\(([^\)]+)\)' "$file" | grep -oP '\(([^\)]+)\)' | tr -d '()' >> /tmp/gh-aw/agent/all-links.txt 2>/dev/null || true
-        # Extract plain HTTP(S) URLs
-        grep -oP 'https?://[^\s<>"]+' "$file" >> /tmp/gh-aw/agent/all-links.txt 2>/dev/null || true
-      done
-      
-      # Remove duplicates and sort
-      if [ -f /tmp/gh-aw/agent/all-links.txt ]; then
-        sort -u /tmp/gh-aw/agent/all-links.txt > /tmp/gh-aw/agent/unique-links.txt
+
+      python3 - "${MARKDOWN_FILES[@]}" > /tmp/gh-aw/agent/unique-links.txt <<'PYEOF'
+      import re
+      import sys
+
+      md_link_re = re.compile(r'\[[^\]]*\]\((https?://[^\s<>"\)]+(?:\([^\s<>"\)]*\)[^\s<>"\)]*)*)(?:\s+"[^"]*")?\)')
+      bare_url_re = re.compile(r'https?://[^\s<>"{}|\\^`\[\]]+')
+
+      urls = set()
+      for path in sys.argv[1:]:
+          try:
+              with open(path, 'r', encoding='utf-8', errors='replace') as fh:
+                  text = fh.read()
+          except OSError:
+              continue
+
+          def collect_md(m):
+              urls.add(m.group(1))
+              return ' '
+
+          stripped = md_link_re.sub(collect_md, text)
+          for raw in bare_url_re.findall(stripped):
+              while raw and raw[-1] in '.,;:!?\'")':
+                  if raw[-1] == ')' and raw.count('(') >= raw.count(')'):
+                      break
+                  raw = raw[:-1]
+              if raw.startswith(('http://', 'https://')):
+                  urls.add(raw)
+
+      for u in sorted(urls):
+          print(u)
+      PYEOF
+
+      if [ -s /tmp/gh-aw/agent/unique-links.txt ]; then
         LINK_COUNT=$(wc -l < /tmp/gh-aw/agent/unique-links.txt)
         echo "Found $LINK_COUNT unique links" >> /tmp/gh-aw/agent/link-check-results.md
         echo "" >> /tmp/gh-aw/agent/link-check-results.md
       else
         echo "No links found" >> /tmp/gh-aw/agent/link-check-results.md
-        echo "no_links=true" >> $GITHUB_OUTPUT
+        echo "no_links=true" >> "$GITHUB_OUTPUT"
         exit 0
       fi
-      
+
       # Test each link
       echo "## Link Test Results" >> /tmp/gh-aw/agent/link-check-results.md
       echo "" >> /tmp/gh-aw/agent/link-check-results.md
       echo "Testing links..." >> /tmp/gh-aw/agent/link-check-results.md
-      
+
       BROKEN_COUNT=0
       WORKING_COUNT=0
-      
+
       while IFS= read -r url; do
-        # Skip relative links and anchors
-        if [[ "$url" == "#"* ]] || [[ "$url" != "http"* ]]; then
-          continue
-        fi
-        
+        [ -z "$url" ] && continue
+
         # Test the link with curl
-        HTTP_CODE=$(curl -L -s -o /dev/null -w "%{http_code}" --max-time 10 "$url" 2>/dev/null || echo "000")
-        
+        HTTP_CODE=$(curl -L -s -A "Mozilla/5.0 (compatible; gh-aw-link-checker/1.0)" --retry 2 --retry-delay 1 -o /dev/null -w "%{http_code}" --max-time 10 "$url" 2>/dev/null || echo "000")
+
         if [[ "$HTTP_CODE" =~ ^2 ]] || [[ "$HTTP_CODE" =~ ^3 ]]; then
           WORKING_COUNT=$((WORKING_COUNT + 1))
           echo "✅ $url (HTTP $HTTP_CODE)" >> /tmp/gh-aw/agent/link-check-results.md
@@ -86,14 +106,14 @@ steps:
           echo "❌ $url (HTTP $HTTP_CODE)" >> /tmp/gh-aw/agent/link-check-results.md
         fi
       done < /tmp/gh-aw/agent/unique-links.txt
-      
+
       echo "" >> /tmp/gh-aw/agent/link-check-results.md
       echo "**Summary:** $WORKING_COUNT working, $BROKEN_COUNT broken" >> /tmp/gh-aw/agent/link-check-results.md
-      
+
       # Output results
-      echo "broken_count=$BROKEN_COUNT" >> $GITHUB_OUTPUT
-      echo "working_count=$WORKING_COUNT" >> $GITHUB_OUTPUT
-      
+      echo "broken_count=$BROKEN_COUNT" >> "$GITHUB_OUTPUT"
+      echo "working_count=$WORKING_COUNT" >> "$GITHUB_OUTPUT"
+
       cat /tmp/gh-aw/agent/link-check-results.md
     shell: bash
 
@@ -101,6 +121,7 @@ tools:
   github:
     toolsets: [default]
   cache-memory: true
+  edit: true
   bash: true
 
 safe-outputs:

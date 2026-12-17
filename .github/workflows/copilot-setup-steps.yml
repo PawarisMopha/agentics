@@ -15,6 +15,6 @@ jobs:
       with:
         persist-credentials: false
     - name: Install gh-aw extension
-      uses: github/gh-aw-actions/setup-cli@49459c75b37a0b82b4ecb15e1079972cc3353bc9 # v0.88.3
+      uses: github/gh-aw-actions/setup-cli@77d9990c6365a3aec005be071518ac236abafce5 # v1.4.8
       with:
-        version: v0.88.3
+        version: v1.4.8

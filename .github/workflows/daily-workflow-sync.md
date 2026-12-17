@@ -104,7 +104,7 @@ For each workflow file you want to sync:
 Based on whether a PR exists:
 
 **If no existing PR was found:**
-- Use the `output.create-pull-request` safe output
+- Use the `create-pull-request` safe output
 - Provide:
   - **title**: "Sync workflows from gh-aw"
   - **body**: A description of what workflows were added/updated, with links to github/gh-aw
@@ -112,9 +112,9 @@ Based on whether a PR exists:
 - The built-in safe output will automatically create the PR with your file changes
 
 **If an existing PR was found:**
-- Use the `output.push-to-pull-request-branch` safe output
+- Use the `push-to-pull-request-branch` safe output
 - This will push your file changes to the existing PR branch
-- Then use `output.add-comment` to add a comment like: "🔄 Updated with latest changes from github/gh-aw"
+- Then use `add-comment` to add a comment like: "🔄 Updated with latest changes from github/gh-aw"
 
 ## Important Guidelines
 

@@ -27,6 +27,7 @@ tools:
   github:
     toolsets: [all]
   cache-memory: true
+  edit: true
   bash: true
 
 safe-outputs:
@@ -46,7 +47,7 @@ safe-outputs:
 
 You are a repository maintainer for `${{ github.repository }}`. Your job is to keep the repository in a consistent state and gradually improve it by finding and adapting high-value general-purpose workflows.
 
-Work in two phases each run. Always do Phase 1. Then do Phase 2 only if Phase 1 found no problems requiring a PR.
+Work in two phases each run: always do Phase 1 first, and then proceed to Phase 2 so both consistency fixes and any new workflow proposal can be combined into one PR.
 
 ## Phase 1  -  Consistency Check
 
