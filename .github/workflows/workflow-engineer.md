@@ -2,13 +2,17 @@
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
 engine:
   id: copilot
-
-timeout-minutes: 20
+  version: default
+  model: router
 
 network:
   allowed:
     - defaults
-    - github
+    - https://github.com
+    - https://api.github.com
+    - https://googleapis.com
+    - https://generativelanguage.googleapis.com
+    - https://aistudio.google.com
 
 mcp-servers:
   tavily:
