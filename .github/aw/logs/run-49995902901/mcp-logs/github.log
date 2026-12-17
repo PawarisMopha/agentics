@@ -1,0 +1,14 @@
+[2026-12-17T06:55:33.124Z] [INFO] [difc] Guard policy: {"allow-only":{"min-integrity":"approved","repos":"public"}}
+[2026-12-17T06:55:33.246Z] [INFO] [difc] Loaded discovered WASM guard from file: 00-github-guard.wasm
+[2026-12-17T06:55:33.763Z] [WARN] [difc] FORCED REPOS=PUBLIC: workflow repo PawarisMopha/agentics is public or has invalid visibility — overriding allow-only scope to 'public' to prevent private data reads
+[2026-12-17T06:55:33.764Z] [INFO] [difc] Registered guard 'github'
+[2026-12-17T06:55:33.767Z] [DEBUG] [backend] GetOrLaunch called for server: github
+[2026-12-17T06:55:33.768Z] [INFO] [backend] Launching MCP backend server: server=github, command=docker, args=[run --rm -i -e NO_COLOR=... -e TERM=... -e PYTHONUNBUFFERED=... -e GITHUB_HOST=http... -e GITHUB_PERSONAL_ACCESS_TOKEN=ghs_... -e GITHUB_READ_ONLY=... -e GITHUB_TOOLSETS=cont... -e GITHUB_FEATURES=fiel... ghcr.io/github/github-mcp-server:v2.3.0]
+[2026-12-17T06:55:36.045Z] [INFO] [backend] [stderr] time=2026-12-17T06:55:36.042Z level=INFO msg="starting server" version=v2.3.0 host=https://github.com readOnly=true lockdownEnabled=false
+[2026-12-17T06:55:36.152Z] [INFO] [backend] [stderr] GitHub MCP Server running on stdio
+[2026-12-17T06:55:36.153Z] [INFO] [backend] [stderr] time=2026-12-17T06:55:36.152Z level=INFO msg="server run start"
+[2026-12-17T06:55:36.153Z] [INFO] [backend] [stderr] time=2026-12-17T06:55:36.152Z level=INFO msg="server connecting"
+[2026-12-17T06:55:36.153Z] [INFO] [backend] [stderr] time=2026-12-17T06:55:36.153Z level=INFO msg="server session connected" session_id=""
+[2026-12-17T06:55:36.155Z] [INFO] [backend] Successfully launched MCP backend server: server=github
+[2026-12-17T06:55:36.155Z] [INFO] [backend] Backend server info: name=github-mcp-server, version=v2.3.0
+[2026-12-17T06:55:36.203Z] [INFO] [backend] Successfully registered tools from github (took 2.435768443s)

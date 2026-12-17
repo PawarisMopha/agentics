@@ -1,0 +1,738 @@
+{
+  "timestamp": "2026-12-17T06:55:55.478Z",
+  "providers": {
+    "openai": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "anthropic": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "copilot": {
+      "configured": true,
+      "models": [
+        "claude-fable-5.1",
+        "claude-fable-5.2",
+        "claude-haiku-4.5",
+        "claude-haiku-5.5",
+        "claude-opus-5",
+        "claude-opus-5.5",
+        "claude-sonnet-5",
+        "claude-sonnet-5.5",
+        "copilot-search-a",
+        "copilot-search-b",
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo-0613",
+        "gpt-4",
+        "gpt-4-0613",
+        "gpt-4-o-preview",
+        "gpt-4.1",
+        "gpt-4.1-2025-04-14",
+        "gpt-41-copilot",
+        "gpt-4o",
+        "gpt-4o-2024-05-13",
+        "gpt-4o-2024-08-06",
+        "gpt-4o-2024-11-20",
+        "gpt-4o-mini",
+        "gpt-4o-mini-2024-07-18",
+        "gpt-5.6-luna",
+        "gpt-5.6-luna-free-auto",
+        "gpt-5.6-luna-utility",
+        "gpt-5.6-sol",
+        "gpt-6-astra",
+        "gpt-6-luna",
+        "gpt-6-luna-decisions",
+        "gpt-6-sol",
+        "gpt-6.1-sol",
+        "kimi-k3",
+        "kimi-k3.1-pro",
+        "mai-code-1.1-flash",
+        "mai-code-2",
+        "mai-code-2-flash",
+        "microsoft-decision-1-1",
+        "text-embedding-3-small",
+        "text-embedding-3-small-inference",
+        "text-embedding-ada-002"
+      ],
+      "model_metadata": [
+        {
+          "id": "claude-fable-5.1",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 10,
+              "output": 50,
+              "cachedInput": 0.25,
+              "cacheWrite": 12.5,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 10,
+              "output": 50,
+              "cachedInput": 0.25,
+              "cacheWrite": 12.5,
+              "threshold": 936000
+            }
+          }
+        },
+        {
+          "id": "claude-fable-5.2",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 8,
+              "output": 40,
+              "cachedInput": 0.2,
+              "cacheWrite": 10,
+              "threshold": 1000000
+            }
+          }
+        },
+        {
+          "id": "claude-haiku-4.5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/chat/completions",
+            "/v1/messages"
+          ],
+          "pricing": {
+            "default": {
+              "input": 1,
+              "output": 5,
+              "cachedInput": 0.1,
+              "cacheWrite": 1.25
+            }
+          }
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.1,
+              "output": 0.5,
+              "cachedInput": 0.01,
+              "cacheWrite": 0.12,
+              "threshold": 100000
+            },
+            "long_context": {
+              "input": 0.5,
+              "output": 2.5,
+              "cachedInput": 0.05,
+              "cacheWrite": 0.62,
+              "threshold": 936000
+            }
+          }
+        },
+        {
+          "id": "claude-opus-5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 5,
+              "output": 25,
+              "cachedInput": 0.5,
+              "cacheWrite": 6.25,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 5,
+              "output": 25,
+              "cachedInput": 0.5,
+              "cacheWrite": 6.25,
+              "threshold": 936000
+            }
+          }
+        },
+        {
+          "id": "claude-opus-5.5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 4,
+              "output": 20,
+              "cachedInput": 0.2,
+              "cacheWrite": 5,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 4,
+              "output": 20,
+              "cachedInput": 0.2,
+              "cacheWrite": 5,
+              "threshold": 1000000
+            }
+          }
+        },
+        {
+          "id": "claude-sonnet-5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.2,
+              "cacheWrite": 2.5,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.2,
+              "cacheWrite": 2.5,
+              "threshold": 936000
+            }
+          }
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/v1/messages",
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.1,
+              "cacheWrite": 2.5,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.1,
+              "cacheWrite": 2.5,
+              "threshold": 936000
+            }
+          }
+        },
+        {
+          "id": "copilot-search-a",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "completions",
+          "supported_endpoints": [
+            "/chat/completions"
+          ]
+        },
+        {
+          "id": "copilot-search-b",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "completions",
+          "supported_endpoints": [
+            "/chat/completions"
+          ]
+        },
+        {
+          "id": "gpt-3.5-turbo",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-3.5-turbo-0613",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "pricing": {
+            "default": {
+              "input": 2.5,
+              "output": 10,
+              "cachedInput": 1.25,
+              "cacheWrite": 0
+            }
+          }
+        },
+        {
+          "id": "gpt-4-0613",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "pricing": {
+            "default": {
+              "input": 2.5,
+              "output": 10,
+              "cachedInput": 1.25,
+              "cacheWrite": 0
+            }
+          }
+        },
+        {
+          "id": "gpt-4-o-preview",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4.1",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4.1-2025-04-14",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-41-copilot",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 8,
+              "cachedInput": 0.5,
+              "cacheWrite": 0
+            }
+          }
+        },
+        {
+          "id": "gpt-4o",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4o-2024-05-13",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4o-2024-08-06",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4o-2024-11-20",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4o-mini",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-4o-mini-2024-07-18",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "gpt-5.6-luna",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.2,
+              "output": 1.2,
+              "cachedInput": 0.02,
+              "cacheWrite": 0.25,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 0.4,
+              "output": 1.8,
+              "cachedInput": 0.04,
+              "cacheWrite": 0.5,
+              "threshold": 922000
+            }
+          }
+        },
+        {
+          "id": "gpt-5.6-luna-free-auto",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.2,
+              "output": 1.2,
+              "cachedInput": 0.02,
+              "cacheWrite": 0.25,
+              "threshold": 200000
+            },
+            "long_context": {
+              "input": 0.4,
+              "output": 1.8,
+              "cachedInput": 0.04,
+              "cacheWrite": 0.5,
+              "threshold": 922000
+            }
+          }
+        },
+        {
+          "id": "gpt-5.6-luna-utility",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ]
+        },
+        {
+          "id": "gpt-5.6-sol",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 4,
+              "output": 20,
+              "cachedInput": 0.4,
+              "cacheWrite": 5,
+              "threshold": 272000
+            },
+            "long_context": {
+              "input": 8,
+              "output": 30,
+              "cachedInput": 0.8,
+              "cacheWrite": 10,
+              "threshold": 922000
+            }
+          }
+        },
+        {
+          "id": "gpt-6-astra",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 10,
+              "output": 50,
+              "cachedInput": 1,
+              "cacheWrite": 12.5,
+              "threshold": 272000
+            },
+            "long_context": {
+              "input": 20,
+              "output": 75,
+              "cachedInput": 2,
+              "cacheWrite": 25,
+              "threshold": 1050000
+            }
+          }
+        },
+        {
+          "id": "gpt-6-luna",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.1,
+              "output": 0.5,
+              "cachedInput": 0.01,
+              "cacheWrite": 0.12,
+              "threshold": 272000
+            },
+            "long_context": {
+              "input": 0.2,
+              "output": 0.75,
+              "cachedInput": 0.02,
+              "cacheWrite": 0.25,
+              "threshold": 872000
+            }
+          }
+        },
+        {
+          "id": "gpt-6-luna-decisions",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "decisions",
+          "supported_endpoints": [
+            "/v1/decisions"
+          ]
+        },
+        {
+          "id": "gpt-6-sol",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.2,
+              "cacheWrite": 2.5,
+              "threshold": 272000
+            },
+            "long_context": {
+              "input": 4,
+              "output": 15,
+              "cachedInput": 0.4,
+              "cacheWrite": 5,
+              "threshold": 872000
+            }
+          }
+        },
+        {
+          "id": "gpt-6.1-sol",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.1,
+              "cacheWrite": 2.5,
+              "threshold": 272000
+            },
+            "long_context": {
+              "input": 4,
+              "output": 15,
+              "cachedInput": 0.2,
+              "cacheWrite": 5,
+              "threshold": 922000
+            }
+          }
+        },
+        {
+          "id": "kimi-k3",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "completions",
+          "supported_endpoints": [
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 3,
+              "output": 15,
+              "cachedInput": 0.3,
+              "cacheWrite": 0,
+              "threshold": 917504
+            }
+          }
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "completions",
+          "supported_endpoints": [
+            "/chat/completions"
+          ],
+          "pricing": {
+            "default": {
+              "input": 2,
+              "output": 10,
+              "cachedInput": 0.2,
+              "cacheWrite": 2,
+              "threshold": 917504
+            }
+          }
+        },
+        {
+          "id": "mai-code-1.1-flash",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.2,
+              "output": 1.2,
+              "cachedInput": 0.02,
+              "cacheWrite": 0.25,
+              "threshold": 128000
+            }
+          }
+        },
+        {
+          "id": "mai-code-2",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 1,
+              "output": 5,
+              "cachedInput": 0.05,
+              "cacheWrite": 0
+            }
+          }
+        },
+        {
+          "id": "mai-code-2-flash",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "supported_endpoints": [
+            "/responses",
+            "ws:/responses"
+          ],
+          "pricing": {
+            "default": {
+              "input": 0.1,
+              "output": 0.5,
+              "cachedInput": 0.01,
+              "cacheWrite": 0
+            }
+          }
+        },
+        {
+          "id": "microsoft-decision-1-1",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01",
+          "wire_api": "systemone",
+          "supported_endpoints": [
+            "/v1/systemone"
+          ]
+        },
+        {
+          "id": "text-embedding-3-small",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "text-embedding-3-small-inference",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        },
+        {
+          "id": "text-embedding-ada-002",
+          "source": "provider",
+          "observed_at": "2026-12-17T06:55:55.453Z",
+          "api_version": "2026-07-01"
+        }
+      ],
+      "target": "api.githubcopilot.com"
+    },
+    "gemini": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "vertex": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    },
+    "foundry": {
+      "configured": false,
+      "models": null,
+      "model_metadata": null,
+      "target": null
+    }
+  },
+  "model_aliases": {
+    "auto": [
+      "copilot/auto",
+      "large"
+    ],
+    "evals": [
+      "copilot/gpt-6-luna-decisions"
+    ]
+  }
+}

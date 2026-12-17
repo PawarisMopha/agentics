@@ -1,0 +1,35 @@
+﻿2026-12-17T06:54:30.4179665Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:54:30.4180452Z with:
+2026-12-17T06:54:30.4184685Z   github-token: ***
+2026-12-17T06:54:30.4186813Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'restore_aic_scan_cache.cjs'));
+await main();
+
+2026-12-17T06:54:30.4188994Z   debug: false
+2026-12-17T06:54:30.4189432Z   user-agent: actions/github-script
+2026-12-17T06:54:30.4189971Z   result-encoding: json
+2026-12-17T06:54:30.4190409Z   retries: 0
+2026-12-17T06:54:30.4190858Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:54:30.4191420Z env:
+2026-12-17T06:54:30.4191819Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:54:30.4192332Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:54:30.4192820Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:54:30.4193347Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:54:30.4194951Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:54:30.4196327Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:54:30.4196819Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:54:30.4197301Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:54:30.4197830Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:54:30.4198426Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:54:30.4199117Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-17T06:54:30.4199624Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:54:30.4201243Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-17T06:54:30.4202158Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:54:30.4202854Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aa7f68d6f2a63893
+2026-12-17T06:54:30.4203709Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490470140
+2026-12-17T06:54:30.4204292Z   GH_AW_HAS_SLASH_COMMAND: true
+2026-12-17T06:54:30.4204797Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-17T06:54:30.4205279Z ##[endgroup]

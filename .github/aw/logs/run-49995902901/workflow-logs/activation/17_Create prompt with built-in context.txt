@@ -1,0 +1,89 @@
+﻿2026-12-17T06:54:33.9557998Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:54:33.9559397Z with:
+2026-12-17T06:54:33.9559916Z   github-token: no-authentication
+2026-12-17T06:54:33.9563746Z   script: const { setupPromptGlobals } = require(process.env.GH_AW_ACTIONS_DIR + '/setup_prompt_globals.cjs');
+setupPromptGlobals(core, context);
+const { main } = require(process.env.GH_AW_ACTIONS_DIR + '/create_prompt.cjs');
+await main(core);
+
+2026-12-17T06:54:33.9567447Z   debug: false
+2026-12-17T06:54:33.9568052Z   user-agent: actions/github-script
+2026-12-17T06:54:33.9568862Z   result-encoding: json
+2026-12-17T06:54:33.9569479Z   retries: 0
+2026-12-17T06:54:33.9570118Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:54:33.9571021Z env:
+2026-12-17T06:54:33.9571523Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:54:33.9572303Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:54:33.9573033Z   GH_AW_OTEL_METRICS: 
+2026-12-17T06:54:33.9573893Z   OTEL_SERVICE_NAME: 
+2026-12-17T06:54:33.9574532Z   OTEL_RESOURCE_ATTRIBUTES: 
+2026-12-17T06:54:33.9575306Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:54:33.9576030Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:54:33.9576708Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:54:33.9577423Z   GH_AW_OTLP_ENDPOINTS: 
+2026-12-17T06:54:33.9578077Z   GH_AW_OTLP_IF_MISSING: 
+2026-12-17T06:54:33.9578760Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-17T06:54:33.9579529Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:54:33.9617910Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-17T06:54:33.9619637Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:54:33.9620801Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aa7f68d6f2a63893
+2026-12-17T06:54:33.9621806Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490470140
+2026-12-17T06:54:33.9622878Z   GH_AW_ACTIONS_DIR: /home/runner/work/_temp/gh-aw/actions
+2026-12-17T06:54:33.9624091Z   GH_AW_EXPR_0FB38B2A: false
+2026-12-17T06:54:33.9625021Z   GH_AW_EXPR_76DF9333: false
+2026-12-17T06:54:33.9625662Z   GH_AW_EXPR_77C1A4D2: 
+2026-12-17T06:54:33.9626254Z   GH_AW_EXPR_7C248226: false
+2026-12-17T06:54:33.9626890Z   GH_AW_EXPR_C19C384F: false
+2026-12-17T06:54:33.9627573Z   GH_AW_GITHUB_ACTOR: PawarisMopha
+2026-12-17T06:54:33.9628332Z   GH_AW_GITHUB_EVENT_INPUTS_TASK: 
+2026-12-17T06:54:33.9629174Z   GH_AW_GITHUB_REPOSITORY: PawarisMopha/agentics
+2026-12-17T06:54:33.9630071Z   GH_AW_GITHUB_RUN_ID: 49995902901
+2026-12-17T06:54:33.9631029Z   GH_AW_GITHUB_WORKSPACE: /home/runner/work/agentics/agentics
+2026-12-17T06:54:33.9632369Z   GH_AW_PROMPT: /home/runner/work/_temp/gh-aw/aw-prompts/prompt.txt
+2026-12-17T06:54:33.9641949Z   GH_AW_PROMPT_CONFIG: {"items":[{"content_env":"GH_AW_PROMPT_CONTENT_0000"},{"file":"xpia.md"},{"file":"temp_folder_prompt.md"},{"file":"markdown.md"},{"file":"safe_outputs_mcp_transport_prompt.md"},{"file":"safe_outputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0001"},{"file":"safe_outputs_create_pull_request.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0002"},{"file":"mcp_cli_tools_with_safeoutputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0003"},{"file":"github_mcp_tools_with_safeoutputs_prompt.md"},{"content_env":"GH_AW_PROMPT_CONTENT_0004"},{"author_file":".github/workflows/workflow-engineer.md"}],"system_item_count":13,"author_expressions":{"github.event.inputs.task":"GH_AW_GITHUB_EVENT_INPUTS_TASK"}}
+2026-12-17T06:54:33.9651511Z   GH_AW_PROMPT_CONTENT_0000: <system>
+
+2026-12-17T06:54:33.9707291Z   GH_AW_PROMPT_CONTENT_0001: <safe-output-tools>
+Tools: add_comment, create_issue(max:5), create_pull_request, report_missing_tool, report_missing_data, report_incomplete, noop(max:2)
+
+2026-12-17T06:54:33.9710339Z   GH_AW_PROMPT_CONTENT_0002: </safe-output-tools>
+
+2026-12-17T06:54:33.9856831Z   GH_AW_PROMPT_CONTENT_0003: <github-context>
+{{#if __GH_AW_GITHUB_ACTOR__ }}
+- **actor**: __GH_AW_GITHUB_ACTOR__
+{{/if}}
+{{#if __GH_AW_GITHUB_REPOSITORY__ }}
+- **repository**: __GH_AW_GITHUB_REPOSITORY__
+{{/if}}
+{{#if __GH_AW_GITHUB_WORKSPACE__ }}
+- **workspace**: __GH_AW_GITHUB_WORKSPACE__
+{{/if}}
+{{#if __GH_AW_EXPR_7C248226__ }}
+- **issue-number**: #__GH_AW_EXPR_7C248226__
+{{/if}}
+{{#if __GH_AW_EXPR_0FB38B2A__ }}
+- Issue planning status context is available from the triggering event or inherited workflow context.
+- Status events may be repeated, stale, or out of order. Fetch the issue before acting on its latest status; do not infer deduplication from this context.
+- Issue search supports status qualifiers but may omit status details. Hydrate matches with `issue_read` (`get`) when status details are needed; never infer returned status from the search qualifier.
+{{/if}}
+{{#if __GH_AW_EXPR_C19C384F__ }}
+- **discussion-number**: #__GH_AW_EXPR_C19C384F__
+{{/if}}
+{{#if __GH_AW_EXPR_76DF9333__ }}
+- **pull-request-number**: #__GH_AW_EXPR_76DF9333__
+{{/if}}
+{{#if __GH_AW_EXPR_77C1A4D2__ }}
+- **comment-id**: __GH_AW_EXPR_77C1A4D2__
+{{/if}}
+{{#if __GH_AW_GITHUB_RUN_ID__ }}
+- **workflow-run-id**: __GH_AW_GITHUB_RUN_ID__
+{{/if}}
+</github-context>
+
+
+2026-12-17T06:54:33.9874745Z   GH_AW_PROMPT_CONTENT_0004: </system>
+
+2026-12-17T06:54:33.9883191Z   GH_AW_PROMPT_ENV: ["GH_AW_ACTIONS_DIR","GH_AW_EXPR_0FB38B2A","GH_AW_EXPR_76DF9333","GH_AW_EXPR_77C1A4D2","GH_AW_EXPR_7C248226","GH_AW_EXPR_C19C384F","GH_AW_GITHUB_ACTOR","GH_AW_GITHUB_EVENT_INPUTS_TASK","GH_AW_GITHUB_REPOSITORY","GH_AW_GITHUB_RUN_ID","GH_AW_GITHUB_WORKSPACE","GH_AW_PROMPT","GH_AW_PROMPT_CONFIG","GH_AW_PROMPT_CONTENT_0000","GH_AW_PROMPT_CONTENT_0001","GH_AW_PROMPT_CONTENT_0002","GH_AW_PROMPT_CONTENT_0003","GH_AW_PROMPT_CONTENT_0004","GH_AW_SAFE_OUTPUTS"]
+2026-12-17T06:54:33.9890772Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-17T06:54:33.9892051Z ##[endgroup]
+2026-12-17T06:54:34.1477934Z Created prompt at /home/runner/work/_temp/gh-aw/aw-prompts/prompt.txt (20402 bytes)

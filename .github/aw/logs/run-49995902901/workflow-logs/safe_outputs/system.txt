@@ -1,0 +1,9 @@
+2026-12-17T06:56:13.4450000Z Evaluating safe_outputs.if
+2026-12-17T06:56:13.4450000Z Evaluating: ((!cancelled()) && (needs.agent.result != 'skipped'))
+2026-12-17T06:56:13.4450000Z Expanded: (!false && ('failure' != 'skipped'))
+2026-12-17T06:56:13.4450000Z Result: true
+2026-12-17T06:56:13.4470000Z Requested labels: ubuntu-latest
+2026-12-17T06:56:13.4470000Z Job defined at: PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main
+2026-12-17T06:56:13.4470000Z Waiting for a runner to pick up this job...
+2026-12-17T06:56:13.6290000Z Job is about to start running on the hosted runner: GitHub Actions 1000019607
+2026-12-17T06:56:13.6270000Z Job is waiting for a hosted runner to come online.

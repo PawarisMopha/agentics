@@ -1,0 +1,66 @@
+﻿2026-12-17T06:54:30.2235631Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:54:30.2236427Z with:
+2026-12-17T06:54:30.2238498Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_aw_info.cjs'));
+await main(core, context);
+
+2026-12-17T06:54:30.2244479Z   github-token: ***
+2026-12-17T06:54:30.2244928Z   debug: false
+2026-12-17T06:54:30.2245379Z   user-agent: actions/github-script
+2026-12-17T06:54:30.2245915Z   result-encoding: json
+2026-12-17T06:54:30.2246360Z   retries: 0
+2026-12-17T06:54:30.2246817Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:54:30.2247389Z env:
+2026-12-17T06:54:30.2247796Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:54:30.2248316Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:54:30.2248814Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:54:30.2249359Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:54:30.2250763Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:54:30.2252146Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:54:30.2253289Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:54:30.2254121Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:54:30.2254686Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:54:30.2255277Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:54:30.2255793Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-17T06:54:30.2256304Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:54:30.2256987Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-17T06:54:30.2257838Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:54:30.2258518Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aa7f68d6f2a63893
+2026-12-17T06:54:30.2259137Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490470140
+2026-12-17T06:54:30.2259697Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-17T06:54:30.2260416Z   GH_AW_INFO_ENGINE_NAME: GitHub Copilot CLI
+2026-12-17T06:54:30.2260971Z   GH_AW_INFO_MODEL: auto
+2026-12-17T06:54:30.2261437Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-17T06:54:30.2261929Z   GH_AW_INFO_AGENT_VERSION: 1.0.115
+2026-12-17T06:54:30.2262449Z   GH_AW_INFO_CLI_VERSION: v1.4.8
+2026-12-17T06:54:30.2262994Z   GH_AW_INFO_WORKFLOW_NAME: Workflow Engineer
+2026-12-17T06:54:30.2264187Z   GH_AW_INFO_WORKFLOW_ID: PawarisMopha/agentics/.github/workflows/workflow-engineer.lock.yml@refs/heads/main
+2026-12-17T06:54:30.2265262Z   GH_AW_INFO_WORKFLOW_SHA: 3862cb9f9cb5b2357ee8bd2128dcdd654016fe08
+2026-12-17T06:54:30.2265947Z   GH_AW_INFO_EXPERIMENTAL: false
+2026-12-17T06:54:30.2266486Z   GH_AW_INFO_SUPPORTS_TOOLS_ALLOWLIST: true
+2026-12-17T06:54:30.2267121Z   GH_AW_INFO_STAGED: false
+2026-12-17T06:54:30.2267649Z   GH_AW_INFO_ALLOWED_DOMAINS: ["defaults","github"]
+2026-12-17T06:54:30.2268250Z   GH_AW_INFO_FIREWALL_ENABLED: true
+2026-12-17T06:54:30.2268772Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-17T06:54:30.2269277Z   GH_AW_INFO_AWMG_VERSION: 
+2026-12-17T06:54:30.2269769Z   GH_AW_INFO_FIREWALL_TYPE: squid
+2026-12-17T06:54:30.2270278Z   GH_AW_INFO_AGENT_RUNTIME: 
+2026-12-17T06:54:30.2270787Z   GH_AW_INFO_ENGINE_HARNESS: copilot-cli
+2026-12-17T06:54:30.2271853Z   GH_AW_INFO_MODEL_CONFIG: {"routing":{"enabled":true,"goal":"cost","mode":"auto"},"models":{"allowed":[],"blocked":[]},"max_ai_credits_source":"default"}
+2026-12-17T06:54:30.2272923Z   GH_AW_INFO_MAX_AI_CREDITS: 1000
+2026-12-17T06:54:30.2273619Z   GH_AW_COMPILED_STRICT: true
+2026-12-17T06:54:30.2274105Z ##[endgroup]
+2026-12-17T06:54:30.3777084Z Starting context variable validation...
+2026-12-17T06:54:30.3784505Z ✓ github.event.repository.id is valid: 1446832947
+2026-12-17T06:54:30.3789059Z ✓ github.event.sender.id is valid: 251288879
+2026-12-17T06:54:30.3792369Z Validated 2 context variables
+2026-12-17T06:54:30.3796237Z ✅ All context variables validated successfully
+2026-12-17T06:54:30.3854698Z Lockdown mode not explicitly enabled, skipping validation
+2026-12-17T06:54:30.3858670Z Repository visibility: unknown
+2026-12-17T06:54:30.3861973Z Compiled with strict mode: true
+2026-12-17T06:54:30.3969929Z Generated model overrides at: /tmp/gh-aw/models.json
+2026-12-17T06:54:30.3976601Z Generated aw_info.json at: /tmp/gh-aw/aw_info.json
+2026-12-17T06:54:30.4008570Z Generated workflow overview in step summary

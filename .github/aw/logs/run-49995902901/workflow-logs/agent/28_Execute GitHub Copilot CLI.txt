@@ -1,0 +1,255 @@
+﻿2026-12-17T06:55:37.6485728Z ##[group]Run set -o pipefail
+2026-12-17T06:55:37.6486181Z [36;1mset -o pipefail[0m
+2026-12-17T06:55:37.6486433Z [36;1mprintf '%s' "$(date +%s%3N)" > /tmp/gh-aw/agent_cli_start_ms.txt[0m
+2026-12-17T06:55:37.6486701Z [36;1mgh_aw_exit_code=0[0m
+2026-12-17T06:55:37.6487471Z [36;1mtrap 'gh_aw_exit_code=$?; mkdir -p /tmp/gh-aw >/dev/null 2>&1 || true; printf "%s" "$gh_aw_exit_code" > /tmp/gh-aw/agent_execution_exit_code.txt || true; rm -f "$HOME/.copilot/settings.json"; if [ "$gh_aw_exit_code" -ne 0 ]; then echo "::error::Agent execution exited with code $gh_aw_exit_code"; fi' EXIT[0m
+2026-12-17T06:55:37.6488237Z [36;1mmkdir -p "$HOME/.copilot"[0m
+2026-12-17T06:55:37.6488669Z [36;1mprintf '%s' '{"builtInAgents":{"rubberDuck":false},"enabledFeatureFlags":{"EXTENSIONS":false}}' > "$HOME/.copilot/settings.json"[0m
+2026-12-17T06:55:37.6489098Z [36;1mexport XDG_CONFIG_HOME="$HOME"[0m
+2026-12-17T06:55:37.6489378Z [36;1mexport GH_AW_MCP_CONFIG="$HOME/.copilot/mcp-config.json"[0m
+2026-12-17T06:55:37.6489812Z [36;1mGH_AW_COPILOT_SRC="$(command -v copilot 2>/dev/null || true)"[0m
+2026-12-17T06:55:37.6490158Z [36;1mif [ -z "$GH_AW_COPILOT_SRC" ] || [ ! -x "$GH_AW_COPILOT_SRC" ]; then[0m
+2026-12-17T06:55:37.6490814Z [36;1m  echo "GitHub Copilot CLI executable not found on PATH after installation" >&2[0m
+2026-12-17T06:55:37.6491223Z [36;1m  exit 127[0m
+2026-12-17T06:55:37.6491390Z [36;1mfi[0m
+2026-12-17T06:55:37.6491607Z [36;1mGH_AW_COPILOT_BIN="${RUNNER_TEMP}/gh-aw/bin/copilot"[0m
+2026-12-17T06:55:37.6491883Z [36;1mmkdir -p "${RUNNER_TEMP}/gh-aw/bin"[0m
+2026-12-17T06:55:37.6492160Z [36;1mif [ "$GH_AW_COPILOT_SRC" != "$GH_AW_COPILOT_BIN" ]; then[0m
+2026-12-17T06:55:37.6492447Z [36;1m  cp "$GH_AW_COPILOT_SRC" "$GH_AW_COPILOT_BIN"[0m
+2026-12-17T06:55:37.6492669Z [36;1mfi[0m
+2026-12-17T06:55:37.6492841Z [36;1mchmod 755 "$GH_AW_COPILOT_BIN"[0m
+2026-12-17T06:55:37.6493040Z [36;1m[0m
+2026-12-17T06:55:37.6493220Z [36;1mtouch /tmp/gh-aw/agent-step-summary.md[0m
+2026-12-17T06:55:37.6493508Z [36;1mGH_AW_NODE_BIN=$(command -v node 2>/dev/null || true)[0m
+2026-12-17T06:55:37.6493756Z [36;1mexport GH_AW_NODE_BIN[0m
+2026-12-17T06:55:37.6493992Z [36;1mexport COPILOT_API_KEY="$COPILOT_DUMMY_BYOK"[0m
+2026-12-17T06:55:37.6494254Z [36;1m(umask 177 && touch /tmp/gh-aw/agent-stdio.log)[0m
+2026-12-17T06:55:37.6494526Z [36;1mGH_AW_MAX_AI_CREDITS="${GH_AW_MAX_AI_CREDITS:-1000}"[0m
+2026-12-17T06:55:37.6494819Z [36;1mif [[ ! "$GH_AW_MAX_AI_CREDITS" =~ ^(-1|[0-9]+)$ ]]; then[0m
+2026-12-17T06:55:37.6495063Z [36;1m  GH_AW_MAX_AI_CREDITS="1000"[0m
+2026-12-17T06:55:37.6495261Z [36;1mfi[0m
+2026-12-17T06:55:37.6495544Z [36;1mif [[ "${GH_AW_ADMISSION_RESULT:-}" == "admitted" && -z "${GH_AW_ADMISSION_MAX_AI_CREDITS:-}" ]]; then[0m
+2026-12-17T06:55:37.6495969Z [36;1m  echo "ERR_ADMISSION: Missing required runtime admission allowance." >&2[0m
+2026-12-17T06:55:37.6496276Z [36;1m  exit 1[0m
+2026-12-17T06:55:37.6496436Z [36;1mfi[0m
+2026-12-17T06:55:37.6496583Z [36;1m[0m
+2026-12-17T06:55:37.6496860Z [36;1mif [[ "${GH_AW_ADMISSION_RESULT:-}" == "admitted" && -n "${GH_AW_ADMISSION_MAX_AI_CREDITS:-}" ]]; then[0m
+2026-12-17T06:55:37.6497327Z [36;1m  if [[ ! "$GH_AW_ADMISSION_MAX_AI_CREDITS" =~ ^[1-9][0-9]{0,9}$ ]] || (( GH_AW_ADMISSION_MAX_AI_CREDITS > 2147483647 )); then[0m
+2026-12-17T06:55:37.6497748Z [36;1m    echo "ERR_ADMISSION: Invalid runtime admission allowance." >&2[0m
+2026-12-17T06:55:37.6498018Z [36;1m    exit 1[0m
+2026-12-17T06:55:37.6498178Z [36;1m  fi[0m
+2026-12-17T06:55:37.6498388Z [36;1m  GH_AW_MAX_AI_CREDITS="$GH_AW_ADMISSION_MAX_AI_CREDITS"[0m
+2026-12-17T06:55:37.6498689Z [36;1m  echo "Admission allowance applied (value withheld)."[0m
+2026-12-17T06:55:37.6498943Z [36;1melse[0m
+2026-12-17T06:55:37.6499232Z [36;1m  echo "No component admission allowance; retaining existing budget policy (value withheld)."[0m
+2026-12-17T06:55:37.6499552Z [36;1mfi[0m
+2026-12-17T06:55:37.6499772Z [36;1munset GH_AW_ADMISSION_RESULT GH_AW_ADMISSION_MAX_AI_CREDITS[0m
+2026-12-17T06:55:37.6500070Z [36;1mif [ "${GH_AW_MODEL_ROUTING:-}" = "1" ]; then[0m
+2026-12-17T06:55:37.6516273Z [36;1mprintf '%s\n' "{\"\$schema\":\"https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-config.schema.json\",\"experimental\":{\"modelRouting\":true},\"network\":{\"allowDomains\":[\"*.githubusercontent.com\",\"archive.ubuntu.com\",\"azure.archive.ubuntu.com\",\"codeload.github.com\",\"crl.geotrust.com\",\"crl.globalsign.com\",\"crl.identrust.com\",\"crl.sectigo.com\",\"crl.thawte.com\",\"crl.usertrust.com\",\"crl.verisign.com\",\"crl3.digicert.com\",\"crl4.digicert.com\",\"crls.ssl.com\",\"docs.github.com\",\"github-cloud.githubusercontent.com\",\"github-cloud.s3.amazonaws.com\",\"github.blog\",\"github.com\",\"github.githubassets.com\",\"json-schema.org\",\"json.schemastore.org\",\"keyserver.ubuntu.com\",\"lfs.github.com\",\"objects.githubusercontent.com\",\"ocsp.digicert.com\",\"ocsp.geotrust.com\",\"ocsp.globalsign.com\",\"ocsp.identrust.com\",\"ocsp.sectigo.com\",\"ocsp.ssl.com\",\"ocsp.thawte.com\",\"ocsp.usertrust.com\",\"ocsp.verisign.com\",\"patch-diff.githubusercontent.com\",\"patchdiff.githubusercontent.com\",\"raw.githubusercontent.com\",\"s.symcb.com\",\"s.symcd.com\",\"security.ubuntu.com\",\"ts-crl.ws.symantec.com\",\"ts-ocsp.ws.symantec.com\"],\"isolation\":true,\"topologyAttach\":[\"awmg-mcpg\"]},\"apiProxy\":{\"enabled\":true,\"enableTokenSteering\":true,\"maxRuns\":500,\"maxAiCredits\":${GH_AW_MAX_AI_CREDITS},\"maxCacheMisses\":5,\"models\":{\"agent\":[\"sonnet-6x\",\"gpt-6\",\"gpt-5.4\",\"gpt-5.5\",\"gpt-5.6\",\"gpt-5.3\",\"gemini-pro\",\"any\"],\"antigravity\":[\"copilot/antigravity*\",\"google/antigravity*\",\"gemini/antigravity*\"],\"any\":[\"copilot/*\",\"anthropic/*\",\"openai/*\",\"google/*\",\"gemini/*\"],\"auto\":[\"copilot/auto\",\"large\"],\"claude\":[\"agent\"],\"codex\":[\"agent\"],\"coding\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\",\"gpt-5-codex\",\"kimi\"],\"computer-use\":[\"copilot/*computer-use*\",\"google/*computer-use*\",\"gemini/*computer-use*\",\"openai/*computer-use*\"],\"copilot\":[\"agent\"],\"deep-research\":[\"copilot/deep-research*\",\"copilot/o3-deep-research*\",\"copilot/o4-mini-deep-research*\",\"google/deep-research*\",\"gemini/deep-research*\",\"openai/o3-deep-research*\",\"openai/o4-mini-deep-research*\"],\"detection\":[\"small\",\"copilot/gpt-*-luna\",\"openai/gpt-*-luna\",\"small-agent\",\"agent\"],\"evals\":[\"copilot/gpt-6-luna-decisions\"],\"fable\":[\"copilot/*fable*\",\"anthropic/*fable*\"],\"gemini\":[\"agent\"],\"gemini-3-flash\":[\"copilot/gemini-3*flash*\",\"google/gemini-3*flash*\",\"gemini/gemini-3*flash*\"],\"gemini-3-pro\":[\"copilot/gemini-3*pro*\",\"google/gemini-3*pro*\",\"google/nano-banana*\",\"gemini/gemini-3*pro*\"],\"gemini-3.1-flash\":[\"copilot/gemini-3.1*flash*\",\"google/gemini-3.1*flash*\",\"gemini/gemini-3.1*flash*\"],\"gemini-3.1-pro\":[\"copilot/gemini-3.1*pro*\",\"google/gemini-3.1*pro*\",\"gemini/gemini-3.1*pro*\"],\"gemini-3.5-flash\":[\"copilot/gemini-3.5*flash*\",\"google/gemini-3.5*flash*\",\"gemini/gemini-3.5*flash*\"],\"gemini-3.6-flash\":[\"copilot/gemini-3.6*flash*\",\"google/gemini-3.6*flash*\",\"gemini/gemini-3.6*flash*\"],\"gemini-3.7-flash\":[\"copilot/gemini-3.7*flash*\",\"google/gemini-3.7*flash*\",\"gemini/gemini-3.7*flash*\"],\"gemini-3.8-flash\":[\"copilot/gemini-3.8*flash*\",\"google/gemini-3.8*flash*\",\"gemini/gemini-3.8*flash*\"],\"gemini-flash\":[\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"],\"gemini-flash-lite\":[\"copilot/gemini-*flash*lite*\",\"google/gemini-*flash*lite*\",\"gemini/gemini-*flash*lite*\"],\"gemini-omni\":[\"copilot/gemini-omni*\",\"google/gemini-omni*\",\"gemini/gemini-omni*\"],\"gemini-pro\":[\"copilot/gemini-*pro*\",\"google/gemini-*pro*\",\"gemini/gemini-*pro*\"],\"gemma\":[\"copilot/gemma*\",\"google/gemma*\",\"gemini/gemma*\"],\"gpt-5\":[\"copilot/gpt-5*\",\"openai/gpt-5*\"],\"gpt-5-codex\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\"],\"gpt-5-mini\":[\"copilot/gpt-5*mini*\",\"openai/gpt-5*mini*\"],\"gpt-5-nano\":[\"copilot/gpt-5*nano*\",\"openai/gpt-5*nano*\"],\"gpt-5-pro\":[\"copilot/gpt-5*pro*\",\"openai/gpt-5*pro*\"],\"gpt-5.1\":[\"copilot/gpt-5.1*\",\"openai/gpt-5.1*\"],\"gpt-5.2\":[\"copilot/gpt-5.2*\",\"openai/gpt-5.2*\"],\"gpt-5.3\":[\"copilot/gpt-5.3*\",\"openai/gpt-5.3*\"],\"gpt-5.4\":[\"copilot/gpt-5.4*\",\"openai/gpt-5.4*\"],\"gpt-5.5\":[\"copilot/gpt-5.5*\",\"openai/gpt-5.5*\"],\"gpt-5.6\":[\"copilot/gpt-5.6*\",\"openai/gpt-5.6*\"],\"gpt-6\":[\"copilot/gpt-6*\",\"openai/gpt-6*\"],\"grok\":[\"copilot/*grok*\",\"openai/*grok*\"],\"haiku\":[\"copilot/*haiku*\",\"anthropic/*haiku*\"],\"image-generation\":[\"copilot/gpt-image*\",\"openai/gpt-image*\",\"openai/chatgpt-image*\",\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"google/imagen*\"],\"kimi\":[\"copilot/kimi*\",\"openai/kimi*\"],\"kiwi\":[\"copilot/kiwi*\",\"openai/kiwi*\"],\"large\":[\"sonnet\",\"gpt-6\",\"gpt-5-pro\",\"gpt-5\",\"gemini-pro\"],\"lyria\":[\"google/lyria*\",\"gemini/lyria*\",\"copilot/lyria*\"],\"mai-code\":[\"copilot/MAI-Code*\",\"copilot/mai-code*\",\"openai/MAI-Code*\"],\"mini\":[\"haiku\",\"gpt-5-mini\",\"gpt-5-nano\",\"gemini-flash-lite\"],\"nano-banana\":[\"copilot/nano-banana*\",\"google/nano-banana*\",\"gemini/nano-banana*\"],\"opus\":[\"copilot/*opus*\",\"anthropic/*opus*\"],\"opusplan\":[\"opus?effort=high\"],\"raptor-mini\":[\"copilot/raptor*\",\"openai/raptor*\"],\"reasoning\":[\"copilot/o1*\",\"copilot/o3*\",\"copilot/o4*\",\"openai/o1*\",\"openai/o3*\",\"openai/o4*\"],\"robotics\":[\"copilot/*robotics*\",\"google/*robotics*\",\"gemini/*robotics*\"],\"small\":[\"mini\"],\"small-agent\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash\"],\"sonnet\":[\"copilot/*sonnet*\",\"anthropic/*sonnet*\"],\"sonnet-6x\":[\"copilot/*sonnet-4.5*\",\"copilot/*sonnet-4.6*\",\"copilot/*sonnet-5*\",\"copilot/*sonnet-4-5-*\",\"anthropic/*sonnet-4-5-*\",\"copilot/*sonnet-4-6*\",\"anthropic/*sonnet-4-6*\",\"anthropic/*sonnet-5*\"],\"summarization\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash-lite\",\"mini\"],\"veo\":[\"google/veo*\",\"gemini/veo*\"],\"vision\":[\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"]},\"routing\":{\"objective\":{\"goal\":\"cost\",\"mode\":\"auto\"},\"task\":{\"conversationFile\":\"/tmp/gh-aw/routing-conversation.json\"},\"endpoints\":[\"/responses\",\"/chat/completions\"],\"supportedEfforts\":[\"none\",\"minimal\",\"low\",\"medium\",\"high\",\"xhigh\",\"max\"]}},\"container\":{\"agentTimeout\":20,\"images\":{\"agent\":\"ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709\",\"apiProxy\":\"ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347\",\"cliProxy\":\"ghcr.io/github/gh-aw-firewall/cli-proxy:0.29.23@sha256:6f2f20fd32a507c687756664bdfc6a4e3fb49d75e6b3c6422c9e6542c35f9d06\",\"router\":\"ghcr.io/github/gh-aw-firewall/router:0.29.23@sha256:a606beb60fca03f05594911f3ada916f7ca4fd0342707c192b94710383dd5b66\",\"squid\":\"ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2\"}},\"logging\":{\"proxyLogsDir\":\"/tmp/gh-aw/sandbox/firewall/logs\",\"auditDir\":\"/tmp/gh-aw/sandbox/firewall/audit\"}}" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-17T06:55:37.6532384Z [36;1melse[0m
+2026-12-17T06:55:37.6547238Z [36;1mprintf '%s\n' "{\"\$schema\":\"https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-config.schema.json\",\"network\":{\"allowDomains\":[\"*.githubusercontent.com\",\"archive.ubuntu.com\",\"azure.archive.ubuntu.com\",\"codeload.github.com\",\"crl.geotrust.com\",\"crl.globalsign.com\",\"crl.identrust.com\",\"crl.sectigo.com\",\"crl.thawte.com\",\"crl.usertrust.com\",\"crl.verisign.com\",\"crl3.digicert.com\",\"crl4.digicert.com\",\"crls.ssl.com\",\"docs.github.com\",\"github-cloud.githubusercontent.com\",\"github-cloud.s3.amazonaws.com\",\"github.blog\",\"github.com\",\"github.githubassets.com\",\"json-schema.org\",\"json.schemastore.org\",\"keyserver.ubuntu.com\",\"lfs.github.com\",\"objects.githubusercontent.com\",\"ocsp.digicert.com\",\"ocsp.geotrust.com\",\"ocsp.globalsign.com\",\"ocsp.identrust.com\",\"ocsp.sectigo.com\",\"ocsp.ssl.com\",\"ocsp.thawte.com\",\"ocsp.usertrust.com\",\"ocsp.verisign.com\",\"patch-diff.githubusercontent.com\",\"patchdiff.githubusercontent.com\",\"raw.githubusercontent.com\",\"s.symcb.com\",\"s.symcd.com\",\"security.ubuntu.com\",\"ts-crl.ws.symantec.com\",\"ts-ocsp.ws.symantec.com\"],\"isolation\":true,\"topologyAttach\":[\"awmg-mcpg\"]},\"apiProxy\":{\"enabled\":true,\"enableTokenSteering\":true,\"maxRuns\":500,\"maxAiCredits\":${GH_AW_MAX_AI_CREDITS},\"maxCacheMisses\":5,\"models\":{\"agent\":[\"sonnet-6x\",\"gpt-6\",\"gpt-5.4\",\"gpt-5.5\",\"gpt-5.6\",\"gpt-5.3\",\"gemini-pro\",\"any\"],\"antigravity\":[\"copilot/antigravity*\",\"google/antigravity*\",\"gemini/antigravity*\"],\"any\":[\"copilot/*\",\"anthropic/*\",\"openai/*\",\"google/*\",\"gemini/*\"],\"auto\":[\"copilot/auto\",\"large\"],\"claude\":[\"agent\"],\"codex\":[\"agent\"],\"coding\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\",\"gpt-5-codex\",\"kimi\"],\"computer-use\":[\"copilot/*computer-use*\",\"google/*computer-use*\",\"gemini/*computer-use*\",\"openai/*computer-use*\"],\"copilot\":[\"agent\"],\"deep-research\":[\"copilot/deep-research*\",\"copilot/o3-deep-research*\",\"copilot/o4-mini-deep-research*\",\"google/deep-research*\",\"gemini/deep-research*\",\"openai/o3-deep-research*\",\"openai/o4-mini-deep-research*\"],\"detection\":[\"small\",\"copilot/gpt-*-luna\",\"openai/gpt-*-luna\",\"small-agent\",\"agent\"],\"evals\":[\"copilot/gpt-6-luna-decisions\"],\"fable\":[\"copilot/*fable*\",\"anthropic/*fable*\"],\"gemini\":[\"agent\"],\"gemini-3-flash\":[\"copilot/gemini-3*flash*\",\"google/gemini-3*flash*\",\"gemini/gemini-3*flash*\"],\"gemini-3-pro\":[\"copilot/gemini-3*pro*\",\"google/gemini-3*pro*\",\"google/nano-banana*\",\"gemini/gemini-3*pro*\"],\"gemini-3.1-flash\":[\"copilot/gemini-3.1*flash*\",\"google/gemini-3.1*flash*\",\"gemini/gemini-3.1*flash*\"],\"gemini-3.1-pro\":[\"copilot/gemini-3.1*pro*\",\"google/gemini-3.1*pro*\",\"gemini/gemini-3.1*pro*\"],\"gemini-3.5-flash\":[\"copilot/gemini-3.5*flash*\",\"google/gemini-3.5*flash*\",\"gemini/gemini-3.5*flash*\"],\"gemini-3.6-flash\":[\"copilot/gemini-3.6*flash*\",\"google/gemini-3.6*flash*\",\"gemini/gemini-3.6*flash*\"],\"gemini-3.7-flash\":[\"copilot/gemini-3.7*flash*\",\"google/gemini-3.7*flash*\",\"gemini/gemini-3.7*flash*\"],\"gemini-3.8-flash\":[\"copilot/gemini-3.8*flash*\",\"google/gemini-3.8*flash*\",\"gemini/gemini-3.8*flash*\"],\"gemini-flash\":[\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"],\"gemini-flash-lite\":[\"copilot/gemini-*flash*lite*\",\"google/gemini-*flash*lite*\",\"gemini/gemini-*flash*lite*\"],\"gemini-omni\":[\"copilot/gemini-omni*\",\"google/gemini-omni*\",\"gemini/gemini-omni*\"],\"gemini-pro\":[\"copilot/gemini-*pro*\",\"google/gemini-*pro*\",\"gemini/gemini-*pro*\"],\"gemma\":[\"copilot/gemma*\",\"google/gemma*\",\"gemini/gemma*\"],\"gpt-5\":[\"copilot/gpt-5*\",\"openai/gpt-5*\"],\"gpt-5-codex\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\"],\"gpt-5-mini\":[\"copilot/gpt-5*mini*\",\"openai/gpt-5*mini*\"],\"gpt-5-nano\":[\"copilot/gpt-5*nano*\",\"openai/gpt-5*nano*\"],\"gpt-5-pro\":[\"copilot/gpt-5*pro*\",\"openai/gpt-5*pro*\"],\"gpt-5.1\":[\"copilot/gpt-5.1*\",\"openai/gpt-5.1*\"],\"gpt-5.2\":[\"copilot/gpt-5.2*\",\"openai/gpt-5.2*\"],\"gpt-5.3\":[\"copilot/gpt-5.3*\",\"openai/gpt-5.3*\"],\"gpt-5.4\":[\"copilot/gpt-5.4*\",\"openai/gpt-5.4*\"],\"gpt-5.5\":[\"copilot/gpt-5.5*\",\"openai/gpt-5.5*\"],\"gpt-5.6\":[\"copilot/gpt-5.6*\",\"openai/gpt-5.6*\"],\"gpt-6\":[\"copilot/gpt-6*\",\"openai/gpt-6*\"],\"grok\":[\"copilot/*grok*\",\"openai/*grok*\"],\"haiku\":[\"copilot/*haiku*\",\"anthropic/*haiku*\"],\"image-generation\":[\"copilot/gpt-image*\",\"openai/gpt-image*\",\"openai/chatgpt-image*\",\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"google/imagen*\"],\"kimi\":[\"copilot/kimi*\",\"openai/kimi*\"],\"kiwi\":[\"copilot/kiwi*\",\"openai/kiwi*\"],\"large\":[\"sonnet\",\"gpt-6\",\"gpt-5-pro\",\"gpt-5\",\"gemini-pro\"],\"lyria\":[\"google/lyria*\",\"gemini/lyria*\",\"copilot/lyria*\"],\"mai-code\":[\"copilot/MAI-Code*\",\"copilot/mai-code*\",\"openai/MAI-Code*\"],\"mini\":[\"haiku\",\"gpt-5-mini\",\"gpt-5-nano\",\"gemini-flash-lite\"],\"nano-banana\":[\"copilot/nano-banana*\",\"google/nano-banana*\",\"gemini/nano-banana*\"],\"opus\":[\"copilot/*opus*\",\"anthropic/*opus*\"],\"opusplan\":[\"opus?effort=high\"],\"raptor-mini\":[\"copilot/raptor*\",\"openai/raptor*\"],\"reasoning\":[\"copilot/o1*\",\"copilot/o3*\",\"copilot/o4*\",\"openai/o1*\",\"openai/o3*\",\"openai/o4*\"],\"robotics\":[\"copilot/*robotics*\",\"google/*robotics*\",\"gemini/*robotics*\"],\"small\":[\"mini\"],\"small-agent\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash\"],\"sonnet\":[\"copilot/*sonnet*\",\"anthropic/*sonnet*\"],\"sonnet-6x\":[\"copilot/*sonnet-4.5*\",\"copilot/*sonnet-4.6*\",\"copilot/*sonnet-5*\",\"copilot/*sonnet-4-5-*\",\"anthropic/*sonnet-4-5-*\",\"copilot/*sonnet-4-6*\",\"anthropic/*sonnet-4-6*\",\"anthropic/*sonnet-5*\"],\"summarization\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash-lite\",\"mini\"],\"veo\":[\"google/veo*\",\"gemini/veo*\"],\"vision\":[\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"]}},\"container\":{\"imageTag\":\"0.29.23,squid=sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2,agent=sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709,api-proxy=sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347,cli-proxy=sha256:6f2f20fd32a507c687756664bdfc6a4e3fb49d75e6b3c6422c9e6542c35f9d06\",\"agentTimeout\":20},\"logging\":{\"proxyLogsDir\":\"/tmp/gh-aw/sandbox/firewall/logs\",\"auditDir\":\"/tmp/gh-aw/sandbox/firewall/audit\"}}" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-17T06:55:37.6561606Z [36;1mfi[0m
+2026-12-17T06:55:37.6561880Z [36;1mcp "${RUNNER_TEMP}/gh-aw/awf-config.json" /tmp/gh-aw/awf-config.json[0m
+2026-12-17T06:55:37.6562277Z [36;1mexport GH_AW_MODELS_JSON_PATH="/tmp/gh-aw/models.json"[0m
+2026-12-17T06:55:37.6562553Z [36;1mGH_AW_DOCKER_HOST=""[0m
+2026-12-17T06:55:37.6562795Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-17T06:55:37.6563047Z [36;1m  GH_AW_DOCKER_HOST="${DOCKER_HOST}"[0m
+2026-12-17T06:55:37.6563260Z [36;1mfi[0m
+2026-12-17T06:55:37.6563442Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-17T06:55:37.6564026Z [36;1m  GH_AW_CHROOT_BINARIES_SOURCE_PATH="${RUNNER_TEMP}/gh-aw" GH_AW_CHROOT_IDENTITY_HOME="${RUNNER_TEMP}/gh-aw/home" node "${RUNNER_TEMP}/gh-aw/actions/patch_awf_chroot_config.cjs"[0m
+2026-12-17T06:55:37.6564655Z [36;1mfi[0m
+2026-12-17T06:55:37.6564826Z [36;1mGH_AW_TOOL_CACHE_MOUNT=""[0m
+2026-12-17T06:55:37.6565123Z [36;1mGH_AW_TOOL_CACHE="${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"[0m
+2026-12-17T06:55:37.6565469Z [36;1mif [ -d "$GH_AW_TOOL_CACHE" ]; then[0m
+2026-12-17T06:55:37.6565733Z [36;1m  if [[ "$GH_AW_TOOL_CACHE" != /opt/* ]]; then[0m
+2026-12-17T06:55:37.6566038Z [36;1m    GH_AW_TOOL_CACHE_MOUNT="$GH_AW_TOOL_CACHE:$GH_AW_TOOL_CACHE:ro"[0m
+2026-12-17T06:55:37.6566328Z [36;1m  fi[0m
+2026-12-17T06:55:37.6566477Z [36;1mfi[0m
+2026-12-17T06:55:37.6566661Z [36;1m# shellcheck disable=SC1003,SC2016,SC2086[0m
+2026-12-17T06:55:37.6566902Z [36;1mmkdir -p "/tmp/gh-aw"[0m
+2026-12-17T06:55:37.6567160Z [36;1mevidence_tmp="/tmp/gh-aw/agent_execution.json.tmp"[0m
+2026-12-17T06:55:37.6567692Z [36;1mprintf '{"version":1,"component":"agent","run_id":%s,"run_attempt":%s,"state":"started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-17T06:55:37.6568220Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/agent_execution.json"[0m
+2026-12-17T06:55:37.6568517Z [36;1mexport GH_AW_AWF_EXECUTION_COMPONENT="agent"[0m
+2026-12-17T06:55:37.6568845Z [36;1mexport GH_AW_AWF_EXECUTION_EVIDENCE_FILE="/tmp/gh-aw/agent_execution.json"[0m
+2026-12-17T06:55:37.6569241Z [36;1mGH_AW_AWF_ENGINE_NAME=copilot \[0m
+2026-12-17T06:55:37.6569508Z [36;1mGH_AW_AWF_HARNESS_MARKER='[copilot-harness]' \[0m
+2026-12-17T06:55:37.6569785Z [36;1mGH_AW_AWF_LOG_FILE=/tmp/gh-aw/agent-stdio.log \[0m
+2026-12-17T06:55:37.6570048Z [36;1mGH_AW_AWF_ATTEMPT_LOG_NAME=copilot \[0m
+2026-12-17T06:55:37.6570462Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/run_awf_with_startup_retries.sh" -- \[0m
+2026-12-17T06:55:37.6573611Z [36;1m  awf --config "${RUNNER_TEMP}/gh-aw/awf-config.json" --container-workdir "${GITHUB_WORKSPACE}" --mount "${RUNNER_TEMP}/gh-aw:${RUNNER_TEMP}/gh-aw:ro" --mount "${RUNNER_TEMP}/gh-aw:/host${RUNNER_TEMP}/gh-aw:ro" ${GH_AW_TOOL_CACHE_MOUNT:+--mount "$GH_AW_TOOL_CACHE_MOUNT"} ${GH_AW_DOCKER_HOST:+--docker-host "$GH_AW_DOCKER_HOST"} --env-all --exclude-env ACTIONS_ID_TOKEN_REQUEST_TOKEN --exclude-env ACTIONS_ID_TOKEN_REQUEST_URL --exclude-env COPILOT_GITHUB_TOKEN --exclude-env GH_AW_OTLP_ALL_HEADERS --exclude-env GH_AW_OTLP_ENDPOINTS --exclude-env GH_AW_RUNTIME_TMP_DIR --exclude-env GH_AW_RUNTIME_TMP_ID --exclude-env GITHUB_MCP_SERVER_TOKEN --exclude-env MCP_GATEWAY_AGENT_ID --exclude-env OTEL_EXPORTER_OTLP_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_HEADERS --exclude-env OTEL_EXPORTER_OTLP_LOGS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_LOGS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_METRICS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_METRICS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_TRACES_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_TRACES_HEADERS --exclude-env TAVILY_API_KEY --exclude-env TMPDIR --mount /tmp/gh-aw:/tmp/gh-aw:rw --log-level info --session-state-dir /tmp/gh-aw/sandbox/agent/session-state --skip-pull \[0m
+2026-12-17T06:55:37.6580228Z [36;1m  -- /bin/bash -c 'set +o histexpand; export PATH="${RUNNER_TEMP}/gh-aw/mcp-cli/bin:$PATH" && : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && GH_AW_NODE_EXEC="${GH_AW_NODE_BIN:-}"; if [ -z "$GH_AW_NODE_EXEC" ] || [ ! -x "$GH_AW_NODE_EXEC" ]; then GH_AW_NODE_EXEC="$(command -v node 2>/dev/null || true)"; fi; if [ -z "$GH_AW_NODE_EXEC" ]; then echo "node runtime missing on this runner — check runtimes.node in workflow YAML" >&2; exit 127; fi; GH_AW_NPM_GLOBAL_ROOT="$(npm root -g 2>/dev/null || true)"; if [ -n "$GH_AW_NPM_GLOBAL_ROOT" ]; then export NODE_PATH="${GH_AW_NPM_GLOBAL_ROOT}${NODE_PATH:+:${NODE_PATH}}"; fi; "$GH_AW_NODE_EXEC" "${RUNNER_TEMP}/gh-aw/actions/copilot_harness.cjs" "${RUNNER_TEMP}/gh-aw/bin/copilot" --add-dir /tmp/gh-aw/ --log-level all --log-dir /tmp/gh-aw/sandbox/agent/logs/ --disable-builtin-mcps --no-ask-user --allow-tool github --allow-tool safeoutputs --allow-tool shell --allow-tool tavily --allow-tool '\''tavily(tavily_extract)'\'' --allow-tool '\''tavily(tavily_search)'\'' --allow-tool write --deny-tool workflow --allow-all-paths --add-dir "${GITHUB_WORKSPACE}" --prompt-file /tmp/gh-aw/aw-prompts/prompt.txt'[0m
+2026-12-17T06:55:37.6601278Z shell: /usr/bin/bash -e {0}
+2026-12-17T06:55:37.6601504Z env:
+2026-12-17T06:55:37.6601689Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:55:37.6601900Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:55:37.6602114Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:55:37.6602345Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:55:37.6602939Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:55:37.6603490Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:55:37.6603683Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:55:37.6603872Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:55:37.6604079Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:55:37.6604417Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:55:37.6604620Z   DEFAULT_BRANCH: main
+2026-12-17T06:55:37.6604800Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-17T06:55:37.6604990Z   GH_AW_ASSETS_BRANCH: 
+2026-12-17T06:55:37.6605175Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-17T06:55:37.6605387Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-17T06:55:37.6605629Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-17T06:55:37.6605834Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-17T06:55:37.6606022Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-17T06:55:37.6606226Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-17T06:55:37.6606419Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-17T06:55:37.6606605Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-17T06:55:37.6606799Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-17T06:55:37.6606982Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-17T06:55:37.6607162Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-17T06:55:37.6607348Z   GH_AW_PR_HEAD_REPO: 
+2026-12-17T06:55:37.6607522Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:55:37.6607769Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-17T06:55:37.6607981Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-17T06:55:37.6608242Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-17T06:55:37.6608535Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:55:37.6608808Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 04db2fcfb6dc1dd9
+2026-12-17T06:55:37.6609046Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490497806
+2026-12-17T06:55:37.6609294Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-uHIdkP
+2026-12-17T06:55:37.6609528Z   GH_AW_RUNTIME_TMP_ID: 64512:8283646:1001
+2026-12-17T06:55:37.6609757Z   TMPDIR: /tmp/gh-aw-runtime-uHIdkP
+2026-12-17T06:55:37.6610112Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 9cf1e69b1112d3d4ac35d3cd48873fe7a924cf2cb874bec6ff644ffb949cb9e5
+2026-12-17T06:55:37.6610589Z   AWF_REFLECT_ENABLED: 1
+2026-12-17T06:55:37.6610791Z   COPILOT_AGENT_RUNNER_TYPE: STANDALONE
+2026-12-17T06:55:37.6611039Z   COPILOT_DUMMY_BYOK: dummy-byok-key-for-offline-mode
+2026-12-17T06:55:37.6612913Z   COPILOT_GITHUB_TOKEN: ***
+2026-12-17T06:55:37.6613095Z   COPILOT_MODEL: 
+2026-12-17T06:55:37.6613273Z   GH_AW_LLM_PROVIDER: github
+2026-12-17T06:55:37.6613465Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-17T06:55:37.6613647Z   GH_AW_MAX_TURNS: 
+2026-12-17T06:55:37.6613827Z   GH_AW_MODEL_ROUTING: 1
+2026-12-17T06:55:37.6614006Z   GH_AW_PHASE: agent
+2026-12-17T06:55:37.6614202Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-17T06:55:37.6614522Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-17T06:55:37.6614813Z   GH_AW_TIMEOUT_MINUTES: 20
+2026-12-17T06:55:37.6615002Z   GH_AW_VERSION: v1.4.8
+2026-12-17T06:55:37.6615194Z   GITHUB_API_URL: https://api.github.com
+2026-12-17T06:55:37.6615402Z   GITHUB_AW: true
+2026-12-17T06:55:37.6615597Z   GITHUB_COPILOT_INTEGRATION_ID: agentic-workflows
+2026-12-17T06:55:37.6615847Z   GITHUB_COPILOT_PROMPT_MODE_EXTENSIONS: false
+2026-12-17T06:55:37.6616053Z   GITHUB_HEAD_REF: 
+2026-12-17T06:55:37.6617782Z   GITHUB_MCP_SERVER_TOKEN: ***
+2026-12-17T06:55:37.6617971Z   GITHUB_REF_NAME: main
+2026-12-17T06:55:37.6618166Z   GITHUB_SERVER_URL: https://github.com
+2026-12-17T06:55:37.6618409Z   GITHUB_STEP_SUMMARY: /tmp/gh-aw/agent-step-summary.md
+2026-12-17T06:55:37.6618691Z   GITHUB_WORKSPACE: /home/runner/work/agentics/agentics
+2026-12-17T06:55:37.6618979Z   GIT_AUTHOR_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-17T06:55:37.6619243Z   GIT_AUTHOR_NAME: github-actions[bot]
+2026-12-17T06:55:37.6619516Z   GIT_COMMITTER_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-17T06:55:37.6619792Z   GIT_COMMITTER_NAME: github-actions[bot]
+2026-12-17T06:55:37.6620014Z   RUNNER_TEMP: /home/runner/work/_temp
+2026-12-17T06:55:37.6620205Z   S2STOKENS: true
+2026-12-17T06:55:37.6620573Z   TAVILY_API_KEY: ***
+2026-12-17T06:55:37.6620823Z   TRACEPARENT: 00-68fff7bc4ef9223b5abcd62d81682907-04db2fcfb6dc1dd9-01
+2026-12-17T06:55:37.6621094Z ##[endgroup]
+2026-12-17T06:55:37.7562277Z No component admission allowance; retaining existing budget policy (value withheld).
+2026-12-17T06:55:37.8607297Z ::stop-commands::***
+2026-12-17T06:55:38.2059571Z [INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 10.0.0.2
+2026-12-17T06:55:38.2073974Z [WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+2026-12-17T06:55:38.2086819Z [INFO] Agent timeout set to 20 minutes
+2026-12-17T06:55:38.2088597Z [WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+2026-12-17T06:55:38.2088995Z [WARN]    This may expose sensitive credentials if logs or configs are shared
+2026-12-17T06:55:38.2092888Z [INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=true (github-token), Gemini=false, Vertex=false
+2026-12-17T06:55:43.8314466Z [INFO] Allowed domains: *.githubusercontent.com, archive.ubuntu.com, azure.archive.ubuntu.com, codeload.github.com, crl.geotrust.com, crl.globalsign.com, crl.identrust.com, crl.sectigo.com, crl.thawte.com, crl.usertrust.com, crl.verisign.com, crl3.digicert.com, crl4.digicert.com, crls.ssl.com, docs.github.com, github-cloud.githubusercontent.com, github-cloud.s3.amazonaws.com, github.blog, github.com, github.githubassets.com, json-schema.org, json.schemastore.org, keyserver.ubuntu.com, lfs.github.com, objects.githubusercontent.com, ocsp.digicert.com, ocsp.geotrust.com, ocsp.globalsign.com, ocsp.identrust.com, ocsp.sectigo.com, ocsp.ssl.com, ocsp.thawte.com, ocsp.usertrust.com, ocsp.verisign.com, patch-diff.githubusercontent.com, patchdiff.githubusercontent.com, raw.githubusercontent.com, s.symcb.com, s.symcd.com, security.ubuntu.com, ts-crl.ws.symantec.com, ts-ocsp.ws.symantec.com, awmg-mcpg
+2026-12-17T06:55:43.8331754Z [INFO] Staging model routing conversation...
+2026-12-17T06:55:43.8765587Z [INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+2026-12-17T06:55:43.8766544Z [INFO] Generating configuration files...
+2026-12-17T06:55:45.3897595Z [WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+2026-12-17T06:55:45.3940246Z [WARN] Copilot API proxy mode sets COPILOT_OFFLINE=true: native web_fetch and web_search tools are unavailable, even for allowlisted domains. Use shell curl with --allow-url <host> (or --allow-all-urls); AWF still enforces the domain allowlist. See docs/troubleshooting.md#copilot-web-tools-unavailable-in-api-proxy-mode
+2026-12-17T06:55:45.3941640Z [INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+2026-12-17T06:55:45.3942172Z [INFO] API proxy will route through Squid to respect domain whitelisting
+2026-12-17T06:55:45.5139448Z [INFO] Starting containers...
+2026-12-17T06:55:45.5609653Z [INFO] Topology mode: starting squid-proxy first to create awf-net...
+2026-12-17T06:55:45.6492770Z  Network awf-leommm_awf-ext Creating 
+2026-12-17T06:55:45.6701332Z  Network awf-leommm_awf-ext Created 
+2026-12-17T06:55:45.6707902Z  Network awf-net Creating 
+2026-12-17T06:55:45.6846095Z  Network awf-net Created 
+2026-12-17T06:55:45.6849287Z  Container awf-squid Creating 
+2026-12-17T06:55:45.7047800Z  Container awf-squid Created 
+2026-12-17T06:55:45.7105714Z  Container awf-squid Starting 
+2026-12-17T06:55:45.8141828Z  Container awf-squid Started 
+2026-12-17T06:55:45.9166613Z [INFO] squid-proxy started; attaching topology peers before full bring-up...
+2026-12-17T06:55:45.9167554Z [INFO] Attaching 1 trusted container(s) to the internal network...
+2026-12-17T06:55:45.9168751Z [INFO] Network-isolation: connecting container "awmg-mcpg" to "awf-net"...
+2026-12-17T06:55:45.9642474Z [INFO] Topology peer "awmg-mcpg" has IP 172.30.0.2 on awf-net
+2026-12-17T06:55:45.9669551Z [INFO] cli-proxy not enabled; no topology DNS patch needed
+2026-12-17T06:55:45.9707038Z [INFO] Patched docker-compose.yml with 3 topology peer host(s) for static DNS compatibility
+2026-12-17T06:55:45.9707956Z [INFO] Appended 3 topology peer(s) to chroot hosts file: /tmp/gh-aw-runtime-uHIdkP/awf-lEoMmm/chroot-z68Qc6/hosts
+2026-12-17T06:55:45.9708539Z [INFO] Topology peers attached; continuing with full container bring-up...
+2026-12-17T06:55:46.2079183Z  Network awf-routing Creating 
+2026-12-17T06:55:46.2211378Z  Network awf-routing Created 
+2026-12-17T06:55:46.2275877Z  Container awf-router Creating 
+2026-12-17T06:55:46.2278176Z  Container awf-squid Recreate 
+2026-12-17T06:55:46.2467002Z  Container awf-router Created 
+2026-12-17T06:55:47.9961020Z  Container awf-squid Recreated 
+2026-12-17T06:55:47.9962171Z  Container awf-api-proxy Creating 
+2026-12-17T06:55:48.0601049Z  Container awf-api-proxy Created 
+2026-12-17T06:55:48.0697758Z  Container awf-router Starting 
+2026-12-17T06:55:48.0698254Z  Container awf-squid Starting 
+2026-12-17T06:55:48.1905051Z  Container awf-router Started 
+2026-12-17T06:55:48.2051113Z  Container awf-squid Started 
+2026-12-17T06:55:48.2051611Z  Container awf-squid Waiting 
+2026-12-17T06:55:53.7070270Z  Container awf-squid Healthy 
+2026-12-17T06:55:53.7070961Z  Container awf-api-proxy Starting 
+2026-12-17T06:55:53.8380751Z  Container awf-api-proxy Started 
+2026-12-17T06:55:53.9416334Z [INFO] Waiting for model routing selection...
+2026-12-17T06:55:55.5521094Z [ERROR] Fatal error: lO [InfrastructureReadinessError]: Model routing failed (no_route): No available model and effort is supported for the selected provider
+2026-12-17T06:55:55.5521925Z     at Zue (/home/runner/.local/lib/awf/awf-bundle.js:1173:282)
+2026-12-17T06:55:55.5522345Z     at async Object.kut [as startContainers] (/home/runner/.local/lib/awf/awf-bundle.js:1175:3557)
+2026-12-17T06:55:55.5522743Z     ... 2 lines matching cause stack trace ...
+2026-12-17T06:55:55.5523080Z     at async e.<anonymous> (/home/runner/.local/lib/awf/awf-bundle.js:1234:11117) {
+2026-12-17T06:55:55.5523717Z   [cause]: bw [RoutingFailureExitError]: Model routing failed (no_route): No available model and effort is supported for the selected provider
+2026-12-17T06:55:55.5524247Z       at Wo (/home/runner/.local/lib/awf/awf-bundle.js:661:38741)
+2026-12-17T06:55:55.5524665Z       at Object.SWe [as waitForRoutingSelection] (/home/runner/.local/lib/awf/awf-bundle.js:662:3134)
+2026-12-17T06:55:55.5525091Z       at async Vdt.l (/home/runner/.local/lib/awf/awf-bundle.js:1183:4787)
+2026-12-17T06:55:55.5525446Z       at async Vdt.d (/home/runner/.local/lib/awf/awf-bundle.js:1183:4876)
+2026-12-17T06:55:55.5525784Z       at async Zue (/home/runner/.local/lib/awf/awf-bundle.js:1173:257)
+2026-12-17T06:55:55.5526191Z       at async Object.kut [as startContainers] (/home/runner/.local/lib/awf/awf-bundle.js:1175:3557)
+2026-12-17T06:55:55.5526742Z       at async Vdt (/home/runner/.local/lib/awf/awf-bundle.js:1183:4987)
+2026-12-17T06:55:55.5527190Z       at async Xdt (/home/runner/.local/lib/awf/awf-bundle.js:1183:5929)
+2026-12-17T06:55:55.5527610Z       at async e.<anonymous> (/home/runner/.local/lib/awf/awf-bundle.js:1234:11117) {
+2026-12-17T06:55:55.5527977Z     exitCode: 78
+2026-12-17T06:55:55.5528212Z   }
+2026-12-17T06:55:55.5528412Z }
+2026-12-17T06:55:55.5545596Z [INFO] Stopping containers...
+2026-12-17T06:55:55.9336058Z  Container awf-api-proxy Stopping 
+2026-12-17T06:55:56.0056427Z  Container awf-api-proxy Stopped 
+2026-12-17T06:55:56.0056796Z  Container awf-api-proxy Removing 
+2026-12-17T06:55:56.0103955Z  Container awf-api-proxy Removed 
+2026-12-17T06:55:56.0109945Z  Container awf-squid Stopping 
+2026-12-17T06:55:56.0110500Z  Container awf-router Stopping 
+2026-12-17T06:55:56.0110861Z  Container awf-router Stopped 
+2026-12-17T06:55:56.0111128Z  Container awf-router Removing 
+2026-12-17T06:55:56.0159283Z  Container awf-router Removed 
+2026-12-17T06:55:57.1177301Z  Container awf-squid Stopped 
+2026-12-17T06:55:57.1177689Z  Container awf-squid Removing 
+2026-12-17T06:55:57.1227076Z  Container awf-squid Removed 
+2026-12-17T06:55:57.1234583Z  Network awf-routing Removing 
+2026-12-17T06:55:57.1240942Z  Network awf-net Removing 
+2026-12-17T06:55:57.1241365Z  Network awf-leommm_awf-ext Removing 
+2026-12-17T06:55:57.1679599Z  Network awf-net Removed 
+2026-12-17T06:55:57.2223671Z  Network awf-leommm_awf-ext Removed 
+2026-12-17T06:55:57.2556370Z  Network awf-routing Removed 
+2026-12-17T06:55:57.3588233Z [SUCCESS] Containers stopped successfully
+2026-12-17T06:55:57.3765961Z [INFO] Agent session state available at: /tmp/gh-aw/sandbox/agent/session-state
+2026-12-17T06:55:57.3771834Z [INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+2026-12-17T06:55:57.3772608Z [INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-17T06:55:57.3773257Z [INFO] Router logs available at: /tmp/gh-aw/sandbox/firewall/logs/router-logs
+2026-12-17T06:55:57.3804449Z [INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+2026-12-17T06:55:57.3868770Z [INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-17T06:55:57.3902759Z [INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+2026-12-17T06:55:58.8271253Z Process exiting with code: 78
+2026-12-17T06:55:58.8364709Z 
+2026-12-17T06:55:58.8365540Z ::***::
+2026-12-17T06:55:58.8385969Z [ERROR] Fatal error: AWF model routing failed (exit code 78); check router diagnostics for no_route or router errors
+2026-12-17T06:55:58.8875088Z [copilot-awf-retry] AWF failed before the copilot harness started; recorded agent execution evidence as not_started
+2026-12-17T06:55:58.8926789Z ##[error]Agent execution exited with code 78
+2026-12-17T06:55:58.8933024Z ##[error]Process completed with exit code 78.

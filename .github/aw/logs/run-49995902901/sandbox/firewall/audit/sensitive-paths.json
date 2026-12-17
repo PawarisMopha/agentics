@@ -1,0 +1,48 @@
+{
+  "runtime": "docker",
+  "maskedPaths": [
+    {
+      "id": "mcp-logs",
+      "path": "/tmp/gh-aw/mcp-logs",
+      "reason": "mcpg logs contain pre-filter tool-call payloads (github/gh-aw-firewall#9204)",
+      "targets": [
+        "/tmp/gh-aw/mcp-logs",
+        "/host/tmp/gh-aw/mcp-logs"
+      ]
+    },
+    {
+      "id": "work-directory",
+      "path": "/tmp/gh-aw-runtime-uHIdkP/awf-lEoMmm",
+      "reason": "docker-compose.yml in workDir contains plaintext tokens and API keys",
+      "targets": [
+        "/tmp/gh-aw-runtime-uHIdkP/awf-lEoMmm",
+        "/host/tmp/gh-aw-runtime-uHIdkP/awf-lEoMmm"
+      ]
+    },
+    {
+      "id": "firewall-logs",
+      "path": "/tmp/gh-aw/sandbox/firewall/logs",
+      "reason": "Squid access logs reveal the configured egress policy",
+      "targets": [
+        "/tmp/gh-aw/sandbox/firewall/logs",
+        "/host/tmp/gh-aw/sandbox/firewall/logs"
+      ]
+    },
+    {
+      "id": "firewall-audit",
+      "path": "/tmp/gh-aw/sandbox/firewall/audit",
+      "reason": "Firewall audit output may reveal policy and request details",
+      "targets": [
+        "/tmp/gh-aw/sandbox/firewall/audit",
+        "/host/tmp/gh-aw/sandbox/firewall/audit"
+      ]
+    }
+  ],
+  "exemptions": [
+    {
+      "path": "/tmp/gh-aw/mcp-payloads",
+      "reason": "mcpg spills payloads after jq filtering, segments them by session, and instructs the agent to read them at payloadPath"
+    }
+  ],
+  "unclassifiedPaths": []
+}

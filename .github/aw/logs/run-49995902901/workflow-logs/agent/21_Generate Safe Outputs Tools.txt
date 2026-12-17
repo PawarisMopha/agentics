@@ -1,0 +1,283 @@
+﻿2026-12-17T06:55:25.3541450Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:55:25.3541776Z with:
+2026-12-17T06:55:25.3542677Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_safe_outputs_tools.cjs'));
+await main();
+
+2026-12-17T06:55:25.3545348Z   github-token: ***
+2026-12-17T06:55:25.3545521Z   debug: false
+2026-12-17T06:55:25.3545700Z   user-agent: actions/github-script
+2026-12-17T06:55:25.3545963Z   result-encoding: json
+2026-12-17T06:55:25.3546151Z   retries: 0
+2026-12-17T06:55:25.3546335Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:55:25.3546598Z env:
+2026-12-17T06:55:25.3546756Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:55:25.3546953Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:55:25.3547149Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:55:25.3547412Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:55:25.3548015Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:55:25.3548614Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:55:25.3548836Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:55:25.3549043Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:55:25.3549257Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:55:25.3549495Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:55:25.3549713Z   DEFAULT_BRANCH: main
+2026-12-17T06:55:25.3549898Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-17T06:55:25.3550077Z   GH_AW_ASSETS_BRANCH: 
+2026-12-17T06:55:25.3550257Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-17T06:55:25.3550777Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-17T06:55:25.3551082Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-17T06:55:25.3551301Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-17T06:55:25.3551553Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-17T06:55:25.3551749Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-17T06:55:25.3551978Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-17T06:55:25.3552164Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-17T06:55:25.3552358Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-17T06:55:25.3552543Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-17T06:55:25.3552753Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-17T06:55:25.3552934Z   GH_AW_PR_HEAD_REPO: 
+2026-12-17T06:55:25.3553105Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:55:25.3553281Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-17T06:55:25.3553520Z   GH_AW_WORKFLOW_ID_SANITIZED: workflowengineer
+2026-12-17T06:55:25.3553781Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-17T06:55:25.3554066Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:55:25.3554374Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 04db2fcfb6dc1dd9
+2026-12-17T06:55:25.3554617Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490497806
+2026-12-17T06:55:25.3554867Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-uHIdkP
+2026-12-17T06:55:25.3555103Z   GH_AW_RUNTIME_TMP_ID: 64512:8283646:1001
+2026-12-17T06:55:25.3555327Z   TMPDIR: /tmp/gh-aw-runtime-uHIdkP
+2026-12-17T06:55:25.3556496Z   GH_AW_TOOLS_META_JSON: {
+  "description_suffixes": {
+    "add_comment": " CONSTRAINTS: Maximum 1 comment(s) can be added. Supports reply_to_id for discussion threading.",
+    "create_issue": " CONSTRAINTS: Maximum 5 issue(s) can be created. Maximum 10 artifact(s) can be attached per issue. Maximum artifact body size: 1048576 UTF-8 bytes.",
+    "create_pull_request": " CONSTRAINTS: Maximum 1 pull request(s) can be created."
+  },
+  "repo_params": {},
+  "dynamic_tools": []
+}
+
+2026-12-17T06:55:25.3565078Z   GH_AW_VALIDATION_JSON: {
+  "add_comment": {
+    "defaultMax": 1,
+    "fields": {
+      "body": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      },
+      "comment_id": {
+        "optionalPositiveInteger": true
+      },
+      "item_number": {
+        "issueOrPRNumber": true
+      },
+      "pr": {
+        "issueOrPRNumber": true
+      },
+      "pr_number": {
+        "issueOrPRNumber": true
+      },
+      "reply_to_id": {
+        "type": "string",
+        "maxLength": 256
+      },
+      "repo": {
+        "type": "string",
+        "maxLength": 256
+      },
+      "target": {
+        "type": "string",
+        "enum": [
+          "status"
+        ]
+      },
+      "temporary_id": {
+        "type": "string",
+        "pattern": "^#?aw_[A-Za-z0-9_]{3,12}$"
+      }
+    }
+  },
+  "create_issue": {
+    "defaultMax": 1,
+    "fields": {
+      "artifacts": {
+        "type": "array"
+      },
+      "blocked_by": {},
+      "body": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000,
+        "minLength": 20
+      },
+      "fields": {
+        "type": "array"
+      },
+      "labels": {
+        "type": "array",
+        "itemType": "string",
+        "itemSanitize": true,
+        "itemMaxLength": 128
+      },
+      "parent": {
+        "issueOrPRNumber": true
+      },
+      "planning_status": {
+        "stringOrInteger": true
+      },
+      "repo": {
+        "type": "string",
+        "maxLength": 256
+      },
+      "temporary_id": {
+        "type": "string"
+      },
+      "title": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      }
+    },
+    "collapseData": true
+  },
+  "create_pull_request": {
+    "defaultMax": 1,
+    "fields": {
+      "base": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      },
+      "body": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      },
+      "branch": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "dependencies": {
+        "type": "array",
+        "itemType": "string",
+        "itemSanitize": true,
+        "itemMaxLength": 256
+      },
+      "draft": {
+        "type": "boolean"
+      },
+      "labels": {
+        "type": "array",
+        "itemType": "string",
+        "itemSanitize": true,
+        "itemMaxLength": 128
+      },
+      "repo": {
+        "type": "string",
+        "maxLength": 256
+      },
+      "stack_position": {
+        "optionalPositiveInteger": true
+      },
+      "stack_root": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "temporary_id": {
+        "type": "string",
+        "pattern": "^#?aw_[A-Za-z0-9_]{3,12}$"
+      },
+      "title": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      }
+    }
+  },
+  "noop": {
+    "defaultMax": 2,
+    "fields": {
+      "message": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      }
+    }
+  },
+  "report_incomplete": {
+    "defaultMax": 5,
+    "fields": {
+      "details": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 65000
+      },
+      "reason": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 1024
+      }
+    }
+  },
+  "report_missing_data": {
+    "defaultMax": 20,
+    "fields": {
+      "alternatives": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "context": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "data_type": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      },
+      "reason": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      }
+    }
+  },
+  "report_missing_tool": {
+    "defaultMax": 20,
+    "fields": {
+      "alternatives": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 512
+      },
+      "reason": {
+        "required": true,
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 256
+      },
+      "tool": {
+        "type": "string",
+        "sanitize": true,
+        "maxLength": 128
+      }
+    }
+  }
+}
+
+2026-12-17T06:55:25.3572806Z ##[endgroup]

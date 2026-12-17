@@ -1,0 +1,6 @@
+{"time":"2026-12-17T06:55:48.191Z","level":"INFO","msg":"starting","service":"gh-aw-router","version":"0.5.0","bind":"0.0.0.0:8737","log_level":"info","go_version":"go1.27.4"}
+{"time":"2026-12-17T06:55:48.260Z","level":"INFO","msg":"routing tables loaded","service":"gh-aw-router","version":"0.5.0","tables_path":"/routing","profiles":["cost/balanced","cost/economy","cost/robust"],"models":37,"label_cells":240}
+{"time":"2026-12-17T06:55:48.260Z","level":"INFO","msg":"telemetry configured","service":"gh-aw-router","version":"0.5.0","traces":"disabled","metrics":"disabled"}
+{"time":"2026-12-17T06:55:48.260Z","level":"INFO","msg":"listening","service":"gh-aw-router","version":"0.5.0","address":"[::]:8737"}
+{"time":"2026-12-17T06:55:55.776Z","level":"INFO","msg":"shutting down","service":"gh-aw-router","version":"0.5.0","signal":"SIGTERM"}
+{"time":"2026-12-17T06:55:55.776Z","level":"INFO","msg":"stopped","service":"gh-aw-router","version":"0.5.0","drained":true,"duration_ms":0.169}

@@ -1,0 +1,3 @@
+{"timestamp":"2026-12-17T06:54:32.735Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4976,"used":24,"reset":"2026-12-17T07:19:31.000Z"}
+{"timestamp":"2026-12-17T06:54:32.927Z","source":"response_headers","operation":"repos.getContent","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4978,"used":22,"reset":"2026-12-17T07:19:28.000Z"}
+{"timestamp":"2026-12-17T06:54:33.862Z","source":"response_headers","operation":"repos.getCollaboratorPermissionLevel","credentialSource":"unknown","resource":"core","limit":5000,"remaining":4977,"used":23,"reset":"2026-12-17T07:19:28.000Z"}

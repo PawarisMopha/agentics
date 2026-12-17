@@ -1,0 +1,38 @@
+﻿2026-12-17T06:54:16.0871737Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:54:16.0872659Z with:
+2026-12-17T06:54:16.0879770Z   github-token: ***
+2026-12-17T06:54:16.0883653Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_membership.cjs'));
+await main();
+
+2026-12-17T06:54:16.0886389Z   debug: false
+2026-12-17T06:54:16.0888369Z   user-agent: actions/github-script
+2026-12-17T06:54:16.0889044Z   result-encoding: json
+2026-12-17T06:54:16.0889633Z   retries: 0
+2026-12-17T06:54:16.0890185Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:54:16.0890830Z env:
+2026-12-17T06:54:16.0891357Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:54:16.0891941Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:54:16.0892520Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:54:16.0893344Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:54:16.0895086Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:54:16.0896544Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:54:16.0897117Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:54:16.0897708Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:54:16.0898317Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:54:16.0898983Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:54:16.0899601Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:54:16.0900352Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-17T06:54:16.0985025Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:54:16.0985840Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6b399baad0707e9b
+2026-12-17T06:54:16.0986507Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490455803
+2026-12-17T06:54:16.0987164Z   GH_AW_REQUIRED_ROLES: admin,maintainer,write
+2026-12-17T06:54:16.0987743Z ##[endgroup]
+2026-12-17T06:54:16.2570970Z Event workflow_dispatch requires validation
+2026-12-17T06:54:16.2580880Z Checking if user 'PawarisMopha' has required permissions for PawarisMopha/agentics
+2026-12-17T06:54:16.2584783Z Required permissions: admin, maintainer, write
+2026-12-17T06:54:16.8199000Z Repository permission level: admin
+2026-12-17T06:54:16.8201414Z ✅ User has admin access to repository

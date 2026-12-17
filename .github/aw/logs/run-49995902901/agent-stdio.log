@@ -1,0 +1,96 @@
+[INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 10.0.0.2
+[WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+[INFO] Agent timeout set to 20 minutes
+[WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+[WARN]    This may expose sensitive credentials if logs or configs are shared
+[INFO] API proxy enabled: OpenAI=false, Anthropic=false, Copilot=true (github-token), Gemini=false, Vertex=false
+[INFO] Allowed domains: *.githubusercontent.com, archive.ubuntu.com, azure.archive.ubuntu.com, codeload.github.com, crl.geotrust.com, crl.globalsign.com, crl.identrust.com, crl.sectigo.com, crl.thawte.com, crl.usertrust.com, crl.verisign.com, crl3.digicert.com, crl4.digicert.com, crls.ssl.com, docs.github.com, github-cloud.githubusercontent.com, github-cloud.s3.amazonaws.com, github.blog, github.com, github.githubassets.com, json-schema.org, json.schemastore.org, keyserver.ubuntu.com, lfs.github.com, objects.githubusercontent.com, ocsp.digicert.com, ocsp.geotrust.com, ocsp.globalsign.com, ocsp.identrust.com, ocsp.sectigo.com, ocsp.ssl.com, ocsp.thawte.com, ocsp.usertrust.com, ocsp.verisign.com, patch-diff.githubusercontent.com, patchdiff.githubusercontent.com, raw.githubusercontent.com, s.symcb.com, s.symcd.com, security.ubuntu.com, ts-crl.ws.symantec.com, ts-ocsp.ws.symantec.com, awmg-mcpg
+[INFO] Staging model routing conversation...
+[INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+[INFO] Generating configuration files...
+[WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+[WARN] Copilot API proxy mode sets COPILOT_OFFLINE=true: native web_fetch and web_search tools are unavailable, even for allowlisted domains. Use shell curl with --allow-url <host> (or --allow-all-urls); AWF still enforces the domain allowlist. See docs/troubleshooting.md#copilot-web-tools-unavailable-in-api-proxy-mode
+[INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+[INFO] API proxy will route through Squid to respect domain whitelisting
+[INFO] Starting containers...
+[INFO] Topology mode: starting squid-proxy first to create awf-net...
+ Network awf-leommm_awf-ext Creating 
+ Network awf-leommm_awf-ext Created 
+ Network awf-net Creating 
+ Network awf-net Created 
+ Container awf-squid Creating 
+ Container awf-squid Created 
+ Container awf-squid Starting 
+ Container awf-squid Started 
+[INFO] squid-proxy started; attaching topology peers before full bring-up...
+[INFO] Attaching 1 trusted container(s) to the internal network...
+[INFO] Network-isolation: connecting container "awmg-mcpg" to "awf-net"...
+[INFO] Topology peer "awmg-mcpg" has IP 172.30.0.2 on awf-net
+[INFO] cli-proxy not enabled; no topology DNS patch needed
+[INFO] Patched docker-compose.yml with 3 topology peer host(s) for static DNS compatibility
+[INFO] Appended 3 topology peer(s) to chroot hosts file: /tmp/gh-aw-runtime-uHIdkP/awf-lEoMmm/chroot-z68Qc6/hosts
+[INFO] Topology peers attached; continuing with full container bring-up...
+ Network awf-routing Creating 
+ Network awf-routing Created 
+ Container awf-router Creating 
+ Container awf-squid Recreate 
+ Container awf-router Created 
+ Container awf-squid Recreated 
+ Container awf-api-proxy Creating 
+ Container awf-api-proxy Created 
+ Container awf-router Starting 
+ Container awf-squid Starting 
+ Container awf-router Started 
+ Container awf-squid Started 
+ Container awf-squid Waiting 
+ Container awf-squid Healthy 
+ Container awf-api-proxy Starting 
+ Container awf-api-proxy Started 
+[INFO] Waiting for model routing selection...
+[ERROR] Fatal error: lO [InfrastructureReadinessError]: Model routing failed (no_route): No available model and effort is supported for the selected provider
+    at Zue (/home/runner/.local/lib/awf/awf-bundle.js:1173:282)
+    at async Object.kut [as startContainers] (/home/runner/.local/lib/awf/awf-bundle.js:1175:3557)
+    ... 2 lines matching cause stack trace ...
+    at async e.<anonymous> (/home/runner/.local/lib/awf/awf-bundle.js:1234:11117) {
+  [cause]: bw [RoutingFailureExitError]: Model routing failed (no_route): No available model and effort is supported for the selected provider
+      at Wo (/home/runner/.local/lib/awf/awf-bundle.js:661:38741)
+      at Object.SWe [as waitForRoutingSelection] (/home/runner/.local/lib/awf/awf-bundle.js:662:3134)
+      at async Vdt.l (/home/runner/.local/lib/awf/awf-bundle.js:1183:4787)
+      at async Vdt.d (/home/runner/.local/lib/awf/awf-bundle.js:1183:4876)
+      at async Zue (/home/runner/.local/lib/awf/awf-bundle.js:1173:257)
+      at async Object.kut [as startContainers] (/home/runner/.local/lib/awf/awf-bundle.js:1175:3557)
+      at async Vdt (/home/runner/.local/lib/awf/awf-bundle.js:1183:4987)
+      at async Xdt (/home/runner/.local/lib/awf/awf-bundle.js:1183:5929)
+      at async e.<anonymous> (/home/runner/.local/lib/awf/awf-bundle.js:1234:11117) {
+    exitCode: 78
+  }
+}
+[INFO] Stopping containers...
+ Container awf-api-proxy Stopping 
+ Container awf-api-proxy Stopped 
+ Container awf-api-proxy Removing 
+ Container awf-api-proxy Removed 
+ Container awf-squid Stopping 
+ Container awf-router Stopping 
+ Container awf-router Stopped 
+ Container awf-router Removing 
+ Container awf-router Removed 
+ Container awf-squid Stopped 
+ Container awf-squid Removing 
+ Container awf-squid Removed 
+ Network awf-routing Removing 
+ Network awf-net Removing 
+ Network awf-leommm_awf-ext Removing 
+ Network awf-net Removed 
+ Network awf-leommm_awf-ext Removed 
+ Network awf-routing Removed 
+[SUCCESS] Containers stopped successfully
+[INFO] Agent session state available at: /tmp/gh-aw/sandbox/agent/session-state
+[INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+[INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+[INFO] Router logs available at: /tmp/gh-aw/sandbox/firewall/logs/router-logs
+[INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+[INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+[INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+Process exiting with code: 78
+[ERROR] Fatal error: AWF model routing failed (exit code 78); check router diagnostics for no_route or router errors

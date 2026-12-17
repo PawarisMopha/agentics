@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "run": {
+    "id": "49995902901",
+    "attempt": 1,
+    "graderCount": 10,
+    "passed": 6,
+    "failed": 0,
+    "errors": 0
+  },
+  "context": {},
+  "results": [
+    {
+      "id": "tool-success-rate",
+      "name": "Tool Success Rate",
+      "description": "Fraction of tool calls that succeeded",
+      "value": 1,
+      "unit": "ratio",
+      "passed": true,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "tool-failure-count",
+      "name": "Tool Failure Count",
+      "description": "Number of tool calls that failed",
+      "value": 0,
+      "unit": "count",
+      "passed": true,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "retries",
+      "name": "Retries",
+      "description": "Number of retry events detected in gateway logs",
+      "value": 0,
+      "unit": "count",
+      "passed": true,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "loops",
+      "name": "Loops",
+      "description": "Consecutive identical tool calls (same name and arguments)",
+      "value": 0,
+      "unit": "count",
+      "passed": true,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "trajectory-efficiency",
+      "name": "Trajectory Efficiency",
+      "description": "Ratio of unique tool names to total tool calls (higher = more diverse usage)",
+      "value": 1,
+      "unit": "ratio",
+      "passed": null,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "execution-step-count",
+      "name": "Execution Step Count",
+      "description": "Total LLM request count",
+      "value": null,
+      "unit": "count",
+      "passed": null,
+      "status": "unavailable",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "execution-duration",
+      "name": "Execution Duration",
+      "description": "Total execution duration",
+      "value": null,
+      "unit": "ms",
+      "passed": null,
+      "status": "unavailable",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "working-set-rebuild-factor",
+      "name": "Working-Set Rebuild Factor",
+      "description": "Cumulative input tokens divided by peak invocation input tokens",
+      "value": null,
+      "unit": "factor",
+      "passed": null,
+      "status": "unavailable",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "context-growth",
+      "name": "Context Growth",
+      "description": "Ratio of total tokens to first-request tokens",
+      "value": null,
+      "unit": "factor",
+      "passed": null,
+      "status": "unavailable",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    },
+    {
+      "id": "artifact-production",
+      "name": "Artifact Production",
+      "description": "Count of outputs/artifacts produced by the agent",
+      "value": 0,
+      "unit": "count",
+      "passed": null,
+      "status": "pass",
+      "source": "builtin",
+      "implementation": {
+        "id": "gh-aw/graders",
+        "version": 2
+      }
+    }
+  ]
+}

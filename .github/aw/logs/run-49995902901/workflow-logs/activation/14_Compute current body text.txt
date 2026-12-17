@@ -1,0 +1,38 @@
+﻿2026-12-17T06:54:33.3710976Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-17T06:54:33.3711856Z with:
+2026-12-17T06:54:33.3714126Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'compute_text.cjs'));
+await main();
+
+2026-12-17T06:54:33.3730467Z   github-token: ***
+2026-12-17T06:54:33.3730999Z   debug: false
+2026-12-17T06:54:33.3731452Z   user-agent: actions/github-script
+2026-12-17T06:54:33.3732017Z   result-encoding: json
+2026-12-17T06:54:33.3732474Z   retries: 0
+2026-12-17T06:54:33.3732937Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-17T06:54:33.3863914Z env:
+2026-12-17T06:54:33.3864552Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-17T06:54:33.3865156Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-17T06:54:33.3865729Z   GH_AW_OTEL_METRICS: true
+2026-12-17T06:54:33.3866373Z   OTEL_SERVICE_NAME: gh-aw.workflow-engineer
+2026-12-17T06:54:33.3868600Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Workflow%20Engineer,gh-aw.repository=PawarisMopha/agentics,gh-aw.run.id=49995902901,github.run_id=49995902901,gh-aw.engine.id=copilot
+2026-12-17T06:54:33.3870231Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-17T06:54:33.3870786Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-17T06:54:33.3871320Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-17T06:54:33.3871909Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-17T06:54:33.3872574Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-17T06:54:33.3873133Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-17T06:54:33.3873991Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-17T06:54:33.3874777Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-17T06:54:33.3875761Z   GITHUB_AW_OTEL_TRACE_ID: 68fff7bc4ef9223b5abcd62d81682907
+2026-12-17T06:54:33.3876620Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: aa7f68d6f2a63893
+2026-12-17T06:54:33.3877328Z   GITHUB_AW_OTEL_JOB_START_MS: 1797490470140
+2026-12-17T06:54:33.3889158Z   GH_AW_ALLOWED_DOMAINS: *.githubusercontent.com,archive.ubuntu.com,azure.archive.ubuntu.com,codeload.github.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,docs.github.com,github-cloud.githubusercontent.com,github-cloud.s3.amazonaws.com,github.blog,github.com,github.githubassets.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,lfs.github.com,mcp.tavily.com,objects.githubusercontent.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,patch-diff.githubusercontent.com,patchdiff.githubusercontent.com,raw.githubusercontent.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-17T06:54:33.3902249Z ##[endgroup]
+2026-12-17T06:54:33.8634736Z Repository permission level: admin
+2026-12-17T06:54:33.8658915Z text: 
+2026-12-17T06:54:33.8664014Z title: 
+2026-12-17T06:54:33.8668313Z body: 
