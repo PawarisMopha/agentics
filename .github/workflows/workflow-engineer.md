@@ -1,9 +1,7 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
-engine:
-  id: copilot
-  model: copilot/auto
-  model-routing: false
+engine: copilot
+model: antigravity
 
 network:
   allowed:
@@ -37,18 +35,6 @@ permissions:
   issues: read
   pull-requests: read
   copilot-requests: write
-
-steps:
-  - name: Checkout repository
-    uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-    with:
-      fetch-depth: 0
-      persist-credentials: false
-
-  - name: Install gh-aw CLI
-    uses: github/gh-aw-actions/setup-cli@77d9990c6365a3aec005be071518ac236abafce5 # v1.4.8
-    with:
-      version: v1.4.8
 
 tools:
   github:
