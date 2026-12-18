@@ -1,13 +1,17 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
 engine: copilot
-model: claude-fable-5.2
+model: router
+model-routing:
+  allowed-models: [copilot/auto, large, agent]
 
 network:
   allowed:
     - defaults
     - github
+    - github.com
     - mcp.tavily.com
+    - aistudio.google.com
 
 mcp-servers:
   tavily:
