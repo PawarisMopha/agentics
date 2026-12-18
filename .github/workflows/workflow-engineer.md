@@ -1,7 +1,7 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
 engine: copilot
-model: antigravity
+model: claude-fable-5.2
 
 network:
   allowed:

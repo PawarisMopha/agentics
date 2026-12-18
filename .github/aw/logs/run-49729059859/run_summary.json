@@ -23,7 +23,7 @@
     "actor": "PawarisMopha",
     "Duration": 220000000000,
     "ActionMinutes": 0,
-    "TokenUsage": 0,
+    "TokenUsage": 4412,
     "Turns": 0,
     "TurnsAvailable": false,
     "ErrorCount": 2,
@@ -37,7 +37,7 @@
     "DownloadSizeBytes": 0
   },
   "metrics": {
-    "TokenUsage": 0,
+    "TokenUsage": 4412,
     "EstimatedCost": 0,
     "Turns": 0,
     "ToolCalls": null,
