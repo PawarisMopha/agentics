@@ -1,15 +1,14 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
-engine:
-  id: agy
-  model: auto
-  model-routing: false
+engine: agy
+model-routing: false
 
 network:
   allowed:
     - defaults
     - github
-    - github.com
+    - gemini-vendor
+    - googleapis.com
     - mcp.tavily.com
     - aistudio.google.com
 
@@ -36,9 +35,9 @@ concurrency:
 
 permissions:
   contents: read
+  copilot-requests: none
   issues: read
   pull-requests: read
-  copilot-requests: write
 
 tools:
   github:

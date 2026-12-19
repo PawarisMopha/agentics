@@ -6,6 +6,7 @@ on:
     types: [truth-feedback]
 
 permissions:
+  copilot-requests: none
   contents: read
   issues: read
 
