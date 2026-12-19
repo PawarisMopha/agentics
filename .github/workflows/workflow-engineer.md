@@ -1,6 +1,8 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
-engine: agy
+engine:
+  id: agy
+  model: auto
 model-routing: false
 
 network:
@@ -28,7 +30,7 @@ on:
         type: string
   slash_command:
     name: dev
-  roles: [admin, maintainer, write]
+  roles: [admin, maintainer, read, write]
 
 concurrency:
   job-discriminator: ${{ github.event.issue.number || github.event.pull_request.number || github.run_id }}
