@@ -1,7 +1,6 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
-engine:
-  id: gemini
+engine: agy
 model-routing: false
 
 network:
