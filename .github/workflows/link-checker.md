@@ -1,6 +1,8 @@
 ---
 description: Daily automated link checker that finds and fixes broken links in documentation files
-model-routing: false
+engine:
+  id: copilot
+  model: gpt-4.1
 on:
   schedule: daily on weekdays
   workflow_dispatch:

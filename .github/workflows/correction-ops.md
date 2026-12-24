@@ -1,5 +1,7 @@
 ---
-model-routing: false
+engine:
+  id: copilot
+  model: gpt-4.1
 on:
   schedule: daily
   workflow_dispatch:

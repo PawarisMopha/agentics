@@ -1,5 +1,7 @@
 ---
-model-routing: false
+engine:
+  id: copilot
+  model: gpt-4.1
 on:
   workflow_dispatch:
   repository_dispatch:

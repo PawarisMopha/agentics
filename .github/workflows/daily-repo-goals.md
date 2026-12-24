@@ -9,7 +9,9 @@ on:
   schedule: daily
   workflow_dispatch:
 
-model-routing: false
+engine:
+  id: copilot
+  model: gpt-4.1
 
 timeout-minutes: 30
 
