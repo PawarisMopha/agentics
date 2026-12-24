@@ -1,4 +1,5 @@
 ---
+model-routing: false
 on:
   workflow_dispatch:
   repository_dispatch:

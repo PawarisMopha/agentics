@@ -1,4 +1,5 @@
 ---
+model-routing: false
 on:
   schedule: daily
   workflow_dispatch:

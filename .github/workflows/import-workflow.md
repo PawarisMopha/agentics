@@ -5,6 +5,7 @@ description: |
   page following the established pattern, updates the README, and compiles the
   workflow lock file. Triggered manually with the workflow identifier as input.
 
+model-routing: false
 on:
   workflow_dispatch:
     inputs:

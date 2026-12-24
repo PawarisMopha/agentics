@@ -1,5 +1,6 @@
 ---
 description: Daily automated link checker that finds and fixes broken links in documentation files
+model-routing: false
 on:
   schedule: daily on weekdays
   workflow_dispatch:

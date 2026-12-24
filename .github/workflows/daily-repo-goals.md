@@ -9,6 +9,8 @@ on:
   schedule: daily
   workflow_dispatch:
 
+model-routing: false
+
 timeout-minutes: 30
 
 network: defaults

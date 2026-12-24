@@ -12,6 +12,7 @@ tools:
   github:
     toolsets: [issues, pull_requests]
 safe-outputs:
+  threat-detection: false
   create-issue:
     title-prefix: "[status] "
 ---
