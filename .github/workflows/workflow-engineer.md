@@ -1,7 +1,8 @@
 ---
 description: ผู้ช่วย AI สำหรับเขียนโค้ด รันคำสั่ง และตรวจสอบข้อผิดพลาดของ Agentic Workflows
-engine: agy
-model-routing: false
+engine:
+  id: copilot
+  model: gpt-4.1
 
 network:
   allowed:
@@ -35,7 +36,7 @@ concurrency:
 
 permissions:
   contents: read
-  copilot-requests: none
+  copilot-requests: write
   issues: read
   pull-requests: read
 
