@@ -81,7 +81,7 @@ For each eligible dismissal, the workflow creates a pull request adding a `.vex/
 ```json
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://github.com/owner/repo/vex/GHSA-xvch-5gv4-984h",
+  "@id": "GHSA-xvch-5gv4-984h", # Link removed: was 404, no replacement found
   "author": "GitHub Agentic Workflow <vex-generator@github.com>",
   "role": "automated-tool",
   "timestamp": "2024-01-15T12:00:00Z",
