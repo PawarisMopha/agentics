@@ -9,6 +9,12 @@ Features
 • Issue & PR Automation: Trigger automated code reviews, broken-link fixes, and workflow maintenance via slash commands (/dev) or workflow_dispatch.
 • Transparent Execution: All local file modifications and shell commands require explicit user approval before execution.
 
+### Not Yet Implemented Workflows
+
+- [autoloop](./docs/autoloop.md)
+- [dependabot-issue-bundler](./docs/dependabot-issue-bundler.md)
+- [dependabot-pr-bundler](./docs/dependabot-pr-bundler.md)
+
 Prerequisites
 
 Before using this plugin or running the workflows, ensure you have the following installed and configured:
